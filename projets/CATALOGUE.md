@@ -1,0 +1,21 @@
+# Catalogue des projets (partir du plus proche)
+
+Chemins relatifs à `~/Documents/Motion/`. Moteur = fichier à copier pour démarrer.
+
+| Projet | Type | Moteur | Ce qu'il apprend |
+|---|---|---|---|
+| `clients/enairgie-formation-pv` | Spot formation, client, 77-85 s, 4 formats | `index.html` (multi-format) | Retours client → v2 « waouh », plongée dans un écran, interfaces vivantes, 2 voix interchangeables, 4 formats Facebook Ads. Cours : `_formations/spot-client-enairgie-4-formats/` |
+| `YOUTUBE/BUSINESS-ONLINE/roosevelt-mogo/_projets-actifs/vitrine-enairgie-4-formats` | Vitrine 4:5 « 1 spot, 4 formats » | `index.html` | 4 vidéos synchronisées dans une page, charte Roosevelt, avatar 3D |
+| `clients/tdr-ecole-fiscalite` | Spot école, 64 s, 16:9 + 9:16 + 1:1 | `index.html` (`L()` 3 formats) | Premier moteur multi-format, voix Benjamin, musique iziVoice rallongée |
+| `clients/spot-upes-eem` | 4 spots 9:16 d'écoles (style pub IPAG) | `index.html`, `eem-v2.html` | Versions voix + musique seule, vraies photos détourées, une musique par école, prononciation des sigles |
+| `_formations/pub-kappgen-motion` | Pub SaaS 2 min 42 (KappGen) | Remotion (kappgen-2) | Analyse image par image d'une référence, caméra 3D, logos officiels, plan de 66 scènes |
+| `izivoice/izivoice-lancement`, `izivoice/izivoice-pub` | Lancement SaaS iziVoice | `film.html` + `render.mjs` | Pub de lancement, interfaces du produit |
+| `YOUTUBE/BUSINESS-ONLINE/roosevelt-mogo/_projets-actifs/pub-formation` | Pub de la formation, 33 s, 9:16 + 1:1 | HTML + Playwright | Version musique seule pour Meta Ads, pub intemporelle |
+| `YOUTUBE/BUSINESS-ONLINE/roosevelt-mogo/_projets-actifs/roosevelt-motion-designer` | Présentation « motion designer » (structure 1600) | `film.html` | Charte sombre + rouge, CTA WhatsApp, 72 h |
+| `YOUTUBE/BUSINESS-ONLINE/roosevelt-mogo/_projets-actifs/tuto-claude-code-motion` | Tuto avec avatar 3D | sprites `avatar-*.png` | Avatar de Roosevelt détouré, poses |
+| `YOUTUBE/SANTE/next-age-health/…` | Vidéos santé 10 min (sprites dessinés) | `index.html` + sprites | Long format, images ChatGPT détourées, pack YouTube |
+| `YOUTUBE/SPORT/BALLON-VIRAL/_montage` | Actu foot (Python + ffmpeg) | `montage.py`, `cartes.py` | Rythme JT, fond stade, ré-édition d'extraits en vertical (plans < 3 s) |
+| `YOUTUBE/ASTUCES-MAISON/HIDDENFIX/_montage` | Astuces 13 min | `montage.py`, `textes.py` | Images calées phrase par phrase, sous-titres karaoké + .srt |
+| `YOUTUBE/RELIGION/RIVIERE-DE-GRACE` | Prière 20 min (grain, particules) | moteur générique | HEVC 3 Mb/s pour les vidéos à grain |
+
+Ajouter une ligne à chaque nouveau projet (voir `APPRENTISSAGE.md`).

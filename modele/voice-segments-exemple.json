@@ -1,0 +1,353 @@
+{
+ "file": "audio/voix-clone2680509-v3.mp3",
+ "voice": "iziVoice clone_2680509 (choisie par Roosevelt le 08/10) — phrase « public cible » ajoutée le 08/10 (retour client)",
+ "tempo": 1.0,
+ "lead": 0.6,
+ "tail": 3.6,
+ "inserts": [
+  {
+   "at": 9.87,
+   "dur": 0.45,
+   "why": "respiration après « de A à Z »"
+  },
+  {
+   "at": 19.2,
+   "dur": 0.35,
+   "why": "fin de la chaîne d'équipements"
+  },
+  {
+   "at": 46.35,
+   "dur": 0.35,
+   "why": "le prix reste affiché"
+  },
+  {
+   "at": 49.25,
+   "dur": 0.6,
+   "why": "le 15 reste affiché"
+  },
+  {
+   "at": 64.8,
+   "dur": 0.9,
+   "why": "les deux numéros restent affichés"
+  },
+  {
+   "at": 71.2,
+   "dur": 1.8,
+   "why": "la page du site se charge, clic sur S'inscrire"
+  }
+ ],
+ "segments": [
+  [
+   "besoin",
+   0.25,
+   1.27,
+   "Du besoin client…"
+  ],
+  [
+   "solution",
+   1.56,
+   2.66,
+   "à une solution solaire"
+  ],
+  [
+   "complete",
+   2.66,
+   3.29,
+   "complète."
+  ],
+  [
+   "lancons",
+   3.75,
+   5.2,
+   "Nous lançons notre formation :"
+  ],
+  [
+   "titre",
+   5.69,
+   8.57,
+   "dimensionnement des installations solaires photovoltaïques,"
+  ],
+  [
+   "deA",
+   8.88,
+   9.24,
+   "de A"
+  ],
+  [
+   "aZ",
+   9.24,
+   9.85,
+   "à Z."
+  ],
+  [
+   "analysez",
+   10.33,
+   12.06,
+   "Analysez les besoins énergétiques"
+  ],
+  [
+   "client",
+   12.06,
+   12.6,
+   "d'un client"
+  ],
+  [
+   "batiment",
+   12.6,
+   13.53,
+   "ou d'un bâtiment."
+  ],
+  [
+   "choisissez",
+   14.04,
+   15.5,
+   "Choisissez l'architecture."
+  ],
+  [
+   "panneaux",
+   15.76,
+   16.83,
+   "Dimensionnez panneaux,"
+  ],
+  [
+   "onduleurs",
+   17.04,
+   17.67,
+   "onduleurs,"
+  ],
+  [
+   "batteries",
+   17.87,
+   18.22,
+   "batteries"
+  ],
+  [
+   "protections",
+   18.22,
+   19.12,
+   "et protections."
+  ],
+  [
+   "excel",
+   19.7,
+   20.51,
+   "Sur Excel,"
+  ],
+  [
+   "pvsyst",
+   20.81,
+   21.52,
+   "PVsyst"
+  ],
+  [
+   "archelios",
+   21.52,
+   22.91,
+   "et archelios CALC."
+  ],
+  [
+   "cible",
+   23.25,
+   24.55,
+   "Cette formation s'adresse"
+  ],
+  [
+   "pub0",
+   24.55,
+   25.99,
+   "aux jeunes ingénieurs et techniciens,"
+  ],
+  [
+   "pub1",
+   26.23,
+   27.41,
+   "aux étudiants en fin de cycle,"
+  ],
+  [
+   "pub2",
+   27.73,
+   29.05,
+   "aux professionnels en reconversion,"
+  ],
+  [
+   "pub3",
+   29.37,
+   30.87,
+   "aux électriciens et installateurs,"
+  ],
+  [
+   "pub4",
+   31.05,
+   33.05,
+   "ainsi qu'aux entrepreneurs et porteurs de projets."
+  ],
+  [
+   "formez",
+   33.92,
+   35.58,
+   "Formez-vous en seulement trois semaines :"
+  ],
+  [
+   "heures",
+   35.73,
+   36.54,
+   "vingt-quatre heures"
+  ],
+  [
+   "maitriser",
+   36.54,
+   38.59,
+   "pour maîtriser le dimensionnement solaire."
+  ],
+  [
+   "distance",
+   38.94,
+   40.54,
+   "Cent pour cent à distance."
+  ],
+  [
+   "pratique",
+   40.78,
+   42.24,
+   "Quatre-vingts pour cent de pratique."
+  ],
+  [
+   "debut",
+   42.57,
+   43.04,
+   "Début :"
+  ],
+  [
+   "novembre",
+   43.28,
+   44.14,
+   "le deux novembre."
+  ],
+  [
+   "prix",
+   44.4,
+   46.29,
+   "Cent soixante-quinze mille francs CFA."
+  ],
+  [
+   "reduction",
+   46.69,
+   48.1,
+   "Et une réduction est offerte"
+  ],
+  [
+   "quinze",
+   48.1,
+   49.19,
+   "aux quinze premiers inscrits !"
+  ],
+  [
+   "inscrire",
+   49.53,
+   50.48,
+   "Pour vous inscrire,"
+  ],
+  [
+   "contactez",
+   50.64,
+   53.95,
+   "contactez-nous par appel ou WhatsApp aux numéros suivants :"
+  ],
+  [
+   "a01",
+   54.5,
+   55.2,
+   "zéro un"
+  ],
+  [
+   "a72",
+   55.49,
+   56.45,
+   "soixante-douze"
+  ],
+  [
+   "a70",
+   56.61,
+   57.53,
+   "soixante-dix"
+  ],
+  [
+   "a17",
+   57.72,
+   58.3,
+   "dix-sept"
+  ],
+  [
+   "a17b",
+   58.3,
+   59.16,
+   "dix-sept…"
+  ],
+  [
+   "ou",
+   59.61,
+   59.9,
+   "ou"
+  ],
+  [
+   "b07",
+   59.9,
+   60.45,
+   "zéro sept"
+  ],
+  [
+   "b57",
+   60.73,
+   61.59,
+   "cinquante-sept"
+  ],
+  [
+   "b61",
+   61.84,
+   62.67,
+   "soixante et un"
+  ],
+  [
+   "b64",
+   62.85,
+   63.77,
+   "soixante-quatre"
+  ],
+  [
+   "b44",
+   63.98,
+   64.76,
+   "quarante-quatre."
+  ],
+  [
+   "infos",
+   65.25,
+   67.04,
+   "Plus d'informations sur notre site :"
+  ],
+  [
+   "web",
+   67.4,
+   71.03,
+   "www.enairgie.ci"
+  ],
+  [
+   "enairgie",
+   71.69,
+   72.31,
+   "Enairgie."
+  ],
+  [
+   "slogan1",
+   72.89,
+   74.1,
+   "Au-delà de vos attentes,"
+  ],
+  [
+   "slogan2",
+   74.51,
+   76.15,
+   "nous vous apportons satisfaction."
+  ]
+ ]
+}
