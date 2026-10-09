@@ -11,3 +11,5 @@ calée au mot près, design « au-delà des standards », déclinaisons 16:9 / 9
 - `JOURNAL.md` + `APPRENTISSAGE.md` + `outils/recolter.py` : le skill apprend de chaque nouveau projet
 
 Installation : `ln -s "$PWD" ~/.claude/skills/motion-design` (les outils demandent Node + Playwright, ffmpeg, et pour la voix un compte iziVoice).
+
+Police : le modèle utilise Neue Montreal (Pangram Pangram, gratuite pour un usage personnel) : télécharge-la sur https://pangrampangram.com/products/neue-montreal et place les .otf dans `modele/assets/fonts/`.

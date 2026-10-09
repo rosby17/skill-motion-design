@@ -4,3 +4,4 @@ renders/
 *.mp4
 .DS_Store
 outils/derniere-recolte.txt
+modele/assets/fonts/*.otf
