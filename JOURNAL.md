@@ -14,3 +14,5 @@ Les règles durables sont ensuite reportées dans `references/`.
 - **Pièges** : zsh `${=VAR}`, ffmpeg qui écrase son entrée, `s1` déclaré deux fois, Chromium sans H.264, transcription qui écrit
   « énergie » au lieu d'« Énairgie », une autre session qui modifie la voix pendant qu'on livre.
 - **À faire la prochaine fois** : proposer d'office la variante musique seule pour la campagne ; demander une capture du vrai site du client.
+
+2026-10-10 : rien de nouveau (seul `spot-client-enairgie-4-formats/10-lecons/LECONS.md` listé : copie de ce journal, écrite à l'heure de la récolte du 08/10 ; aucune mémoire modifiée).
