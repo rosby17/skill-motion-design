@@ -1,6 +1,7 @@
 # Livrer au client
 
 - Dossier `renders/livraison/`, noms explicites : `CLIENT-sujet_<voix>_<format>.mp4` (ex. `ENAIRGIE-formation-PV_voix2_4x5-fil-facebook.mp4`).
+- Par défaut, la livraison = le 9:16 (voix + musique seule). Les autres formats seulement sur demande.
 - Vérifier chaque fichier : durée identique entre formats, taille, −14 LUFS, une image par scène regardée.
 - Pubs : prévoir aussi la variante **musique seule** (texte à l'écran + whooshes) quand la pub tourne en campagne (son coupé par défaut sur mobile).
 - Pubs qui tournent des mois : version « intemporelle » possible (sans date ni prix promo).

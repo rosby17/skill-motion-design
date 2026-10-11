@@ -22,12 +22,15 @@ Ce skill grandit à chaque projet : avant de commencer, lis `JOURNAL.md` (derni�
    tourne avec des images de secours en attendant.
 6. **Contrôle** : `node tools/stills.mjs <format> t1 t2…` puis planche ; regarder CHAQUE scène avant le rendu complet
    (textes coupés, chevauchements, éléments hors cadre, ce que dit la voix à ce moment).
-7. **Formats** : `?f=169|916|11|45`, une mise en page par scène (`references/formats-reseaux.md`).
+7. **Formats** : PAR DÉFAUT, seulement le **9:16 vertical** (TikTok, Reels, Stories), voix + musique seule. Le 16:9, le 1:1 et le 4:5
+   seulement quand Roosevelt les demande (`?f=169|11|45`, une mise en page par scène, `references/formats-reseaux.md`).
 8. **Son et rendu** : `references/son-et-rendu.md` (−14 LUFS, x264 CRF 20, 60 i/s en 16:9, 30 i/s réseaux).
 9. **Livraison** : `references/livraison.md` (noms de fichiers, variantes voix / musique seule, ce qu'il faut signaler au client).
 10. **Apprendre** : `APPRENTISSAGE.md`.
 
 ## Règles qui ne bougent pas
+- **Un seul format par défaut : le vertical 9:16** (le plus partagé sur les réseaux). Ne rendre le 16:9 / carré / 4:5 que sur demande :
+  chaque format en plus coûte du temps de rendu et de contrôle (règle de Roosevelt, 11/10/2026).
 - Roosevelt veut l'effet « waouh, il a fait plus qu'il n'en faut » : jamais un diaporama, la caméra bouge toujours, les interfaces
   sont vivantes, les textes sont cinétiques.
 - Toujours vérifier soi-même (planches d'images) avant de dire que c'est fini ; signaler honnêtement ce qui est inventé (chiffres

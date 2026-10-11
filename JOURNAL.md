@@ -16,3 +16,18 @@ Les règles durables sont ensuite reportées dans `references/`.
 - **À faire la prochaine fois** : proposer d'office la variante musique seule pour la campagne ; demander une capture du vrai site du client.
 
 2026-10-10 : rien de nouveau (seul `spot-client-enairgie-4-formats/10-lecons/LECONS.md` listé : copie de ce journal, écrite à l'heure de la récolte du 08/10 ; aucune mémoire modifiée).
+
+## 2026-10-10 · CPL MED, spot « Check-up Gynéco Premium » (flyer → campagne)
+- **Rejeté** : images générées par iziVoice (`generate_images`) : « On n'utilise jamais iziVoice pour les images ». Toujours ChatGPT
+  (prompt-chatgpt.txt + file). « Tu as GPT » = l'app ChatGPT.
+- **Méthode** : flyer = brief complet ; tout ce qui est écrit sur le flyer est dit OU montré. Logo pris au flyer (cercle détouré, fond
+  blanchi) faute de fichier HD → à demander.
+- **Briques nouvelles** : tracé ECG (`ecgD`) comme fil rouge et transition ; écran d'échographie en canvas (speckle précalculé, 3 images
+  en boucle, secteur qui balaie) ; compteur de prix à rouleaux ; visuels de secours (`photo()`) qui laissent le moteur tourner sans images.
+- **Voix** : Roosevelt ne veut pas d'aller-retour → 5 essais transcrits, choix d'une voix africaine francophone (Fatou), les autres gardées.
+
+## 2026-10-11 · Règle des formats + CPL MED fertilité v2 « Deux lumières »
+- **Règle de Roosevelt** : par défaut, UN seul format, le vertical 9:16 (TikTok / Reels) ; 16:9, carré et 4:5 seulement sur demande.
+- **Rejeté** : la v1 du spot fertilité reprenait le moteur et la structure du spot Check-up Gynéco (fond blanc, carte qui se retourne,
+  compteur) : « ça ressemble trop au premier, pas innové ». Pour un 2e spot du même client : nouveau concept, nouvelle structure,
+  nouvelles animations (ici : nuit violette, deux lumières, chemins 3D, alliances, carrousel 3D, QR en particules, volets, plan néon).

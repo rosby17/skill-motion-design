@@ -1,5 +1,8 @@
 # Décliner une vidéo en formats réseaux (Facebook / Instagram Ads)
 
+**Par défaut : seulement le 9:16** (TikTok, Reels, Stories). Le moteur garde les 4 mises en page possibles, mais on ne rend et on ne
+contrôle les autres formats que si Roosevelt les demande (règle du 11/10/2026).
+
 | Format | Taille | Usage | i/s |
 |---|---|---|---|
 | 16:9 | 1920×1080 | YouTube, site, fil ordinateur | 60 |
