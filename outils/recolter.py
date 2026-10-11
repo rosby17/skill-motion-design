@@ -4,12 +4,16 @@ Usage : python3 outils/recolter.py [--depuis AAAA-MM-JJ] [--sans-maj]
 """
 import os, sys, time, datetime
 
-MOTION = os.path.expanduser("~/Documents/Motion")
 ICI = os.path.dirname(os.path.abspath(__file__))
 REPERE = os.path.join(ICI, "derniere-recolte.txt")
-RACINES = ["clients", "izivoice", "_formations", "YOUTUBE/BUSINESS-ONLINE/roosevelt-mogo/_projets-actifs"]
+# Dossier des projets motion (MOTION_DIR, sinon ~/Documents/Motion) et dossiers à surveiller : prive/racines.txt (un par ligne),
+# sinon les dossiers par défaut ci-dessous.
+MOTION = os.path.expanduser(os.environ.get("MOTION_DIR", "~/Documents/Motion"))
+_RACINES_FICHIER = os.path.join(os.path.dirname(ICI), "prive", "racines.txt")
+RACINES = ([l.strip() for l in open(_RACINES_FICHIER, encoding="utf-8") if l.strip() and not l.startswith("#")]
+           if os.path.exists(_RACINES_FICHIER) else ["clients", "_formations"])
 EXT = {".html", ".mjs", ".js", ".py", ".md", ".json", ".txt", ".swift", ".sh"}
-IGNORE = {"node_modules", ".venv", "venv", "stills", "renders", "flow", "neuves", "__pycache__", ".git", "skill-motion-design"}
+IGNORE = {"node_modules", ".venv", "venv", "stills", "renders", "flow", "neuves", "__pycache__", ".git", "skill-motion-design", "motion-design-skill"}
 
 
 def depuis():

@@ -1,0 +1,5 @@
+# Dossiers surveillés par outils/recolter.py (relatifs à ~/Documents/Motion)
+clients
+izivoice
+_formations
+YOUTUBE/BUSINESS-ONLINE/roosevelt-mogo/_projets-actifs

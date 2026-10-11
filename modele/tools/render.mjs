@@ -1,7 +1,7 @@
 // Rendu final : Playwright capture chaque image, ffmpeg assemble en H.264 + AAC.
 // Usage : node tools/render.mjs <format 169|916|11|45> <sortie.mp4> [fps=60] [début] [fin]
 import { chromium } from 'playwright'; import { spawn } from 'child_process'; import path from 'path'; import fs from 'fs';
-const f = process.argv[2] || '169', out = process.argv[3] || `renders/enairgie-${f}.mp4`;
+const f = process.argv[2] || '169', out = process.argv[3] || `renders/spot-${f}.mp4`;
 const src = fs.readFileSync('timeline.js', 'utf8'); const TL = JSON.parse(src.slice(src.indexOf('=') + 1).trim().replace(/;$/, ''));
 const FPS = +(process.argv[4] || 60), t0 = +(process.argv[5] || 0), t1 = +(process.argv[6] || TL.duration);
 const W = f === '169' ? 1920 : 1080, H = { 169: 1080, 916: 1920, 11: 1080, 45: 1350 }[f];

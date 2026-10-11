@@ -1,11 +1,12 @@
-# Livrer au client
+# Livrer
 
-- Dossier `renders/livraison/`, noms explicites : `CLIENT-sujet_<voix>_<format>.mp4` (ex. `ENAIRGIE-formation-PV_voix2_4x5-fil-facebook.mp4`).
-- Par défaut, la livraison = le 9:16 (voix + musique seule). Les autres formats seulement sur demande.
-- Vérifier chaque fichier : durée identique entre formats, taille, −14 LUFS, une image par scène regardée.
-- Pubs : prévoir aussi la variante **musique seule** (texte à l'écran + whooshes) quand la pub tourne en campagne (son coupé par défaut sur mobile).
-- Pubs qui tournent des mois : version « intemporelle » possible (sans date ni prix promo).
-- Toujours signaler au client ce qui est inventé : chiffres d'exemple dans les interfaces, maquette d'un site, conversation WhatsApp.
-- Une version écartée (ancienne voix) va dans `versions/`, jamais à côté de la livraison (risque d'envoi par erreur).
-- Montrer un client sur la page de Roosevelt (vitrine) : lui demander son accord.
-- Après la livraison : copie pédagogique dans `~/Documents/Motion/_formations/<projet>/` (GUIDE.md + 01 à 10) et leçons dans ce skill.
+- Dossier `renders/livraison/`, noms explicites : `CLIENT-sujet_<voix>_<format>.mp4` (ex. `MARQUE-formation_voix2_9x16.mp4`).
+- **Par défaut : le 9:16 seul**, en deux versions : **voix + musique** et **musique seule** (texte à l'écran + whooshes) : sur mobile
+  le son est coupé par défaut, et les campagnes publicitaires ont besoin des deux. Les autres formats seulement sur demande.
+- Pubs qui tournent des mois : version **intemporelle** (sans date ni prix promo).
+- Vérifier chaque fichier : durée identique entre versions et formats, taille, −14 LUFS, une image par scène regardée.
+- **Toujours signaler au client ce qui est inventé** : chiffres d'exemple dans les interfaces, maquette d'un site, conversation fictive.
+- Une version écartée (ancienne voix, v1 refusée) va dans `versions/`, jamais à côté de la livraison (risque d'envoi par erreur).
+- Avant de montrer un client (vitrine, formation, portfolio) : son accord.
+- Après la livraison : garder une copie pédagogique du projet (`GUIDE.md` + dossiers 01 à 10) et reporter les leçons dans ce skill
+  (`APPRENTISSAGE.md`).

@@ -1,0 +1,33 @@
+# Mots qui ne doivent JAMAIS apparaître dans la version publique (un par ligne, insensible à la casse). Liste privée.
+enairgie
+cpl med
+cpl-med
+clair de la plume
+upes
+eem
+ipag
+tdr
+kaspy
+kesse
+douala
+ndokoti
+dokoti
+abel
+zama
+scalor
+fatou
+clone_
+F9KUTOne5xOKqAbIU7yg
+/Users/
+Documents/Motion
+roosevelt-mogo/
+_projets-actifs
+YOUTUBE/
+next-age
+hiddenfix
+ballon-viral
+riviere
++225
++237
+wa.me/
+@gmail

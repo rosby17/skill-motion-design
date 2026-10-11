@@ -41,3 +41,11 @@ Les règles durables sont ensuite reportées dans `references/`.
   car background-clip:text ne passe pas les lettres transformées), écran coupé en diagonale, champ de spermatozoïdes en canvas, transition
   narrative spermatozoïde → ovule → écran, prix en particules (pixels d'un texte rasterisé), carrousel 3D en arc, cadenas qui se ferme,
   QR construit carré par carré (matrice Python qrcode), plan isométrique 3D (box-shadow empilés), vagues liquides en transition.
+
+## 2026-10-11 · Grande mise à jour du skill (toutes les vidéos depuis le début)
+- Relu tous les cours (`_formations/*/GUIDE.md`, leçons, briefs, retours), l'analyse de la pub de référence et les mémoires de chaque projet.
+- Nouvelles références : `narration-et-script.md`, `analyser-une-reference.md`, `concept-et-briques.md`, `videos-longues.md`,
+  `clients-brief-et-retours.md` ; les autres enrichies et rendues neutres (aucun client ni chemin personnel).
+- Réglages propres à Roosevelt (voix, charte, dossiers, règles) déplacés dans `prive/REGLAGES.md` ; version publique anonymisée publiée
+  par `outils/publier-public.py` (dépôt public `rosby17/motion-design-skill`).
+

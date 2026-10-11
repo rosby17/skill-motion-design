@@ -4,7 +4,7 @@ import fs from 'fs'; import { execSync as x } from 'child_process';
 const src = fs.readFileSync('timeline.js', 'utf8'); const TL = JSON.parse(src.slice(src.indexOf('=') + 1).trim().replace(/;$/, ''));
 const MUSIC = 'audio/musique-energizing.mp3';
 const END_SRC = 150.0, XF = 1.0;                 // début de la fin naturelle dans le morceau, durée du fondu enchaîné
-const hit = TL.cues.enairgie.start - .55;        // la fin du morceau démarre juste avant le logo
+const hit = ((TL.cues.logo || {}).start ?? TL.voiceEnd) - .55;   // la fin du morceau démarre juste avant le logo (cue « logo »)
 const body = hit + XF;                           // longueur du corps (jusqu'à la fin du fondu)
 const D = TL.duration;
 const f = [

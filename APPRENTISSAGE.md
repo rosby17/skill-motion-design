@@ -10,7 +10,12 @@ Après chaque projet (ou chaque jour de travail motion), Claude :
    - ajoute ou met à jour la ligne du projet dans `projets/CATALOGUE.md` ;
    - si une brique est réutilisable (scène, transition, outil), l'ajoute à `modele/` en gardant le modèle fonctionnel dans les 4 formats
      (`node modele/tools/stills.mjs 169 1 2` etc.).
+   - écrit les règles dans `references/` de façon NEUTRE (aucun nom de client, aucun chemin personnel) : elles sont publiées ;
+     les réglages propres à l'utilisateur vont dans `prive/REGLAGES.md` ;
+   - ajoute aussi la ligne anonymisée du projet dans `prive/public/CATALOGUE.md` (catalogue de la version publique).
 3. Commit : `git add -A && git commit -m "Récolte AAAA-MM-JJ : <projets>"`.
+4. Version publique (quand l'utilisateur le demande) : `python3 outils/publier-public.py` (copie anonymisée, contrôle des mots
+   interdits de `prive/mots-interdits.txt`, commit et push du dépôt public).
 
 Règles : ne jamais copier de secrets (clés API, mots de passe) ni de données personnelles de clients dans le skill ;
 les noms de clients restent dans le catalogue interne, jamais dans un contenu publié (règle d'anonymat de la chaîne).
