@@ -31,3 +31,13 @@ Les règles durables sont ensuite reportées dans `references/`.
 - **Rejeté** : la v1 du spot fertilité reprenait le moteur et la structure du spot Check-up Gynéco (fond blanc, carte qui se retourne,
   compteur) : « ça ressemble trop au premier, pas innové ». Pour un 2e spot du même client : nouveau concept, nouvelle structure,
   nouvelles animations (ici : nuit violette, deux lumières, chemins 3D, alliances, carrousel 3D, QR en particules, volets, plan néon).
+
+## 2026-10-11 · CPL MED, 2e spot (Bilan fertilité) : « ne copie pas le premier »
+- **Rejeté** : reprendre le moteur du spot précédent du même client en changeant seulement couleurs et textes. Roosevelt : « ça ressemble
+  trop au premier… tu n'as pas innové… le motion design devait être plus avancé ». Pour une série d'un même client : garder les
+  paramètres validés (voix, prononciations, adresse, logo) mais inventer un NOUVEL univers, une nouvelle structure et de nouvelles transitions,
+  chaque vidéo plus avancée que la précédente.
+- **Briques nouvelles (v2)** : filtre SVG « goo » (deux cellules qui fusionnent), texte géant avec photo dans les lettres (fond par lettre
+  car background-clip:text ne passe pas les lettres transformées), écran coupé en diagonale, champ de spermatozoïdes en canvas, transition
+  narrative spermatozoïde → ovule → écran, prix en particules (pixels d'un texte rasterisé), carrousel 3D en arc, cadenas qui se ferme,
+  QR construit carré par carré (matrice Python qrcode), plan isométrique 3D (box-shadow empilés), vagues liquides en transition.
