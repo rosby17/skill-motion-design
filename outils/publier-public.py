@@ -10,7 +10,7 @@ import os, re, shutil, subprocess, sys, tarfile, io
 
 ICI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CIBLE = os.path.join(os.path.dirname(ICI), "motion-design-skill")
-PRIVES = ("prive/REGLAGES.md", "prive/racines.txt", "prive/mots-interdits.txt", "prive/public/", "outils/derniere-recolte.txt",
+PRIVES = ("outils/publier-public.py", "prive/REGLAGES.md", "prive/racines.txt", "prive/mots-interdits.txt", "prive/public/", "outils/derniere-recolte.txt",
           "README.md", "JOURNAL.md", "projets/CATALOGUE.md")
 PUBLICS = {"prive/public/README.md": "README.md", "prive/public/JOURNAL.md": "JOURNAL.md", "prive/public/CATALOGUE.md": "projets/CATALOGUE.md"}
 

@@ -19,7 +19,12 @@ fatou
 clone_
 F9KUTOne5xOKqAbIU7yg
 /Users/
-Documents/Motion
+Motion/clients
+Motion/_formations
+Motion/YOUTUBE
+Motion/izivoice
+IMAGES-A-GENERER
+PACK ULTIME
 roosevelt-mogo/
 _projets-actifs
 YOUTUBE/
