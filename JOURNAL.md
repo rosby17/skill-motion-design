@@ -49,3 +49,9 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Réglages propres à Roosevelt (voix, charte, dossiers, règles) déplacés dans `prive/REGLAGES.md` ; version publique anonymisée publiée
   par `outils/publier-public.py` (dépôt public `rosby17/motion-design-skill`).
 
+
+## 2026-10-15 · Récolte : rien de nouveau côté projets
+- Les 7 dossiers listés (CPL MED Check-up Gynéco et Bilan fertilité, alternative « Deux qui deviennent un », présentation de la plateforme
+  et leurs cours) n'ont aucun fichier modifié après la grande mise à jour du 11/10 au soir : déjà récoltés.
+- **Piège nouveau (13/10, vidéos santé longues)** : cache Playwright effacé → tous les rendus HTML plantent ; repli `channel: 'chrome'`
+  dans les `tools/*.mjs`, réparation définitive laissée à Roosevelt. Reporté dans `references/pieges.md`. Modèle inchangé.

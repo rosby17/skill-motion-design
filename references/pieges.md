@@ -17,3 +17,6 @@
 - **Deux sessions / personnes sur le même projet** : l'une change la voix ou la timeline pendant que l'autre livre → une seule à la fois,
   et vérifier `timeline.js` et la durée des rendus avant de livrer.
 - **Téléchargements depuis un studio en ligne** : certaines URL exigent la session du navigateur (curl échoue) → télécharger depuis le navigateur.
+- **« Executable doesn't exist » au rendu** : le cache `~/Library/Caches/ms-playwright` a disparu (nettoyage disque) → repli sur le Chrome
+  installé : `chromium.launch(fs.existsSync(cache) ? {} : { channel: 'chrome' })` ; en tâche automatique, ne rien télécharger sans accord
+  (la vraie réparation est `npx playwright install chromium`).
