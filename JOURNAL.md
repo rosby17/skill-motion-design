@@ -55,3 +55,5 @@ Les règles durables sont ensuite reportées dans `references/`.
   et leurs cours) n'ont aucun fichier modifié après la grande mise à jour du 11/10 au soir : déjà récoltés.
 - **Piège nouveau (13/10, vidéos santé longues)** : cache Playwright effacé → tous les rendus HTML plantent ; repli `channel: 'chrome'`
   dans les `tools/*.mjs`, réparation définitive laissée à Roosevelt. Reporté dans `references/pieges.md`. Modèle inchangé.
+
+2026-10-16 : rien de nouveau
