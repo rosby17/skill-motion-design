@@ -31,6 +31,8 @@ Interfaces et objets vivants, propres au métier du client, plutôt que des icô
   filtre SVG « goo » (deux cellules qui fusionnent), vagues liquides en transition.
 - **Transitions qui racontent** : plongée dans un écran (la tablette devient la scène suivante), ouverture en cercle depuis un objet,
   balayage de marque (bandes obliques aux couleurs de la charte), écran coupé en diagonale, volets, coup de fouet flou, zoom traversant.
+- **Démo réelle** : scène « LA DÉMO · SANS COUPE » : même plan flou et sombre en fond, cadre 4:5 net bordé de la couleur d'accent qui
+  s'ouvre en volet, pastille qui clignote, compteur « REPLAY 00:SS:II », étiquette « ANGLE 1 · PROFIL » à chaque changement de prise.
 - **Fin** : logo qui se dessine (tracé puis remplissage), médaillon avec anneau qui tourne, bandeau contacts, slogan tenu.
 
 ## Avant d'inventer

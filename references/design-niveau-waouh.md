@@ -16,6 +16,8 @@ Le but : que le client et les autres motion designers se disent « qui a fait ç
 - **Chiffres qui comptent** (prix, %, kWh), cadrans et anneaux qui se remplissent, grille « bento » de cartes, chronomètre-preuve.
 - **Synchronisation au mot** : chaque groupe de chiffres d'un numéro s'allume quand la voix le dit ; le mot « client » éclaire la tuile Client.
 - **Montrer la preuve** : interface réelle, logo officiel de chaque outil cité au moment où la voix en parle, courbe avant / après.
+- **Signature permanente** quand la vidéo est publiée au nom d'une personne : photo ronde + NOM (jamais un @, souvent différent d'un
+  réseau à l'autre) dans une pilule discrète, du début à la fin ; l'anneau de la photo respire avec la voix. Le public retient le nom.
 - **Fin posée** : logo qui se dessine (tracé puis remplissage) ou arrive en tournant + signature + slogan tenu 3 s + contacts.
 - **Animation de logo officielle** : si la marque a déjà une animation de logo, la réutiliser telle quelle (jamais en inventer une
   autre) et caler le temps fort de la musique sur l'impact du logo.

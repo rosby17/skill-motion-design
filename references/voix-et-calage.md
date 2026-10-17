@@ -27,7 +27,8 @@
 
 ## voice-segments.json
 `{ file, tempo, lead, tail, inserts: [{at, dur, why}], segments: [[cue, début, fin, texte]] }` (temps dans la prise source).
-- `inserts` = respirations ajoutées au montage (laisser un numéro affiché, une page se charger, une pause musicale).
+- `inserts` = respirations ajoutées au montage (laisser un numéro affiché, une page se charger, une pause musicale, une démo de 10 s
+  sans voix : la voix reste d'une seule prise, le moteur décale tout ce qui suit).
 - `node tools/timeline-voice.mjs <fichier>` → `audio/voice.wav` + `timeline.js` (cues recalées + enveloppe de la voix pour les effets).
 - Plusieurs voix possibles pour un même moteur : un fichier `voice-segments-<voix>.json` par voix ; changer de voix = relancer
   timeline + mix, les scènes suivent toutes seules.

@@ -57,3 +57,28 @@ Les règles durables sont ensuite reportées dans `references/`.
   dans les `tools/*.mjs`, réparation définitive laissée à Roosevelt. Reporté dans `references/pieges.md`. Modèle inchangé.
 
 2026-10-16 : rien de nouveau
+
+## 2026-10-16 · Vidéo d'actu TikTok « Tesla Roadster » (compte Roosevelt)
+- **Brief dicté** : « Tesla host » = Tesla Roadster (dictée) → toujours vérifier le sujet par une recherche avant d'écrire.
+- **Chiffres** : deux sources se contredisaient (0,81 s chrono sur scène vs < 0,59 s annoncé) → prendre l'annonce officielle et l'écrire
+  « selon Tesla · version Rocket » à l'écran.
+- **B-rolls d'une marque tierce** : Roosevelt choisit « extraits courts + crédit ». Direct X de 31 min en 4K (16 Mb/s) trop lourd → 480p
+  pour repérer (planches 1 image / 15 s puis 1-2 i/s), puis seulement les passages utiles en 1080p (`--download-sections`).
+- **Pièges** : coup de fouet appliqué AVANT chaque coupe (tout flou) → ne compter que les coupes passées ; clips officiels avec sous-titres
+  intégrés (« Road Mode ») → les masquer ; recadrage vertical d'une voiture entière = capot seul → plan 16:9 posé au centre sur fond flou.
+- **Rappel** : répondre en français (Roosevelt l'a demandé).
+
+## 2026-10-17 · Récolte : Tesla Roadster v1.1 et v2 (retours de Roosevelt, 16/10 après-midi)
+- **Validé** : l'intro, l'animation, le design, les polices (« j'aime l'animation, j'aime le design »).
+- **Rejeté (v1)** : le @ TikTok à l'écran (il finit par « 1 » sur TikTok, pas sur Facebook → confusion dans la recherche) → v1.1 avec le
+  nom seul.
+- **Rejeté (v1)** : aucune démo laissée visible : la voix parlait par-dessus chaque plan. « Ces deux démos devaient être bien visibles sans
+  bavarder. Même si la vidéo va jusqu'à une heure. » → v2 : 2 scènes de démo SANS VOIX (envol + atterrissage 9,6 s ; saut par-dessus un
+  camion, 2 angles, 12 s), insérées comme `inserts` de la timeline voix ; même voix, même musique ; v2 = 54,9 s, −14,3 LUFS.
+- **Demandé** : sa photo + son nom présents toute la vidéo « comme marque » → signature permanente en haut à gauche (pilule floutée,
+  avatar rond dont l'anneau rouge respire avec l'enveloppe de la voix).
+- **Brique** : scène « LA DÉMO · SANS COUPE » : même plan flou et sombre en fond, cadre 4:5 net bordé de rouge qui s'ouvre en volet,
+  pastille rouge qui clignote, compteur « ● REPLAY 00:SS:II », étiquette d'angle (« ANGLE 1 · PROFIL ») quand on change de prise de vue.
+- **Piège (après livraison)** : TikTok a classé la vidéo « basse résolution » → recadrages verticaux pris dans du 1080p puis agrandis.
+  Règle : source 4K + rendu 2160×3840 (déjà noté dans `pieges.md`).
+- **Modèle** : `render.mjs` et `stills.mjs` reprennent le repli automatique sur le Chrome installé (le projet l'avait, pas le modèle).

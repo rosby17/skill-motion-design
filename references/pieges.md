@@ -20,3 +20,5 @@
 - **« Executable doesn't exist » au rendu** : le cache `~/Library/Caches/ms-playwright` a disparu (nettoyage disque) → repli sur le Chrome
   installé : `chromium.launch(fs.existsSync(cache) ? {} : { channel: 'chrome' })` ; en tâche automatique, ne rien télécharger sans accord
   (la vraie réparation est `npx playwright install chromium`).
+- **Vidéo « floue » signalée par TikTok** : plans recadrés en vertical dans une source 1080p (bande de 608 px agrandie ×1,8). Prendre la source
+  4K (yt-dlp : format le plus haut, `--download-sections` pour ne prendre que les passages utiles), rendre en 2160×3840 (deviceScaleFactor 2).

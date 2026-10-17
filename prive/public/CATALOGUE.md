@@ -16,4 +16,5 @@ au projet suivant, partez du plus proche.
 | Lancement d'un SaaS de voix IA | pub + film | `film.html` + `render.mjs` | Interfaces du produit, animation de logo officielle réutilisée partout |
 | Pub d'une formation en ligne (Meta Ads) | 33 s, 9:16 + 1:1 | HTML + Playwright | Version musique seule pour les campagnes ; pub intemporelle |
 | Vidéo « motion designer » (présentation de services) | 16:9 + 9:16 | `film.html` | Charte sombre + un accent ; aucun nom de client ; appel à l'action WhatsApp + QR |
+| Actu tech TikTok (lancement d'un véhicule) | 55 s, 9:16 | `index.html` | B-rolls officiels (repérage basse déf. puis passages utiles), démos longues sans voix (scène « REPLAY » cadre 4:5 sur fond flou), signature permanente photo + nom, duel « A ou B » |
 | Chaînes YouTube longues (santé, astuces, foot, prière) | 10-25 min | `montage.py` + `textes.py` | Images calées phrase par phrase, sous-titres karaoké + .srt, plusieurs musiques, fond d'univers (stade), HEVC pour le grain |

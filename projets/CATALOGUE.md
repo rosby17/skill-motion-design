@@ -21,4 +21,6 @@ Chemins relatifs à `~/Documents/Motion/`. Moteur = fichier à copier pour déma
 | `YOUTUBE/ASTUCES-MAISON/HIDDENFIX/_montage` | Astuces 13 min | `montage.py`, `textes.py` | Images calées phrase par phrase, sous-titres karaoké + .srt |
 | `YOUTUBE/RELIGION/RIVIERE-DE-GRACE` | Prière 20 min (grain, particules) | moteur générique | HEVC 3 Mb/s pour les vidéos à grain |
 
+| `YOUTUBE/BUSINESS-ONLINE/roosevelt-mogo/_projets-actifs/tesla-roadster-9x16` | Actu tech TikTok (Tesla Roadster), v2 55 s, 9:16 | `index.html` (9:16 seul) | B-rolls officiels d'une marque tierce (direct X repéré en 480p puis passages coupés en 1080p avec yt-dlp `--download-sections`), plans 16:9 posés au centre sur fond flou, arrêt sur image dans un média (`hold`), coup de fouet à chaque coupe, chrono / compteur / frise, duel « A ou B » + bulle de commentaire avec avatar ; v2 : 2 démos sans voix (scène « REPLAY » cadre 4:5 sur fond flou, `inserts`), signature permanente photo + nom |
+
 Ajouter une ligne à chaque nouveau projet (voir `APPRENTISSAGE.md`).

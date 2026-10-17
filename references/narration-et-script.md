@@ -32,6 +32,9 @@ Analyse d'une pub de référence qui convertit (≈ 55 s) :
 
 Principes : questions courtes qui découpent la vidéo en chapitres ; chaque fonction montrée par l'interface RÉELLE ; une preuve
 chiffrée honnête (un chrono, une capture) ; fin posée (logo + signature + slogan tenu 3 s) ; appel à l'action concret (essai, site).
+- **Laisser respirer la démo** : quand la vidéo montre une vraie démonstration (produit, véhicule, geste), lui donner une scène longue
+  SANS VOIX (8-12 s, plan entier, musique seule) : c'est ce que le public est venu voir ; parler par-dessus chaque plan a été rejeté,
+  même si la vidéo s'allonge.
 
 ## Spot client (formation, santé, école, commerce)
 1. Accroche sur le besoin du public (« Mesdames… », « Vous voulez… ? »).

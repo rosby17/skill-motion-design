@@ -10,7 +10,7 @@ const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-fr
   '-ss', String(t0), '-t', String(t1 - t0), '-i', 'audio/mix.wav',
   '-c:v', 'libx264', '-preset', 'slow', '-crf', '20', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-r', String(FPS),
   '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
-const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: W, height: H } });
+const b = await chromium.launch().catch(() => chromium.launch({ channel: 'chrome' })); const pg = await b.newPage({ viewport: { width: W, height: H } });
 pg.on('pageerror', e => console.error('page:', e.message));
 await pg.goto('file://' + path.resolve('index.html') + '?render&f=' + f); await pg.evaluate(() => window.ready);
 const T0 = Date.now();

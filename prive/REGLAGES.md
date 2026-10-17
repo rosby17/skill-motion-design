@@ -26,3 +26,15 @@ iziVoice : orange `#F6561B`, marine `#232B33`, fond `#0A0C0F`, Neue Montreal, an
 - Jamais iziVoice pour les images (10/10/2026) : prompts ChatGPT + file.
 - Il valide une vidéo avant qu'on structure la suivante ; attention aux crédits.
 - Les noms de clients restent dans le catalogue interne, jamais dans un contenu publié.
+
+## Vidéos verticales tech de Roosevelt (TikTok monétisé, Reels, Shorts, Facebook) — validé le 16/10/2026
+- **Durée** : toujours plus d'1 min (monétisation TikTok), viser 1 min 10 – 1 min 20, 5 min maximum.
+- **Modèle** : `YOUTUBE/BUSINESS-ONLINE/roosevelt-mogo/_projets-actifs/tesla-roadster-9x16/index.html` (charte noir/rouge, Neue Montreal, voix
+  `clone_2665237`, coup de fouet aux coupes, fil rouge, duel « A ou B » + bulle de commentaire).
+- **Signature permanente** : photo ronde (anneau rouge qui respire avec la voix) + « Roosevelt Mogo ». JAMAIS le @ (TikTok finit par « 1 »,
+  Facebook non → confusion).
+- **Démos réelles laissées sans voix** (plans longs, « sans bavarder »), même si la vidéo s'allonge.
+- **Promo quand c'est pertinent** : formation « Motion design avec l'IA » (roosevelt-formation.tools-cl.com), iziVoice, prestations du studio.
+- **Qualité (16/10, TikTok a signalé la vidéo Roadster comme « basse résolution »)** : rendu vertical en **4K 2160×3840** (même scène
+  1080×1920, `deviceScaleFactor: 2`), b-rolls TOUJOURS téléchargés dans la meilleure qualité disponible (4K), et jamais de plan agrandi :
+  un recadrage vertical d'une source 16:9 doit venir d'une source 4K (bande de 1215×2160 → 2160×3840 sans agrandissement… ou 1080×1920 au minimum).

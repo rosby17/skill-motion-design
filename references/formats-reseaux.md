@@ -10,6 +10,13 @@ contrôle les autres formats que s'ils sont demandés : chaque format en plus co
 | 4:5 | 1080×1350 | Fil Facebook / Instagram mobile (le plus d'espace à l'écran) | 30 |
 | 1:1 | 1080×1080 | Fil, carrousels, emplacements carrés | 30 |
 
+## Qualité et durée sur les réseaux verticaux
+- **Rendre le 9:16 en 2160×3840** (même mise en page 1080×1920, `deviceScaleFactor: 2`) dès qu'il y a des vidéos sources : en 1080p, un
+  recadrage vertical d'une source 16:9 est agrandi ×1,8 et TikTok marque la vidéo « basse résolution ».
+- **Sources en 4K** (format le plus haut, seulement les passages utiles) ; un plan 16:9 qu'on ne peut pas recadrer se pose au centre
+  sur un fond flou du même plan.
+- **Plus d'1 minute** pour une vidéo TikTok qu'on veut monétiser (programme créateurs) ; viser 1 min 10 – 1 min 20.
+
 ## Dans le moteur
 - `?f=169|916|11|45`, `W`/`H` selon le format, `L(valeur16:9, valeurVertical, valeurCarré)`, `Y()` pour les ordonnées.
 - 4:5 = mise en page carrée décalée de 135 px vers le bas (`OY`) avec fonds étendus : une seule mise en page à maintenir pour 2 formats.
