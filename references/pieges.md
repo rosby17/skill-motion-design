@@ -22,3 +22,5 @@
   (la vraie réparation est `npx playwright install chromium`).
 - **Vidéo « floue » signalée par TikTok** : plans recadrés en vertical dans une source 1080p (bande de 608 px agrandie ×1,8). Prendre la source
   4K (yt-dlp : format le plus haut, `--download-sections` pour ne prendre que les passages utiles), rendre en 2160×3840 (deviceScaleFactor 2).
+- **Fichiers temporaires** des outils (mix, planches) : dans `.tmp/` du projet, pas dans /tmp (vidé, partagé entre projets).
+- **Livrables dérivés** (PDF du script, vidéo sans voix) calés sur une ancienne durée : les refaire à chaque nouvelle version.

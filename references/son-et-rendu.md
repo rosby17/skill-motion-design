@@ -23,3 +23,7 @@
 - Temps indicatifs (Mac M1 Pro) : 84 s en 16:9 60 i/s ≈ 6-7 min ; 9:16 30 i/s ≈ 2,5 min ; 4:5 ≈ 2 min ; carré ≈ 1,5 min.
 - Plusieurs rendus : un script séquentiel (`tools/rendu-livraison.sh`) qui recale chaque voix puis rend chaque version.
 - Disque presque plein : copier un projet avec `cp -c` (clones APFS, aucun espace en plus).
+- **loudnorm en une passe** sort à −13 LUFS au lieu de −14 → mesurer après, corriger le gain (ou loudnorm en deux passes).
+- **Musique ≈ 13 dB sous la voix** : mesurer le niveau pendant la parole ET pendant les pauses ; « on écoute à peine » = voix trop basse, pas musique trop forte.
+- **Spot sans bruitages = pauvre** (rejeté) : ~100 bruitages calés sur les cues pour un spot de 2 min 30 (impacts, tampons, fouets, glitch) ; faire générer les bruitages propres à une scène (vibreur, notification, compteur).
+- **Rallonger ou raccourcir une musique** : sauter un nombre entier de mesures (8 ou 16) au milieu pour finir sur la vraie fin du morceau.

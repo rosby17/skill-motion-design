@@ -82,3 +82,34 @@ Les règles durables sont ensuite reportées dans `references/`.
 - **Piège (après livraison)** : TikTok a classé la vidéo « basse résolution » → recadrages verticaux pris dans du 1080p puis agrandis.
   Règle : source 4K + rendu 2160×3840 (déjà noté dans `pieges.md`).
 - **Modèle** : `render.mjs` et `stills.mjs` reprennent le repli automatique sur le Chrome installé (le projet l'avait, pas le modèle).
+
+## 2026-10-21 · École de la Fiscalité v2 (retours client + Roosevelt)
+- **Rejeté (client)** : la v1 ne citait que 4 modules sur 17, « pas les plus pertinents » ; « la vidéo ne l'aide pas ». Leçon : quand le
+  brief est un document complet (TDR), TOUT le programme doit être dit ET montré ; relire le document page par page avant d'écrire.
+- **Brique** : parcours « ligne de métro » (stations = modules, chapitres, compteur « 06 / 17 », barre en segments) + vue d'ensemble en grille.
+- **Voix en panne** : moteur monté sur une voix provisoire du Mac (`say -v Thomas`), puis remplacée par 4 prises iziVoice ; `tools/aligner.py`
+  aligne `cues.txt` (id|texte|texte tel que Whisper l'écrit : chiffres) sur la transcription → recalage automatique.
+- **Rejeté (Roosevelt)** : intro sans bruitages, ambiance sonore trop pauvre, musique de la v1, logo minuscule dans une pastille blanche.
+  → mots géants qui claquent + impacts/tampons/fouets/glitch, ~100 bruitages calés sur les cues, musique iziVoice avec drop calé sur le titre,
+  logo SANS fond et grand (version « Corporation en blanc » pour les fonds sombres, fondu selon la scène).
+- **Pièges** : zsh `$n:l` dans une chaîne (écrire `${n}`) ; loudnorm en une passe sort à −13 LUFS → corriger le gain après mesure.
+- **Rejeté (Roosevelt, son)** : « le volume est trop bas, on écoute à peine ». Cause : les prises iziVoice d'une même voix sortaient à −29 LUFS
+  (prises 1-3) et −15 LUFS (prise 4). Règle : mesurer CHAQUE prise (ebur128) et la ramener à ~−16 LUFS avant l'assemblage (gain après le
+  découpage des silences pour garder le calage), compresser la voix, musique ≈ 13 dB sous la voix (mesurer pendant la parole vs les pauses).
+
+## 2026-10-22 · Récolte : École de la Fiscalité v2 (voix clonées, intro refaite, voix du client)
+- **Voix** : clone de Roosevelt (21/10 soir) puis clone de M. Kessé, le formateur, créé à partir d'un vocal WhatsApp de 16 s (22/10 matin).
+  L'outil iziVoice « hd » tourne en réalité sur MiniMax speech-02-hd : impossible de choisir le moteur (Roosevelt voulait le Turbo).
+- **Rejeté (client + Roosevelt)** : la voix off, quelle qu'elle soit (« il aime la vidéo, pas la voix »). Le client enregistre lui-même :
+  livraison d'un PDF du script (19 phrases, temps de chaque phrase, conseils d'enregistrement) + de la vidéo SANS voix ; à réception, on
+  cale sa voix avec `tools/aligner.py`, puis mix + rendu.
+- **Piège** : le PDF du script et la vidéo sans voix étaient calés sur une durée (2 min 38) qui a changé ensuite (2 min 27, puis 2 min 34
+  avec la nouvelle intro) → à refaire à chaque changement de durée.
+- **Rejeté (Roosevelt)** : l'intro en liste de mots (« Redressement. Pénalités. Contrôle fiscal. ») n'accroche pas. Nouvelle intro mise en
+  scène : téléphone qui vibre, notification des impôts, « Êtes-vous prêt ? », 2 erreurs, facture en FCFA qui grimpe, « La bonne nouvelle :
+  la fiscalité, ça s'apprend », puis la citation (gardée).
+- **Musique** : nouvelle piste iziVoice « Audit Horizon », prise du début, 8 mesures sautées au milieu ; 5 bruitages iziVoice faits pour
+  l'intro (vibreur, notification, cœur, compteur, révélation).
+- **Prises assemblées** : décalage de chaque prise noté dans `decalages-<voix>.json` (refaire une prise sans tout recaler).
+- **Outils** : `mix.mjs` et `sheet.py` écrivent dans `.tmp/` du projet (plus dans /tmp) ; `render.mjs` se rabat sur Chrome (déjà au modèle).
+- **Modèle** : `tools/aligner.py` ajouté (cale un `cues.txt` sur la transcription au mot près, interpole chiffres et noms propres).

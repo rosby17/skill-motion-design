@@ -10,6 +10,9 @@
 - Les réglages de la voix choisie (identifiant, vitesse) sont dans `prive/REGLAGES.md` s'il existe.
 - Trouver une voix : `list_voices(language: fr, page_size: 300)` puis chercher dans le fichier (le résultat est trop gros pour le chat).
 - Ne jamais cloner la voix d'un tiers sans son accord (narrateur d'une pub de référence, etc.).
+- **Prises d'une même voix : volumes très différents** (−29 et −15 LUFS vus sur un même projet) → mesurer chaque prise (ebur128) et la ramener à ~−16 LUFS avant l'assemblage, gain appliqué après le découpage des silences pour garder le calage.
+- **Clone fait à partir d'un vocal court** (16 s WhatsApp) : possible, mais le client et Roosevelt ont rejeté le rendu ; l'outil iziVoice « hd » = MiniMax speech-02-hd, moteur non choisissable → prévenir avant de promettre un « Turbo ».
+- **Le client veut enregistrer lui-même** : lui livrer le script en PDF (une ligne par phrase, temps de début et durée, conseils : pièce calme, téléphone à 20 cm, une prise par phrase) + la vidéo sans voix ; à refaire dès que la durée change.
 
 ## Essais de voix
 - 4 à 6 voix sur le **même passage** (accroche + titre + offre), fichiers `0-actuelle.mp3`, `1-nom-style.mp3`… dans `audio/tests-voix/`,
@@ -33,3 +36,5 @@
 - Plusieurs voix possibles pour un même moteur : un fichier `voice-segments-<voix>.json` par voix ; changer de voix = relancer
   timeline + mix, les scènes suivent toutes seules.
 - Exemple complet : `modele/voice-segments-exemple.json`.
+- **Changer de voix sans tout recaler** : `cues.txt` (id|texte|texte tel que Whisper l'écrit, ex. chiffres) + `python3 tools/aligner.py voix.wav mots.json [tempo] [lead]` → `voice-segments.json` ; les mots non reconnus sont interpolés. Vérifier le score « N/M mots reconnus ».
+- **Plusieurs prises assemblées** : noter le début de chaque prise dans `decalages-<voix>.json` pour en refaire une seule.

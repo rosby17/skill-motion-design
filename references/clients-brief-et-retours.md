@@ -35,3 +35,4 @@
 - Une vitrine (le même spot dans ses formats côte à côte) montre le savoir-faire aux prospects : demander l'accord du client avant de
   le montrer, et avant de l'utiliser dans une formation payante.
 - Garder une copie pédagogique de chaque projet (brief, scripts, voix, musique, visuels, moteur, rendus, outils, leçons).
+- **Brief = document complet (TDR, programme)** : TOUT le contenu clé doit être dit ET montré (les 17 modules, pas 4 choisis au hasard) ; relire le document page par page avant d'écrire. Rejet client : « la vidéo ne l'aide pas ».

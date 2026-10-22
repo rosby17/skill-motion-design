@@ -35,3 +35,6 @@ Le but : que le client et les autres motion designers se disent « qui a fait ç
 ## Polices
 Une police géométrique moderne et lisible pour tous les textes (ex. Neue Montreal, à télécharger, ou Inter / Manrope en libre) ;
 éviter les polices condensées qui se déforment et les polices « titre » trop marquées pour les textes longs.
+- **Intro en liste de mots-chocs** (« Redressement. Pénalités. Contrôle. ») rejetée : n'accroche pas. Préférer une mini-scène vécue (téléphone qui vibre, notification, question au public, chiffre qui grimpe, puis « la bonne nouvelle »).
+- **Logo du client** : sans fond (jamais dans une pastille blanche) et grand ; version blanche sur les fonds sombres.
+- **Programme long (17 modules)** : « ligne de métro » (stations = modules, compteur 06 / 17, barre en segments) + vue d'ensemble en grille.
