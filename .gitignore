@@ -5,3 +5,4 @@ renders/
 .DS_Store
 outils/derniere-recolte.txt
 modele/assets/fonts/*.otf
+__pycache__/
