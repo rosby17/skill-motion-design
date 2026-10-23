@@ -38,3 +38,6 @@ Une police géométrique moderne et lisible pour tous les textes (ex. Neue Montr
 - **Intro en liste de mots-chocs** (« Redressement. Pénalités. Contrôle. ») rejetée : n'accroche pas. Préférer une mini-scène vécue (téléphone qui vibre, notification, question au public, chiffre qui grimpe, puis « la bonne nouvelle »).
 - **Logo du client** : sans fond (jamais dans une pastille blanche) et grand ; version blanche sur les fonds sombres.
 - **Programme long (17 modules)** : « ligne de métro » (stations = modules, compteur 06 / 17, barre en segments) + vue d'ensemble en grille.
+- **Groupe de plusieurs marques** : charte HYBRIDE, le cadre du groupe (couleurs, police) autour, chaque marque présentée dans SA propre charte (couleurs, police, motifs).
+- **Explication technique illustrée** : une métaphore abstraite (guichets, cases) ne suffit pas (rejet « manque d'illustrations ») : lui donner un personnage reconnaissable (mascotte officielle de la techno, avec son logo) dont le corps porte l'idée (tête en coupe = mémoire).
+- **Logo construit** : partir de la lettre-symbole du logo (elle arrive, pivote, se pose) puis faire sortir les autres lettres de derrière.

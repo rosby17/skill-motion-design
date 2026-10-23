@@ -2,7 +2,7 @@
 """Liste les projets motion modifiés depuis la dernière récolte du skill.
 Usage : python3 outils/recolter.py [--depuis AAAA-MM-JJ] [--sans-maj]
 """
-import os, sys, time, datetime
+import os, sys, time, datetime, glob
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 REPERE = os.path.join(ICI, "derniere-recolte.txt")
@@ -27,8 +27,9 @@ def depuis():
 def main():
     t0 = depuis()
     projets = {}
-    for r in RACINES:
-        base = os.path.join(MOTION, r)
+    # une racine peut être absolue, commencer par ~ ou contenir * (ex. ~/Documents/PROJETS CLIENTS/*/VIDEO)
+    bases = sorted({b for r in RACINES for b in glob.glob(os.path.join(MOTION, os.path.expanduser(r)))})
+    for base in bases:
         if not os.path.isdir(base):
             continue
         for p in sorted(os.listdir(base)):
@@ -47,7 +48,8 @@ def main():
                         except OSError:
                             pass
             if modifs:
-                projets[os.path.relpath(chemin, MOTION)] = modifs
+                rel = os.path.relpath(chemin, MOTION)
+                projets[chemin if rel.startswith("..") else rel] = modifs
     print("Récolte depuis", datetime.datetime.fromtimestamp(t0).strftime("%Y-%m-%d %H:%M"))
     if not projets:
         print("Rien de nouveau.")

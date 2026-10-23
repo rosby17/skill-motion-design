@@ -32,3 +32,5 @@ Page 4:5 sombre (charte du créateur) : 16:9 en haut, 9:16 + 4:5 + 1:1 en dessou
 tuile à l'autre, étapes « Script → Voix off IA → Motion design → 4 formats » en bas. Les rendus sont convertis en WebM VP9 `-g 10`
 (Chromium de Playwright ne lit pas le H.264) et recalés image par image (`video.currentTime` puis attente de `seeked`).
 Demander l'accord du client avant de publier la vitrine.
+- **Présentation d'entreprise ou vidéo institutionnelle pour YouTube** : 16:9 (le 9:16 par défaut vaut pour les spots réseaux) ; demander la destination avant de choisir.
+- **Short « réaction » rapide (sans motion design)** : alterner carte-commentaire (source floutée et assombrie + narration) et extraits courts crédités à l'écran avec leur son d'origine (loudnorm −16) ; textes en PNG posés en overlay ; pas de musique (actu sobre) ; finir sur une question clivante, reprise en commentaire épinglé. Script ffmpeg qui recale les cartes tout seul si la voix change.

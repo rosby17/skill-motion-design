@@ -113,3 +113,35 @@ Les règles durables sont ensuite reportées dans `references/`.
 - **Prises assemblées** : décalage de chaque prise noté dans `decalages-<voix>.json` (refaire une prise sans tout recaler).
 - **Outils** : `mix.mjs` et `sheet.py` écrivent dans `.tmp/` du projet (plus dans /tmp) ; `render.mjs` se rabat sur Chrome (déjà au modèle).
 - **Modèle** : `tools/aligner.py` ajouté (cale un `cues.txt` sur la transcription au mot près, interpole chiffres et noms propres).
+
+## 2026-10-22 · Roosevelt Mogo, réel actu « PHP2Shell » (faille PHP critique)
+- **Demande** : réel vertical d'actu tech « comme la vidéo Tesla », mais Roosevelt a précisé en cours de route : « pas forcément tout motion design, il faut un peu de réalisme — images, vidéos, illustrations d'Internet, terminal, exploit ». → mélange de vrais plans récupérés sur le web ET de motion design, pas 100 % recréé.
+- **Vrais plans** : démos officielles de l'exploit par Wiz Research récupérées sur YouTube (yt-dlp, 3 clips WordPress/Joomla/Drupal 18 s, terminal `PRE-AUTH RCE CONFIRMED`), ré-encodées en VP9 pour un calage image exact ; bannière + schémas RCE/mémoire de l'article Wiz (datocms-assets, pleine résolution) ; captures en direct via un petit `tools/capture.mjs` Playwright (impots.gouv.fr en page de maintenance, alerte php.net, presse FR) avec masquage des bandeaux cookies sans les accepter. Crédits à l'écran par scène (« Démo : Wiz Research », « Source : php.net »…).
+- **Vérifier les faits avant d'écrire** : l'audio dicté disait « 70 % des sites, impôts + Météo France down » — tout confirmé par WebSearch (Wiz, Sansec, CERT-FR, presse FR) : PHP2Shell, CVE-2026-109618/-109619, CVSS 9,2, correctif 21/10, versions 8.2.35/8.3.36/8.4.27/8.5.12.
+- **Métaphore pédagogique** : le use-after-free expliqué par un « bureau à guichets » (workers PHP) qui oublie de ranger un dossier → le pirate glisse le sien à l'adresse libérée. Brique motion design neuve (guichets, dossier jaune qui circule, dossier rouge du pirate, flèche d'adresse, flash d'erreur), pilotée par les cues.
+- **Voix** : minimax (clone) prononçait mal « PHP2Shell » et épelait mal les versions ; phrase des versions refaite en prise 2 (« huit point deux point trente-cinq »), greffée (×1.25, +1.4 dB) sur la prise 1, et une pause de 2,8 s coupée au milieu. Transcription mlx-whisper au mot près pour le calage.
+- **Durée** : 1 min 38 (règle TikTok > 1 min). Démo de l'exploit laissée ~12 s SANS VOIX (règle Tesla « laisse la démo parler »). Rendu 4K 2160×3840 via `render.mjs` + `deviceScaleFactor:2` (REGLAGES 16/10).
+- **ADN** : pivot du 22/10 (« praticien IA généraliste », périmètre élargi au-delà du motion design) → un sujet cybersécurité/actu colle parfaitement au nouveau positionnement.
+## 2026-10-23 · Récolte : PHP2Shell v2/v3, short « affaire IA », Kaspy présentation, Groupe Mideh v1→v3, rangement clients
+- **Rangement** : les vidéos clients ont quitté `Motion/clients/` pour `~/Documents/PROJETS CLIENTS/<CLIENT>/VIDEO/` → `outils/recolter.py`
+  accepte maintenant des racines absolues, `~` et `*` (`prive/racines.txt`) ; sans ça, 4 projets clients auraient été oubliés.
+- **PHP2Shell v2 (rejeté v1)** : son et musique « pas dans l'univers hacking », partie « bureau / workers » trop peu illustrée →
+  musique cyber iziVoice (coup calé sur le nom de la faille), 7 bruitages cyber générés (glitch, bips, alarme, accès, coupure), 54 effets
+  calés sur les mots, musique remontée pendant la démo muette ; scène refaite avec la mascotte officielle (éléphant PHP) dont la tête en
+  coupe = la mémoire, guichets reliés au cerveau, pirate encapuchonné, mascotte « possédée » en rouge à l'exécution.
+- **PHP2Shell v3** : Roosevelt demande la voix des pubs KappGen (devient la voix par défaut de sa chaîne) ; 5 morceaux vérifiés par
+  transcription, assemblés par `tools/voix-kappgen.py` qui écrit aussi `voice-segments.json` (bornes au mot près) → 98 s → 85 s.
+- **Short « affaire IA / maison d'édition »** : montage BASIQUE et rapide demandé (pas de motion design) : `build.py` ffmpeg alterne
+  carte-commentaire (source floutée et assombrie + narration) et 4 extraits Radio-Canada crédités (son d'origine, loudnorm −16) ; textes
+  en PNG Pillow (`tools/cartes.py`, mots rouges entre crochets) posés en overlay ; pas de musique ; question clivante + commentaire épinglé.
+- **Kaspy présentation (16:9, 1 min 54)** : passée de 9:16 à 16:9 « c'est pour YouTube » ; voix provisoire du Mac rejetée → voix iziVoice
+  HD de la vidéo précédente du client ; « c'est une vidéo institutionnelle » → musique corporate (piano + cordes), bruitages feutrés (plus
+  de glitch ni de fouets) ; 3 phrases revoicées seules et recollées (« Finances » au lieu de « Chiffres », nom du fondateur, « AI » dit
+  à l'anglaise grâce à l'écriture « Eï-Aï », contrôlé par transcription anglaise) ; photo HD du fondateur extraite de la couverture PDF
+  de son livre (la photo envoyée faisait 250 px).
+- **Groupe universitaire (3 écoles), 16:9** : v1 (urgent, 1 h 30) puis v2 (prononciation d'un sigle réécrite, pauses ajoutées, globe 3D
+  à points, logo construit depuis sa lettre-symbole) → **v2 rejetée par le client**. v3 : repartir de SON spot existant (sa narration,
+  10 plans B-roll propres découpés sans texte incrusté, lus en séquences d'images 25 i/s), charte HYBRIDE (cadre du groupe + chaque
+  école dans sa propre charte) ; un mot avalé par la voix (« France ») → phrase refaite seule.
+- **Pièges** : la voix clone MiniMax avale parfois le dernier mot d'une phrase ou dit un sigle à l'anglaise → vérifier chaque mot-clé
+  dans la transcription ; garder chaque ancienne voix assemblée avant un recollage (`voix-…-avant-xxx.wav`).

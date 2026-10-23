@@ -11,10 +11,14 @@ Ce fichier remplace `REGLAGES.exemple.md` dans la version privée du skill. Le l
 - Avatar 3D de Roosevelt : `YOUTUBE/BUSINESS-ONLINE/roosevelt-mogo/_projets-actifs/tuto-claude-code-motion/sprites/avatar-*.png`.
 
 ## Voix iziVoice déjà utilisées
+- **VOIX PAR DÉFAUT DE LA CHAÎNE ROOSEVELT MOGO (décision du 22/10) : `clone_2676830` (voix des pubs KappGen), tempo 1.15.**
+  Roosevelt n'aime plus l'ancienne voix `clone_2665237` (« The Last Game »). Utiliser `clone_2676830` par défaut pour TOUTES ses
+  vidéos. Vérifier CHAQUE prise par transcription : cette voix récite parfois une autre pub et peut mal prononcer sigles/versions.
+- Ancienne voix (ne plus utiliser par défaut) : clone « The Last Game » `clone_2665237`.
+- Voix iziVoice HD (ElevenLabs multilingual v2) des vidéos Kaspy (École de la Fiscalité, présentation) : `IbbR6Av0dWuQJS0b8JVT`, vitesse 1.0.
+- Clones du groupe universitaire (MiniMax) : `clone_2705660` (v1-v2), `clone_2705762` (v3).
 - Clone choisi pour une formation (spot 4 formats, 08/10) : `clone_2680509`, tempo 1.0.
 - Benjamin - Clear and Engaging `F9KUTOne5xOKqAbIU7yg` (vitesse 0.84, +3 % au montage) ; Emilie - Pro ; Fatou (voix africaine francophone).
-- Clone de Roosevelt « The Last Game » `clone_2665237` (vidéos iziVoice) ; voix des pubs KappGen `clone_2676830` à 1.15 (vérifier
-  chaque prise : il récite parfois une autre pub).
 
 ## Charte de Roosevelt (ses propres vidéos)
 Fond `#0D0D0D`, cartes `#141414` / `#1E1E1E`, halo rouge, accent unique `#C8102E`, texte `#FAFAFA`, police Neue Montreal (installée

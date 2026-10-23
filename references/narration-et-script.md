@@ -58,3 +58,4 @@ jamais de diagnostic ni de promesse miracle sur la santé. Voir `videos-longues.
 ## Retours sur le script
 Noter les retours mot pour mot, puis réécrire. Exemples de retours qui améliorent un script : élargir la cible, montrer l'orchestration
 plutôt que « l'outil fait tout », ajouter l'identité de la marque, retirer les gains chiffrés risqués, finir sur un slogan en 3 temps.
+- **Sigle anglais dit à la française par la voix** : l'écrire comme il se prononce (« AI » → « Eï-Aï »), garder l'orthographe normale à l'écran.

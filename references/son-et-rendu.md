@@ -27,3 +27,5 @@
 - **Musique ≈ 13 dB sous la voix** : mesurer le niveau pendant la parole ET pendant les pauses ; « on écoute à peine » = voix trop basse, pas musique trop forte.
 - **Spot sans bruitages = pauvre** (rejeté) : ~100 bruitages calés sur les cues pour un spot de 2 min 30 (impacts, tampons, fouets, glitch) ; faire générer les bruitages propres à une scène (vibreur, notification, compteur).
 - **Rallonger ou raccourcir une musique** : sauter un nombre entier de mesures (8 ou 16) au milieu pour finir sur la vraie fin du morceau.
+- **Univers sonore = univers du sujet** : un sujet hacking demande musique et bruitages « cyber » (glitch, bips, alarme, accès refusé) ; une vidéo institutionnelle demande une musique corporate (piano, cordes) et des bruitages feutrés, sans glitch ni fouets. Rejeté deux fois quand le son ne collait pas au sujet.
+- **Démo muette** : remonter la musique pendant la démo sans voix (sinon un trou de niveau).

@@ -24,3 +24,5 @@
   4K (yt-dlp : format le plus haut, `--download-sections` pour ne prendre que les passages utiles), rendre en 2160×3840 (deviceScaleFactor 2).
 - **Fichiers temporaires** des outils (mix, planches) : dans `.tmp/` du projet, pas dans /tmp (vidé, partagé entre projets).
 - **Livrables dérivés** (PDF du script, vidéo sans voix) calés sur une ancienne durée : les refaire à chaque nouvelle version.
+- **Dossiers déplacés** (rangement) : les outils qui surveillent des chemins fixes (récolte, tâches planifiées) ratent les projets sans erreur visible ; mettre à jour leurs racines le jour même.
+- **Plans vidéo dans le moteur** : extraits en séquences d'images (25 i/s) lues image par image, calage exact au rendu.

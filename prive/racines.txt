@@ -1,5 +1,7 @@
-# Dossiers surveillés par outils/recolter.py (relatifs à ~/Documents/Motion)
-clients
-izivoice
+# Dossiers surveillés par outils/recolter.py (relatifs à ~/Documents/Motion, ou absolus / ~ ; * accepté)
+# Depuis le 23/10, les vidéos clients sont dans ~/Documents/PROJETS CLIENTS/<CLIENT>/VIDEO/ (plus de Motion/clients).
+~/Documents/PROJETS CLIENTS/*/VIDEO
+~/Documents/PROJETS CLIENTS/*/*/VIDEO
+IZIVOICE
 _formations
 YOUTUBE/BUSINESS-ONLINE/roosevelt-mogo/_projets-actifs

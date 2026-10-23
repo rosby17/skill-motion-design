@@ -18,3 +18,7 @@ au projet suivant, partez du plus proche.
 | Vidéo « motion designer » (présentation de services) | 16:9 + 9:16 | `film.html` | Charte sombre + un accent ; aucun nom de client ; appel à l'action WhatsApp + QR |
 | Actu tech TikTok (lancement d'un véhicule) | 55 s, 9:16 | `index.html` | B-rolls officiels (repérage basse déf. puis passages utiles), démos longues sans voix (scène « REPLAY » cadre 4:5 sur fond flou), signature permanente photo + nom, duel « A ou B » |
 | Chaînes YouTube longues (santé, astuces, foot, prière) | 10-25 min | `montage.py` + `textes.py` | Images calées phrase par phrase, sous-titres karaoké + .srt, plusieurs musiques, fond d'univers (stade), HEVC pour le grain |
+| Actu cybersécurité TikTok (faille d'un langage web) | 85-98 s, 9:16 | `index.html` | Vrais plans (démo d'exploit, captures de sites en maintenance, schémas d'article) + motion design ; mascotte de la techno pour expliquer un bug mémoire ; univers sonore « cyber » |
+| Short « réaction » d'actualité | 48 s, 9:16 | `build.py` ffmpeg | Sans motion design : cartes-commentaire ↔ extraits crédités, textes PNG, question clivante |
+| Présentation d'entreprise (finance + branche tech) | 1 min 54, 16:9 | `index.html` | Fil rouge tiré du logo, mur de services, marque fille dans sa charte, ton institutionnel (musique corporate, bruitages feutrés) |
+| Vidéo institutionnelle d'un groupe d'écoles | ≈ 2 min, 16:9 | `index.html` | v3 bâtie sur le spot existant du client (sa narration, ses plans), charte hybride par école, globe 3D à points |

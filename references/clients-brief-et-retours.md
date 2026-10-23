@@ -36,3 +36,6 @@
   le montrer, et avant de l'utiliser dans une formation payante.
 - Garder une copie pédagogique de chaque projet (brief, scripts, voix, musique, visuels, moteur, rendus, outils, leçons).
 - **Brief = document complet (TDR, programme)** : TOUT le contenu clé doit être dit ET montré (les 17 modules, pas 4 choisis au hasard) ; relire le document page par page avant d'écrire. Rejet client : « la vidéo ne l'aide pas ».
+- **v2 refaite de zéro et rejetée** : repartir du matériel du client lui-même (son ancien spot : sa narration, ses plans) plutôt que d'inventer une 3e fois ; découper ses plans propres (sans texte incrusté).
+- **Photo trop petite** (250 px envoyée par WhatsApp) : chercher une version HD dans les documents imprimés du client (couverture de livre PDF, plaquette) avant d'agrandir.
+- **« C'est une vidéo institutionnelle »** = ton posé : musique corporate, bruitages discrets, pas d'effets de pub TikTok.

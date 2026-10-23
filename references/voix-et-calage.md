@@ -38,3 +38,5 @@
 - Exemple complet : `modele/voice-segments-exemple.json`.
 - **Changer de voix sans tout recaler** : `cues.txt` (id|texte|texte tel que Whisper l'écrit, ex. chiffres) + `python3 tools/aligner.py voix.wav mots.json [tempo] [lead]` → `voice-segments.json` ; les mots non reconnus sont interpolés. Vérifier le score « N/M mots reconnus ».
 - **Plusieurs prises assemblées** : noter le début de chaque prise dans `decalages-<voix>.json` pour en refaire une seule.
+- **Phrase ratée (mot avalé, nom mal dit, sigle à l'anglaise)** : revoicer la phrase seule, la recoller dans la voix assemblée en gardant l'ancienne (`voix-…-avant-xxx.wav`), contrôler par transcription (en anglais pour un sigle anglais). Les clones MiniMax avalent parfois le dernier mot d'une phrase : vérifier chaque mot-clé (pays, nom, chiffre).
+- **Voix en morceaux** : un petit script qui rogne chaque morceau au premier/dernier mot transcrit, ajoute les pauses voulues et écrit directement `voice-segments.json` (repères au mot près) : changer de voix = relancer le script.
