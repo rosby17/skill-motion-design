@@ -39,3 +39,4 @@
 - **v2 refaite de zéro et rejetée** : repartir du matériel du client lui-même (son ancien spot : sa narration, ses plans) plutôt que d'inventer une 3e fois ; découper ses plans propres (sans texte incrusté).
 - **Photo trop petite** (250 px envoyée par WhatsApp) : chercher une version HD dans les documents imprimés du client (couverture de livre PDF, plaquette) avant d'agrandir.
 - **« C'est une vidéo institutionnelle »** = ton posé : musique corporate, bruitages discrets, pas d'effets de pub TikTok.
+- **« Gardez mon spot tel quel »** : ne pas réécrire ni reformuler la vidéo existante du client ; livrer son spot INTACT + une suite collée à la fin (le client tient à ce qu'il a déjà validé).

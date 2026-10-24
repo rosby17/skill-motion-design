@@ -29,3 +29,4 @@
 - **Rallonger ou raccourcir une musique** : sauter un nombre entier de mesures (8 ou 16) au milieu pour finir sur la vraie fin du morceau.
 - **Univers sonore = univers du sujet** : un sujet hacking demande musique et bruitages « cyber » (glitch, bips, alarme, accès refusé) ; une vidéo institutionnelle demande une musique corporate (piano, cordes) et des bruitages feutrés, sans glitch ni fouets. Rejeté deux fois quand le son ne collait pas au sujet.
 - **Démo muette** : remonter la musique pendant la démo sans voix (sinon un trou de niveau).
+- **Suite collée à une vidéo existante** : mesurer le LUFS de la vidéo d'origine et normaliser la suite au MÊME niveau (ex. −15,6 au lieu de −14), sinon saut de volume au raccord ; démarrer la suite sur l'image de fin de l'original.

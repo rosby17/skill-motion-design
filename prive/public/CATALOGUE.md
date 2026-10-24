@@ -22,3 +22,4 @@ au projet suivant, partez du plus proche.
 | Short « réaction » d'actualité | 48 s, 9:16 | `build.py` ffmpeg | Sans motion design : cartes-commentaire ↔ extraits crédités, textes PNG, question clivante |
 | Présentation d'entreprise (finance + branche tech) | 1 min 54, 16:9 | `index.html` | Fil rouge tiré du logo, mur de services, marque fille dans sa charte, ton institutionnel (musique corporate, bruitages feutrés) |
 | Vidéo institutionnelle d'un groupe d'écoles | ≈ 2 min, 16:9 | `index.html` | v3 bâtie sur le spot existant du client (sa narration, ses plans), charte hybride par école, globe 3D à points |
+| Suite d'une vidéo existante du client | 2 min 17, 16:9 | `index.html` | Spot d'origine intact + suite collée, raccord sur l'image de fin, mix au niveau sonore de l'original |

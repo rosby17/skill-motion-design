@@ -145,3 +145,15 @@ Les règles durables sont ensuite reportées dans `references/`.
   école dans sa propre charte) ; un mot avalé par la voix (« France ») → phrase refaite seule.
 - **Pièges** : la voix clone MiniMax avale parfois le dernier mot d'une phrase ou dit un sigle à l'anglaise → vérifier chaque mot-clé
   dans la transcription ; garder chaque ancienne voix assemblée avant un recollage (`voix-…-avant-xxx.wav`).
+
+## 2026-10-24 · Récolte : Groupe universitaire v4 (spot du client intact + suite)
+- **Rejeté (client, v3)** : son spot d'origine reformulé au début, et la présentation du fondateur. Il veut garder SON spot tel quel et
+  seulement une SUITE pour les autres écoles. → v4 = spot du client INTACT (87,9 s, son d'origine) + suite de 49,5 s (2 écoles + signature),
+  collés par concaténation ffmpeg. **Validé par Roosevelt (23/10)**, envoi au client à faire.
+- **Raccord** : la suite démarre sur l'image de fin du spot (fond blanc) puis un volet ouvre la 1re école ; mix de la suite à −15,6 LUFS,
+  le niveau mesuré du spot du client (pas −14), pour qu'on n'entende aucun saut de volume au raccord.
+- **Prononciation** : la voix disait le nom d'une école « Negza » → réécrit « Nèksa » pour la voix (orthographe normale à l'écran) et les
+  2 phrases concernées refaites avec le clone (vitesse 1.2), recollées aux prises d'origine ; `cues.txt` à 3 colonnes (texte pour la voix |
+  texte tel que la transcription l'écrit) pour que `aligner.py` retrouve les mots.
+- **Correction visuelle** : pastilles de pays posées devant le décor (colonnade) au lieu de derrière.
+- **Modèle** : rien de neuf (les outils du projet sont des versions plus anciennes de ceux du modèle).
