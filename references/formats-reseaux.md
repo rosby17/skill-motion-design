@@ -34,3 +34,8 @@ tuile à l'autre, étapes « Script → Voix off IA → Motion design → 4 form
 Demander l'accord du client avant de publier la vitrine.
 - **Présentation d'entreprise ou vidéo institutionnelle pour YouTube** : 16:9 (le 9:16 par défaut vaut pour les spots réseaux) ; demander la destination avant de choisir.
 - **Short « réaction » rapide (sans motion design)** : alterner carte-commentaire (source floutée et assombrie + narration) et extraits courts crédités à l'écran avec leur son d'origine (loudnorm −16) ; textes en PNG posés en overlay ; pas de musique (actu sobre) ; finir sur une question clivante, reprise en commentaire épinglé. Script ffmpeg qui recale les cartes tout seul si la voix change.
+
+## Durées de partage (appris le 27/10/2026)
+- WhatsApp : une vidéo de plus de 3 min arrive coupée chez le destinataire → version « partage » ≤ 3 min (couper d'abord
+  la démo pas à pas, garder l'histoire et l'objectif ; resserrer les silences de 40 %), et garder la version longue pour YouTube.
+- Le QR code se montre AU MOMENT de l'action (« scannez ce code » avant « touchez le bouton ») ET en rappel à la fin.

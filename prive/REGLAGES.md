@@ -42,3 +42,23 @@ iziVoice : orange `#F6561B`, marine `#232B33`, fond `#0A0C0F`, Neue Montreal, an
 - **Qualité (16/10, TikTok a signalé la vidéo Roadster comme « basse résolution »)** : rendu vertical en **4K 2160×3840** (même scène
   1080×1920, `deviceScaleFactor: 2`), b-rolls TOUJOURS téléchargés dans la meilleure qualité disponible (4K), et jamais de plan agrandi :
   un recadrage vertical d'une source 16:9 doit venir d'une source 4K (bande de 1215×2160 → 2160×3840 sans agrandissement… ou 1080×1920 au minimum).
+
+## Prononciation de la marque iziVoice (corrigée par Roosevelt le 27/10/2026, vidéo IziVoice Agent)
+- Écrire « Izi Voïce » (ou « Izivoïce ») pour la voix, JAMAIS « IziVoice » brut ; l'orthographe normale reste à l'écran.
+- JAMAIS de points de suspension avant ou dans le nom (« Voici… Izi Voïce Agent ! ») : la voix étire chaque mot
+  (0,6 s par mot mesurés), le nom sonne haché et « timide ». Écrire « Voici Izi Voïce Agent. » d'une traite.
+- Adresse : « studio, point, izi voïce, point, app » (virgules = petites pauses). « point appe » ou « .app » donnaient « ap ».
+- Contrôle : la transcription doit donner « Easy Voice » et chaque mot du nom doit durer moins de 0,4 s (mlx-whisper, mots horodatés).
+
+## Vidéos IziVoice : appel à l'action obligatoire (règle de Roosevelt, 27/10/2026)
+- TOUTE vidéo de motion design IziVoice finit par un appel à l'action : l'adresse du site ET un QR code qui mène directement
+  à la page du produit mis en avant (ex. Agent → https://studio.izivoice.app/agent). « Ce qu'on vend, c'est un site web :
+  il faut faciliter l'accès. » Les gens mettent la vidéo en pause et scannent.
+- Le QR reste au moins 5 s à l'écran (correction d'erreur H si un logo est posé au centre). Générer le QR avec le paquet
+  `qrcode` (déjà installé dans le dépôt IziVoice : `node_modules/qrcode`), en SVG, dans `assets/` du projet.
+
+## Langues locales dans la voix off (Roosevelt, 27/10/2026, vidéo IziVoice Racines)
+- Ghomálá' (sa langue maternelle) : écrire « le Romalà ! » pour la voix `clone_2676830` (le « gh » ne se dit pas G, appui sur le « la »).
+  « Le plus proche, pas parfait ». Un nom de langue mal prononcé décrédibilise IziVoice : toujours proposer plusieurs écritures à l'écoute.
+- Grand-mère de Roosevelt : Kaptche Madeleine. Sa mère, soignante, fait accoucher les femmes (anecdote de la patiente qui ne parlait que le foulfouldé).
+- Vidéos à partager sur WhatsApp : 3 min maximum (au-delà, la vidéo est coupée à la réception) ; garder une version longue pour YouTube.

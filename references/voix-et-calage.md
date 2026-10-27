@@ -40,3 +40,12 @@
 - **Plusieurs prises assemblées** : noter le début de chaque prise dans `decalages-<voix>.json` pour en refaire une seule.
 - **Phrase ratée (mot avalé, nom mal dit, sigle à l'anglaise)** : revoicer la phrase seule, la recoller dans la voix assemblée en gardant l'ancienne (`voix-…-avant-xxx.wav`), contrôler par transcription (en anglais pour un sigle anglais). Les clones MiniMax avalent parfois le dernier mot d'une phrase : vérifier chaque mot-clé (pays, nom, chiffre).
 - **Voix en morceaux** : un petit script qui rogne chaque morceau au premier/dernier mot transcrit, ajoute les pauses voulues et écrit directement `voice-segments.json` (repères au mot près) : changer de voix = relancer le script.
+- **Nom de marque haché** : des « … » autour d'un nom font étirer chaque mot par la voix (rejeté : « timide, pas fluide »). Écrire le nom d'une traite et vérifier la durée de chaque mot dans la transcription horodatée (< 0,4 s). Une adresse web s'écrit avec des virgules : « studio, point, izi voïce, point, app ».
+
+## Mots de langues locales et noms propres difficiles (appris le 27/10/2026)
+- Un nom de langue ou de lieu mal prononcé décrédibilise tout le message (surtout pour un produit de voix) : générer 3 à 5
+  variantes d'écriture phonétique (accent, trait d'union, voyelle doublée, point d'exclamation : « Roma-là », « Romalaa »,
+  « Romalà ! »), les déposer dans un dossier `audio/essais-<mot>/`, et laisser le client choisir À L'OREILLE.
+- La transcription confirme le mot entendu mais pas l'accent tonique : c'est l'écoute du client qui tranche.
+- Adresse web : « slash » est mal lu (transcrit « .com ») → dire « point app, à la page banque de voix ».
+- Pour remplacer une phrase au milieu d'une prise longue : option `{"from": "<premier mot gardé>"}` de `assembler.py`.

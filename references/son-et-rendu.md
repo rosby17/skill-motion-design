@@ -30,3 +30,6 @@
 - **Univers sonore = univers du sujet** : un sujet hacking demande musique et bruitages « cyber » (glitch, bips, alarme, accès refusé) ; une vidéo institutionnelle demande une musique corporate (piano, cordes) et des bruitages feutrés, sans glitch ni fouets. Rejeté deux fois quand le son ne collait pas au sujet.
 - **Démo muette** : remonter la musique pendant la démo sans voix (sinon un trou de niveau).
 - **Suite collée à une vidéo existante** : mesurer le LUFS de la vidéo d'origine et normaliser la suite au MÊME niveau (ex. −15,6 au lieu de −14), sinon saut de volume au raccord ; démarrer la suite sur l'image de fin de l'original.
+- **Révélation du produit** : silence de cassure + montée juste avant le nom, puis drop de la musique PILE sur le mot (rejeté sinon : « on dirait que rien n'a changé »).
+- **Fin de musique** : recalculer la boucle (revenir au drop ou sauter en avant d'un nombre entier de mesures) à chaque changement de durée pour finir sur la vraie fin du morceau.
+- **Slogan** : bruitages doux (souffle, coup sourd bas) ; les impacts forts ont été jugés « bruts ».

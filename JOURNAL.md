@@ -157,3 +157,50 @@ Les règles durables sont ensuite reportées dans `references/`.
   texte tel que la transcription l'écrit) pour que `aligner.py` retrouve les mots.
 - **Correction visuelle** : pastilles de pays posées devant le décor (colonnade) au lieu de derrière.
 - **Modèle** : rien de neuf (les outils du projet sont des versions plus anciennes de ceux du modèle).
+
+## 2026-10-25 · Récolte : vidéos « séjour PADEV Kigali 2026 » (deux clients, même événement)
+- **Genre** : vlog professionnel raconté comme un reportage (voix off journaliste à la 3e personne, chronologique), vraies images en plein écran, son direct (présentation, discours, animateur) sous-titré ; 16:9 puis 9:16 (`?f=916`, une mise en page par écran, vidéos basse déf. en image entière sur fond flouté).
+- **Deux clients, deux styles** : même événement, faits et plans officiels communs, mais DA propre à chaque marque (Mideh : reportage or/marine ; Kaspy : interface tech violet/orange, texte tapé, compteurs). Pas de copier-coller.
+- **Rejeté** : petites cartes photo sur papier pour des scènes réelles (« fade ») ; papier/collage seulement pour illustrer ce qui n'a pas d'image. Pastille « Son direct » = « ça fait IA ». Doré pâle → or franc. Textes trop petits. Musique qui couvre la voix (−3 dB + effacement plus fort). Baisse de musique sur un seul passage = « la musique change ».
+- **Voix** : un clone MiniMax a produit un souffle continu sur des passages entiers (détecter : `silencedetect` sans pauses) → refaire ces phrases ; un texte très court fait réciter autre chose ; les sigles en fin de vidéo sont mal dits → reprendre le sigle dans une phrase déjà bien prononcée.
+- **Étalonnage « type Resolve »** : `outils/grade.sh` / `prep.sh` (débruitage hqdn3d, correction des dominantes tungstène, courbe douce, look commun, netteté) avant d'extraire les séquences 25 i/s.
+- **Faits** : vérifier chaque lauréat cité sur Internet ; ne pas présenter un invité d'honneur comme lauréat ; ne pas utiliser un visuel promotionnel généré par IA comme image réelle.
+- **Nouveau** : règles de marque par client (`PROJETS CLIENTS/<CLIENT>/REGLES-MARQUE.md`) et prix au coût réel (`_modeles/devis-projet.py`).
+
+## 2026-10-27 · IziVoice Agent : vidéo de vente 16:9 (1 min 49) + 9:16 TikTok — validée par Roosevelt (v7)
+- **7 tours de retours** en une journée (v1 → v7), tous notés dans `01-brief-et-retours/brief.md` du projet.
+- **Rejeté** : centrer l'exemple sur un seul pays (« ceux qui ne sont pas camerounais ne se sentent pas concernés ») ; révélation
+  « timide » sans rupture musicale ; nom de marque haché par des « … » ; interfaces « basiques » ; logos tiers génériques (il veut les
+  VRAIS logos Google, interfaces ressemblant au produit) ; widget non fidèle au vrai ; noms de variables techniques à l'écran
+  (« verifier_stock ») ; habillage des coins (chapitres, « temps réel ») qui « tue le visuel » ; vidéo de 1 min 20 « trop rapide »
+  (« privilégier la qualité à la rapidité ») ; pas d'appel à l'action ; impacts sonores bruts sur le slogan.
+- **Validé** : boutique de nuit qui s'éteint + questions qui partent des fenêtres de la ville ; lumière qui s'allume dans la boutique,
+  plongée, tout passe au noir, elle devient l'orbe ; drop de la musique pile sur « Voici » (cassure + montée avant) ; 3 écrans pleins
+  « Il parle / Il écrit / Il agit » avec un élément chacun ; vraie démo entendue (cliente / agent, interruption) dans le VRAI widget
+  recréé d'après le code source ; connaissances absorbées par l'orbe ; relais humain ; Google Agenda / Sheets réalistes ; WhatsApp
+  fidèle ; prix en crédits (deux tarifs) ; carte du monde à points réels (world-atlas) : Afrique d'abord puis le monde ; QR code + lien.
+- **Techniques neuves** : assemblage de la voix phrase par phrase avec coupe dans le vrai silence (`tools/assembler.py`) et repères
+  posés dans une phrase sans la couper (« marks ») ; mix qui coupe la musique en mesures entières, cale un drop sur un mot et finit sur la
+  vraie fin du morceau quelle que soit la durée ; un seul moteur 16:9 + 9:16 (`?f=916`, `L(a, b)`), rendu vertical en 4K (`DSF=2`).
+- **Pièges** : un nom de marque entre « … » fait étirer chaque mot ; la transcription déborde d'un mot sur l'autre (« Abidjan » doublé) ;
+  la musique s'arrête avant la fin quand la vidéo s'allonge ; une prise sans pause entre deux mots ne se coupe pas.
+
+## 2026-10-27 · IziVoice Racines (vidéo d'appel aux volontaires, 16:9 + 9:16, longue 4 min et courte 3 min)
+- **Validé (Roosevelt)** : histoire du fondateur racontée par une chaîne de générations illustrée (portraits vectoriels « faits main »,
+  trait foncé + aplats, visages simples, esprit Next Age Health, sans image générée) ; vraie démo du site capturée par Playwright
+  avec TOUS les POST interceptés (aucune fausse inscription en prod) ; orbe officiel de l'agent pour « l'IA » ; logo de sous-marque
+  animé = animation officielle de l'icône (logoAnim) + MORCEAUX DÉCOUPÉS du logo officiel (mot, « Racines ») révélés à leur place,
+  puis bascule sur l'image officielle entière (rendu final au pixel près) ; le symbole qui rétrécit jusqu'à sa place exacte.
+- **Rejeté / corrigé** : cercles sans visage (« on ne voit pas la grand-mère ») ; rupture de la transmission trop brusque (→ fils qui
+  s'écartent, bout lointain qui retombe et grisonne, étincelles qui meurent avant la cassure) ; logo recomposé avec une police
+  approchante (≠ officiel) ; « par les outils de demain » (on aide les générations futures, les outils sont un moyen) ; trop de vide
+  au début ; signature « CEO & Founder » inutile ; démo pas à pas trop longue → vidéo courte ≤ 3 min pour WhatsApp (une version
+  longue est gardée pour YouTube).
+- **Prononciation** : un mot de langue locale mal dit = « notre IA ne sait pas parler nos langues ». Faire 3 à 5 variantes
+  d'écriture (« Romala », « Roma-là », « Romalà ! »…), les déposer dans un dossier pour que le client choisisse à l'oreille.
+  Adresse : « slash » donne « .com » à la transcription → « izi voïce, point, app, à la page banque de voix ».
+- **Retours dictés en flux** : arrêter le rendu dès qu'un retour arrive, ne relancer qu'une fois la salve finie ; ne jamais vider
+  « A-REGARDER » avant que la nouvelle version soit prête (le client veut toujours pouvoir partager).
+- **Outils** : `assembler.py` option `{"from": mot}` pour sauter une phrase remplacée par une autre prise ; `mix.py` rallonge la musique
+  en rejouant N mesures au milieu quand la vidéo dépasse le morceau ; `qr-check.mjs` (BarcodeDetector de Chrome) lit le QR d'une image
+  du rendu ; `verif916.mjs` ; `L(16:9, 9:16)` + mode « téléphone bas » en vertical quand une carte doit passer au-dessus.

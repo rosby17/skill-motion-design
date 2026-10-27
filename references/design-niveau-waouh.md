@@ -41,3 +41,7 @@ Une police géométrique moderne et lisible pour tous les textes (ex. Neue Montr
 - **Groupe de plusieurs marques** : charte HYBRIDE, le cadre du groupe (couleurs, police) autour, chaque marque présentée dans SA propre charte (couleurs, police, motifs).
 - **Explication technique illustrée** : une métaphore abstraite (guichets, cases) ne suffit pas (rejet « manque d'illustrations ») : lui donner un personnage reconnaissable (mascotte officielle de la techno, avec son logo) dont le corps porte l'idée (tête en coupe = mémoire).
 - **Logo construit** : partir de la lettre-symbole du logo (elle arrive, pivote, se pose) puis faire sortir les autres lettres de derrière.
+- **Appel à l'action** (vidéo qui vend un site ou un produit en ligne) : finir sur l'adresse ET un QR code vers la page précise, tenu au moins 5 s (on met en pause pour scanner). Rejeté : « il n'y a pas d'appel à l'action, ceux qui veulent tester font quoi après ? »
+- **Interfaces d'outils tiers** : vrais logos officiels et interface qui ressemble au produit (agenda, tableur, messagerie) ; une icône générique a été rejetée.
+- **Rien dans les coins** : chapitres et mentions permanentes dans les coins ont été rejetés (« ça empêche de voir la beauté de l'animation »).
+- **Pas de jargon à l'écran** : une annotation se lit comme une phrase (« L'agent vérifie le stock… »), jamais un nom de variable.

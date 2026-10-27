@@ -59,3 +59,5 @@ jamais de diagnostic ni de promesse miracle sur la santé. Voir `videos-longues.
 Noter les retours mot pour mot, puis réécrire. Exemples de retours qui améliorent un script : élargir la cible, montrer l'orchestration
 plutôt que « l'outil fait tout », ajouter l'identité de la marque, retirer les gains chiffrés risqués, finir sur un slogan en 3 temps.
 - **Sigle anglais dit à la française par la voix** : l'écrire comme il se prononce (« AI » → « Eï-Aï »), garder l'orthographe normale à l'écran.
+- **Exemple général** : un exemple ancré dans un seul pays exclut les autres publics ; montrer plusieurs villes et langues (une région d'abord, puis le monde).
+- **Rythme** : une vidéo de présentation trop accélérée (≈ 1 min 20 pour 15 scènes) a été rejetée ; garder toutes les scènes, simplifier les phrases, et laisser respirer entre les idées.
