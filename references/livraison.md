@@ -10,3 +10,8 @@
 - Avant de montrer un client (vitrine, formation, portfolio) : son accord.
 - Après la livraison : garder une copie pédagogique du projet (`GUIDE.md` + dossiers 01 à 10) et reporter les leçons dans ce skill
   (`APPRENTISSAGE.md`).
+- **Vidéo d'une série déjà publiée par le client** : on n'y touche plus ; une correction de fond s'applique à l'épisode suivant (un épisode refait AVANT
+  publication garde l'ancienne version dans `versions/`).
+- **Miniature YouTube d'une série** : page HTML 1280×720 aux couleurs de la marque (sans image d'IA), 2-3 lignes courtes de l'idée du jour, un mot en couleur
+  d'accent, sans le nom de la marque (le logo y est) : identique d'un jour à l'autre, donc la série se reconnaît.
+- **Coût réel** : noter dans `cout.json` de chaque vidéo les crédits voix, musique, vidéo générée et le temps passé : c'est la base des prochains devis.

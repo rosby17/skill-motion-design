@@ -204,3 +204,37 @@ Les règles durables sont ensuite reportées dans `references/`.
 - **Outils** : `assembler.py` option `{"from": mot}` pour sauter une phrase remplacée par une autre prise ; `mix.py` rallonge la musique
   en rejouant N mesures au milieu quand la vidéo dépasse le morceau ; `qr-check.mjs` (BarcodeDetector de Chrome) lit le QR d'une image
   du rendu ; `verif916.mjs` ; `L(16:9, 9:16)` + mode « téléphone bas » en vertical quand une carte doit passer au-dessus.
+
+## 2026-10-27 · IziVoice Racines : moteur de la vidéo QUOTIDIENNE (Challenge 90 jours, 16:9, < 2 min)
+- **Nouveau genre** : une série quotidienne fabriquée seule par une tâche planifiée. Gabarit fixe de 6 scènes et 10 repères de voix aux ids fixes
+  (h1 h2 h3 c1 c2 c3 a1 s1 x1 f1) ; tout le contenu vient de deux fichiers du jour : `donnees.json` (vrais chiffres, script qui lit l'API et le code du site)
+  et `script.json` (texte de la voix, appel, textes d'écran, « mots » clés). Une prise iziVoice par segment → assemblage sans recherche de dernier mot
+  (`tools/voix-jour.py`), scènes calées sur les repères ; moments clés optionnels `ecran.mots` avec repli sur une fraction du repère.
+- **Contrôle automatique avant livraison** (`tools/verifier.mjs`) : moteur sans erreur, mots interdits (secret industriel) relevés dans le texte visible de
+  toute la vidéo + la voix + le texte de publication, chaque chiffre dit déclaré dans le script et comparé aux données, durée, QR lu sur une image du MP4.
+- **Pièges** : la transcription écrit les nombres en chiffres (comparer le texte sans les nombres) et colle « easyvoice » en un mot ; « slash » se perd
+  dans « .racine » (vérifié par une transcription ciblée) ; disque du Mac presque plein → supprimer les pistes intermédiaires du mix.
+- Projet : `PROJETS CLIENTS/IZIVOICE/VIDEO/racines-challenge-90j/`.
+
+## 2026-10-29 · Récolte : Challenge 90 jours (jours 1-2 + vidéo spéciale n° 1), démo LaReco (scènes Google Flow), Kaspy présentation (rien de neuf)
+- **Challenge 90 jours, changement de discours (Roosevelt, 28/10 matin)** : plus de « course des langues » (ton de compétition) ; le travail suit les données,
+  aucune langue favorisée ; chaque épisode appelle TOUS ceux qui peuvent aider, remercie ceux qui ont contribué et incite à partager. Jour 1 refait (v2),
+  l'ancienne dans `versions/` ; une fois publiée par le client, une vidéo du jour n'est plus jamais retouchée.
+- **Durée** : la limite de 1 min 30 est levée → durée libre entre 1 et 5 min (le vérificateur contrôle 1-5 min). Jour 1 : 2 min 06, jour 2 : 3 min 34.
+- **Deux sorties par jour (Roosevelt, 28/10)** : LONGUE 16:9 pour YouTube + COURTE 9:16 (`tools/statut.mjs` : ≤ 45 s d'un passage fort, coupé en fin de phrase,
+  + carte de fin 6 s « La vidéo complète sur YouTube », musique seule qui continue sous la carte) pour TikTok, Facebook et les statuts.
+- **Miniature YouTube chaque jour** : `tools/miniature.mjs` assemble une page HTML 1280×720 aux couleurs de la marque (aucune image d'IA), texte de 2-3 lignes
+  courtes dans `script.json` → `miniature` (« | » = ligne, `*mot*` = couleur d'accent), sans le nom de la marque (le logo y est déjà).
+- **Routine sans trou** : `RESERVE.md` garde des avancées et des sujets en réserve pour ne pas tout dire le même jour ; tableaux « appels déjà utilisés »
+  (jamais celui de la veille, chaque type au plus une fois tous les 4 jours) et « angles déjà utilisés » dans `ETAT.md` ; `NOTE-DU-JOUR.md` = message libre du
+  client lu puis vidé par la tâche du soir. Pied de page permanent « Suivez <marque> » + logos des réseaux.
+- **Vidéos SPÉCIALES** (sur demande, jamais par la tâche du soir) : même moteur, scènes à part (`parts-speciale/`, `build-speciale.sh`, chargées quand j=SNN),
+  un seul sujet (résultats d'un entraînement…) ; un segment `extrait` fait ENTENDRE un vrai son produit par l'IA (musique baissée pendant l'extrait).
+  S01 : 2 min 04 + court 27 s.
+- **Piège** : voix-jour.py signale « texte éloigné » quand la phrase contient des chiffres (transcrits en chiffres) → réécouter avant de refaire ; noms de langues
+  locales transcrits autrement (« Tshiluba » → « Chilouba ») : à faire écouter au client, pas à corriger à l'aveugle.
+- **LaReco (démo offerte de 25 s pour accompagner un devis, 27/10)** : histoire d'une personne (serveuse qui part sans lettre → recommandation → pourboire →
+  profil → fin logo + stores) ; 3 scènes réalistes Google Flow (image Nano Banana puis clip Veo 3.1 Fast, 20 crédits chacun), cartes de l'application faites en
+  HTML (`habillage.html` → PNG) posées par-dessus en ffmpeg (fondu + glissé de 30 px), clip ralenti ×0,8, son d'ambiance des clips gardé bas (≈ 0,22) sous la
+  voix, 3 bruitages (notification, caisse, logo), tout dans un seul `montage.sh` rejouable ; coûts réels notés dans `cout.json` (crédits voix, musique, vidéo, heures).
+- **Kaspy présentation** : fichiers seulement retouchés (date), aucun retour nouveau.

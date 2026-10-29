@@ -61,3 +61,7 @@ plutôt que « l'outil fait tout », ajouter l'identité de la marque, retirer l
 - **Sigle anglais dit à la française par la voix** : l'écrire comme il se prononce (« AI » → « Eï-Aï »), garder l'orthographe normale à l'écran.
 - **Exemple général** : un exemple ancré dans un seul pays exclut les autres publics ; montrer plusieurs villes et langues (une région d'abord, puis le monde).
 - **Rythme** : une vidéo de présentation trop accélérée (≈ 1 min 20 pour 15 scènes) a été rejetée ; garder toutes les scènes, simplifier les phrases, et laisser respirer entre les idées.
+- **Série quotidienne** : garder une RÉSERVE d'avancées et de sujets (ne jamais tout dire le même jour, ne jamais manquer un jour) et tenir les tableaux
+  « appels déjà utilisés » (pas celui de la veille, un type au plus tous les 4 jours) et « angles déjà utilisés » : sinon les épisodes se répètent.
+- **Série portée par une communauté** : chaque épisode remercie ceux qui ont contribué et appelle tous les autres (pas une seule cible) ; ton d'élan collectif,
+  pas de compétition entre groupes (« la course » met certains en position de perdants) ; présenter un manque de moyens comme la force du partage.

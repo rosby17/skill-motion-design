@@ -33,3 +33,5 @@
 - **Révélation du produit** : silence de cassure + montée juste avant le nom, puis drop de la musique PILE sur le mot (rejeté sinon : « on dirait que rien n'a changé »).
 - **Fin de musique** : recalculer la boucle (revenir au drop ou sauter en avant d'un nombre entier de mesures) à chaque changement de durée pour finir sur la vraie fin du morceau.
 - **Slogan** : bruitages doux (souffle, coup sourd bas) ; les impacts forts ont été jugés « bruts ».
+- **Faire entendre un vrai résultat audio** (phrase produite par une IA, enregistrement) : baisser la musique pendant l'extrait et ne pas le sous-titrer
+  automatiquement ; le spectateur doit juger le son lui-même.

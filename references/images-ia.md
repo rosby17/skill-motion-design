@@ -17,3 +17,6 @@
 - **Détourage** d'un sujet (texte derrière lui, parallaxe, masque en cœur) : `swift tools/cutout.swift photo.jpg sujet.png`
   (macOS Vision, même cadrage que l'original).
 - Banques d'images libres : filtrer selon le public du client avant de proposer quoi que ce soit.
+- **Scènes vidéo réalistes (Google Flow)** : image fixe d'abord (validée), puis clip court (Veo Fast ≈ 20 crédits) ; même personnage réutilisé d'une scène à
+  l'autre. Les écrans de l'application sont faits en HTML et posés PAR-DESSUS en ffmpeg (fondu + léger glissé) : jamais de texte d'interface dans la vidéo
+  générée (illisible, faux). Ralentir un clip trop vif (×0,8) et garder son ambiance très bas sous la voix. Une démo de 25 s offerte aide à vendre le devis.

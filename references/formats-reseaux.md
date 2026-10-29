@@ -39,3 +39,5 @@ Demander l'accord du client avant de publier la vitrine.
 - WhatsApp : une vidéo de plus de 3 min arrive coupée chez le destinataire → version « partage » ≤ 3 min (couper d'abord
   la démo pas à pas, garder l'histoire et l'objectif ; resserrer les silences de 40 %), et garder la version longue pour YouTube.
 - Le QR code se montre AU MOMENT de l'action (« scannez ce code » avant « touchez le bouton ») ET en rappel à la fin.
+- **Longue + courte** : la longue (16:9) va sur YouTube ; la courte (9:16, ≤ 45 s, un passage fort coupé en fin de phrase) va sur TikTok, Reels et statuts et
+  finit par une carte de 6 s « La vidéo complète sur YouTube » (musique seule dessous) : la courte attire, la longue explique.

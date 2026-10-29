@@ -26,3 +26,5 @@
 - **Livrables dérivés** (PDF du script, vidéo sans voix) calés sur une ancienne durée : les refaire à chaque nouvelle version.
 - **Dossiers déplacés** (rangement) : les outils qui surveillent des chemins fixes (récolte, tâches planifiées) ratent les projets sans erreur visible ; mettre à jour leurs racines le jour même.
 - **Plans vidéo dans le moteur** : extraits en séquences d'images (25 i/s) lues image par image, calage exact au rendu.
+- **Contrôle de la voix par transcription** : les chiffres (transcrits en chiffres) et les noms de langues locales font croire à une mauvaise prise ;
+  réécouter avant de refaire, et faire écouter au client les mots locaux douteux.
