@@ -64,4 +64,4 @@ plutôt que « l'outil fait tout », ajouter l'identité de la marque, retirer l
 - **Série quotidienne** : garder une RÉSERVE d'avancées et de sujets (ne jamais tout dire le même jour, ne jamais manquer un jour) et tenir les tableaux
   « appels déjà utilisés » (pas celui de la veille, un type au plus tous les 4 jours) et « angles déjà utilisés » : sinon les épisodes se répètent.
 - **Série portée par une communauté** : chaque épisode remercie ceux qui ont contribué et appelle tous les autres (pas une seule cible) ; ton d'élan collectif,
-  pas de compétition entre groupes (« la course » met certains en position de perdants) ; présenter un manque de moyens comme la force du partage.
+  pas de compétition entre communautés (« la course » met certains en position de perdants) ; présenter un manque de moyens comme la force du partage.
