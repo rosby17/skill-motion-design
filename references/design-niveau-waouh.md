@@ -45,3 +45,6 @@ Une police géométrique moderne et lisible pour tous les textes (ex. Neue Montr
 - **Interfaces d'outils tiers** : vrais logos officiels et interface qui ressemble au produit (agenda, tableur, messagerie) ; une icône générique a été rejetée.
 - **Rien dans les coins** : chapitres et mentions permanentes dans les coins ont été rejetés (« ça empêche de voir la beauté de l'animation »).
 - **Pas de jargon à l'écran** : une annotation se lit comme une phrase (« L'agent vérifie le stock… »), jamais un nom de variable.
+- **Dialogue à l'écran** : un « monde » de couleur par personnage (ex. nuit / crème) qui bascule selon qui parle, un petit accessoire illustré par réplique
+  (le détail drôle dit à ce moment), poussée de caméra continue + petit coup à chaque réplique, sous-titres un morceau de phrase à la fois.
+- **Interface du produit recréée en HTML** : entrée en 3D puis zooms sur l'élément cité, le texte du script s'allume au rythme de la voix déjà entendue.

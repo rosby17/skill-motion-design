@@ -238,3 +238,23 @@ Les règles durables sont ensuite reportées dans `references/`.
   HTML (`habillage.html` → PNG) posées par-dessus en ffmpeg (fondu + glissé de 30 px), clip ralenti ×0,8, son d'ambiance des clips gardé bas (≈ 0,22) sous la
   voix, 3 bruitages (notification, caisse, logo), tout dans un seul `montage.sh` rejouable ; coûts réels notés dans `cout.json` (crédits voix, musique, vidéo, heures).
 - **Kaspy présentation** : fichiers seulement retouchés (date), aucun retour nouveau.
+
+## 2026-10-30 · Récolte : IziVoice « Ils ne sont pas réels » ép. 1 (nouveau), Challenge 90 jours (jour 3)
+- **« Ils ne sont pas réels », ép. 1 (29-30/10, 9:16, 1 min 36)** : dialogue à deux voix (appel entre deux amis, l'un galère à enregistrer : voisin, coq,
+  coupure de courant, couverture sur la tête) qui sonne humain, puis révélation « on est des IA » (glitch, souffle de ligne coupé net), éditeur Dialogue du
+  produit recréé en HTML avec démo muette, fin logo + QR ≥ 5 s. Inspiré d'un reel de narration à deux. Personnages inventés : à signaler comme conversation fictive.
+- **Voix** : une seule prise `generate_dialogue` (2 voix), transcrite mot à mot ; `tools/proj/segments.py` découpe en répliques (index du premier mot de
+  chaque réplique) → une cue par réplique + une cue par mot ; correction à la main d'un mot que la transcription collait à la réplique précédente ;
+  `inserts` dans voice-segments.json pour ajouter un silence (0,9 s avant la révélation) et une pause de 8,5 s (démo muette).
+- **Image** : deux « mondes » de couleur selon qui parle (nuit / crème), un accessoire illustré par réplique (batterie qui se vide, compteur de prises,
+  enceinte, coq, ampoule qui saute, voiture), sous-titres un morceau de phrase à la fois, caméra : poussée continue + petit coup à chaque réplique ;
+  monde « éditeur » : entrée 3D puis zooms sur l'élément cité, le script s'allume au fil de la voix.
+- **Rejeté par Roosevelt** : la musique (« pas bonne, pas besoin de musique ») → v4 = voix + bruitages seuls. Les bruitages portent le décor : sonnerie,
+  souffle de ligne, musique du voisin à travers le mur, coupure, couverture qui tombe, bip du QR (banque + synthèse).
+- **Pièges** : services de musique/bruitages en échec ou bloqués « en cours » alors que remboursés (prévoir une banque locale de bruitages) ;
+  nom de marque transcrit autrement (« Easy Voicé ») : faire écouter, ne pas corriger à l'aveugle.
+- **Challenge 90 jours, jour 3 (29/10)** : fait en session (la tâche du soir avait disparu du planificateur), intro réduite à 28 s (rappel du challenge ≤ 30 s).
+  Nouvelles règles de Roosevelt (30/10) : plus de vidéo courte (16:9 + 9:16 seulement) ; les épisodes deviennent un suivi de projet (fait / raté et pourquoi /
+  ce qui bloque, même les jours sans travail) nourri par `JOURNAL-DE-BORD.md` ; on n'attend plus la participation du public pour avancer.
+- **Piège** : une prise de voix off a renvoyé l'audio d'une autre personne (une pub) → refaite ; contrôler chaque prise par transcription. Sujet de
+  sécurité interne : jamais dans la vidéo. Rendu final en HD, jamais en 4K (règle du 29/10, déjà dans formats-reseaux).

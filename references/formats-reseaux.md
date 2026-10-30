@@ -11,8 +11,9 @@ contrôle les autres formats que s'ils sont demandés : chaque format en plus co
 | 1:1 | 1080×1080 | Fil, carrousels, emplacements carrés | 30 |
 
 ## Qualité et durée sur les réseaux verticaux
-- **Rendre le 9:16 en 2160×3840** (même mise en page 1080×1920, `deviceScaleFactor: 2`) dès qu'il y a des vidéos sources : en 1080p, un
-  recadrage vertical d'une source 16:9 est agrandi ×1,8 et TikTok marque la vidéo « basse résolution ».
+- **Rendu final TOUJOURS en HD, jamais en 4K** (Roosevelt, 29/10/2026 : « on n'a pas besoin de la 4K ») : 16:9 en 1920×1080,
+  9:16 en 1080×1920 (`deviceScaleFactor: 1`). Le flou signalé par TikTok venait d'un plan AGRANDI (source 1080p recadrée ×1,8), pas de la
+  définition du rendu : un recadrage vertical se prend dans une source 4K (bande 1215×2160 réduite en 1080×1920, sans agrandissement).
 - **Sources en 4K** (format le plus haut, seulement les passages utiles) ; un plan 16:9 qu'on ne peut pas recadrer se pose au centre
   sur un fond flou du même plan.
 - **Plus d'1 minute** pour une vidéo TikTok qu'on veut monétiser (programme créateurs) ; viser 1 min 10 – 1 min 20.

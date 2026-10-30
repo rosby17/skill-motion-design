@@ -35,3 +35,6 @@
 - **Slogan** : bruitages doux (souffle, coup sourd bas) ; les impacts forts ont été jugés « bruts ».
 - **Faire entendre un vrai résultat audio** (phrase produite par une IA, enregistrement) : baisser la musique pendant l'extrait et ne pas le sous-titrer
   automatiquement ; le spectateur doit juger le son lui-même.
+- **Version sans musique** : si la musique est rejetée, livrer voix + bruitages seuls ; les bruitages de décor (souffle de ligne téléphonique, musique d'un voisin
+  à travers le mur, coupure de courant) suffisent à faire vivre la scène. Couper net le souffle d'ambiance sur le mot de la révélation.
+- Garder une banque locale de bruitages : les services en ligne de bruitages/musique échouent ou restent bloqués « en cours ».

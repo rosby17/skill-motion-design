@@ -65,3 +65,7 @@ plutôt que « l'outil fait tout », ajouter l'identité de la marque, retirer l
   « appels déjà utilisés » (pas celui de la veille, un type au plus tous les 4 jours) et « angles déjà utilisés » : sinon les épisodes se répètent.
 - **Série portée par une communauté** : chaque épisode remercie ceux qui ont contribué et appelle tous les autres (pas une seule cible) ; ton d'élan collectif,
   pas de compétition entre communautés (« la course » met certains en position de perdants) ; présenter un manque de moyens comme la force du partage.
+- **Dialogue « on est des IA »** (pub d'un outil de voix) : deux amis discutent d'un problème vécu, avec des détails concrets et drôles, sans parler du produit ;
+  la révélation arrive à la fin (« on est des IA »), puis la démo et l'appel. Ça marche parce que le spectateur a cru à des humains. Signaler la conversation fictive.
+- **Série de suivi de projet** : raconter aussi le raté et pourquoi, et ce qui bloque, même les jours sans avancée (ça rend la série crédible) ;
+  jamais un incident de sécurité interne à l'écran.

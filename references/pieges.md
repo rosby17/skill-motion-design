@@ -21,10 +21,12 @@
   installé : `chromium.launch(fs.existsSync(cache) ? {} : { channel: 'chrome' })` ; en tâche automatique, ne rien télécharger sans accord
   (la vraie réparation est `npx playwright install chromium`).
 - **Vidéo « floue » signalée par TikTok** : plans recadrés en vertical dans une source 1080p (bande de 608 px agrandie ×1,8). Prendre la source
-  4K (yt-dlp : format le plus haut, `--download-sections` pour ne prendre que les passages utiles), rendre en 2160×3840 (deviceScaleFactor 2).
+  4K (yt-dlp : format le plus haut, `--download-sections` pour ne prendre que les passages utiles) ; le rendu reste en HD 1080×1920 (jamais de 4K, Roosevelt 29/10).
 - **Fichiers temporaires** des outils (mix, planches) : dans `.tmp/` du projet, pas dans /tmp (vidé, partagé entre projets).
 - **Livrables dérivés** (PDF du script, vidéo sans voix) calés sur une ancienne durée : les refaire à chaque nouvelle version.
 - **Dossiers déplacés** (rangement) : les outils qui surveillent des chemins fixes (récolte, tâches planifiées) ratent les projets sans erreur visible ; mettre à jour leurs racines le jour même.
 - **Plans vidéo dans le moteur** : extraits en séquences d'images (25 i/s) lues image par image, calage exact au rendu.
 - **Contrôle de la voix par transcription** : les chiffres (transcrits en chiffres) et les noms de langues locales font croire à une mauvaise prise ;
   réécouter avant de refaire, et faire écouter au client les mots locaux douteux.
+- Nom de marque mal transcrit par la vérification (orthographe anglaise à la place du nom) : réécouter et faire écouter, ne pas refaire la prise à l'aveugle.
+- Tâche planifiée d'une série quotidienne disparue du planificateur : vérifier la veille qu'elle existe encore, sinon l'épisode du jour manque.

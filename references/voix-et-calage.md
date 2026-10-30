@@ -49,3 +49,7 @@
 - La transcription confirme le mot entendu mais pas l'accent tonique : c'est l'écoute du client qui tranche.
 - Adresse web : « slash » est mal lu (transcrit « .com ») → dire « point app, à la page banque de voix ».
 - Pour remplacer une phrase au milieu d'une prise longue : option `{"from": "<premier mot gardé>"}` de `assembler.py`.
+- **Dialogue à plusieurs voix** : une seule prise de dialogue, transcrite mot à mot, puis découpée en répliques par l'index du premier mot de chaque réplique
+  (une cue par réplique + une par mot) ; vérifier les frontières : la transcription colle parfois le 1er mot d'une réplique à la précédente.
+- **Silences ajoutés** (pause avant une révélation, démo muette) : les déclarer en `inserts` (instant, durée) dans voice-segments.json plutôt que de couper la prise.
+- **Contrôler CHAQUE prise par transcription** : un service de voix a déjà renvoyé l'audio d'une autre personne.

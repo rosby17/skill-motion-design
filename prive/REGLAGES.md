@@ -39,9 +39,9 @@ iziVoice : orange `#F6561B`, marine `#232B33`, fond `#0A0C0F`, Neue Montreal, an
   Facebook non → confusion).
 - **Démos réelles laissées sans voix** (plans longs, « sans bavarder »), même si la vidéo s'allonge.
 - **Promo quand c'est pertinent** : formation « Motion design avec l'IA » (roosevelt-formation.tools-cl.com), iziVoice, prestations du studio.
-- **Qualité (16/10, TikTok a signalé la vidéo Roadster comme « basse résolution »)** : rendu vertical en **4K 2160×3840** (même scène
-  1080×1920, `deviceScaleFactor: 2`), b-rolls TOUJOURS téléchargés dans la meilleure qualité disponible (4K), et jamais de plan agrandi :
-  un recadrage vertical d'une source 16:9 doit venir d'une source 4K (bande de 1215×2160 → 2160×3840 sans agrandissement… ou 1080×1920 au minimum).
+- **Qualité (16/10, TikTok a signalé la vidéo Roadster comme « basse résolution »)** : rendu vertical en **HD 1080×1920** (règle du 29/10 : JAMAIS de rendu 4K,
+  « on n'a pas besoin de la 4K » ; l'ancien rendu 2160×3840 du 16/10 est abandonné), b-rolls TOUJOURS téléchargés dans la meilleure qualité disponible (4K), et jamais de plan agrandi :
+  un recadrage vertical d'une source 16:9 doit venir d'une source 4K (bande de 1215×2160 réduite en 1080×1920, sans agrandissement).
 
 ## Prononciation de la marque iziVoice (corrigée par Roosevelt le 27/10/2026, vidéo IziVoice Agent)
 - Écrire « Izi Voïce » (ou « Izivoïce ») pour la voix, JAMAIS « IziVoice » brut ; l'orthographe normale reste à l'écran.
