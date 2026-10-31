@@ -11,6 +11,10 @@ Le défaut le plus reproché est « c'est basique » : il se corrige dans le MOD
 - Mouvement permanent : zoom lent / travelling sur chaque image, fondus enchaînés, particules ou lueur, vignettage.
 - Sujets d'actualité : écrans graphiques (cartes de citation, chiffres, classements) dans l'univers du sujet (stade de nuit pour le foot),
   coupes rapides, plans courts (< 3 s pour les extraits ré-édités).
+- **Longue + short du même sujet** : un seul moteur HTML `?v=long|short` avec deux timelines et des prises de voix séparées ; les chapitres de la description
+  sortent des débuts de parties de la timeline. Pourquoi : un correctif de brique sert aux deux versions, rien n'est fait deux fois.
+- Pauses de collage des prises : ≈ 0,7 s entre deux prises, ≈ 2,6 s avant un nouveau chapitre ; dans le short, ajouter de courtes respirations après
+  certains mots pour laisser lire l'écran.
 
 ## Textes et sous-titres
 - Toujours des sous-titres karaoké mot à mot + des cartons de section, et un `.srt` pour YouTube.

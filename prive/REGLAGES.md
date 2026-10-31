@@ -62,3 +62,7 @@ iziVoice : orange `#F6561B`, marine `#232B33`, fond `#0A0C0F`, Neue Montreal, an
   « Le plus proche, pas parfait ». Un nom de langue mal prononcé décrédibilise IziVoice : toujours proposer plusieurs écritures à l'écoute.
 - Grand-mère de Roosevelt : Kaptche Madeleine. Sa mère, soignante, fait accoucher les femmes (anecdote de la patiente qui ne parlait que le foulfouldé).
 - Vidéos à partager sur WhatsApp : 3 min maximum (au-delà, la vidéo est coupée à la réception) ; garder une version longue pour YouTube.
+
+## Livraison pour KappGen Publish (chaîne Roosevelt Mogo, 31/10/2026)
+- L'extension ignore tout dossier qui commence par « _ » ou « . » : une vidéo laissée dans `_projets-actifs/<projet>/renders/` n'apparaît JAMAIS dans le panneau.
+- Une fois rendue, DÉPLACER la vidéo dans `roosevelt-mogo/contenus/<AAAA-MM-JJ>_<NNN>_<sujet>/06-rendu/` : `video.mp4` (longue 16:9), `short.mp4` (9:16, facultatif), `publication.md` (## Titre / ## Description / ## Mots-clés / ## Commentaire épinglé, chacun dans un bloc de code), `miniature.png`, `sous-titres.srt`. Pas de copie visible ailleurs. Norme complète : `~/Documents/Motion/YOUTUBE/NORME-PUBLICATION.md`.

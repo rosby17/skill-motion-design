@@ -15,3 +15,5 @@
 - **Miniature YouTube d'une série** : page HTML 1280×720 aux couleurs de la marque (sans image d'IA), 2-3 lignes courtes de l'idée du jour, un mot en couleur
   d'accent, sans le nom de la marque (le logo y est) : identique d'un jour à l'autre, donc la série se reconnaît.
 - **Coût réel** : noter dans `cout.json` de chaque vidéo les crédits voix, musique, vidéo générée et le temps passé : c'est la base des prochains devis.
+- **Vlog d'événement** (rushes du client + narration) : deux versions, même image, son remplacé : AVEC voix off et SANS voix off ; dans la version sans,
+  la narration reste écrite à l'écran et les prises de parole en son direct sont gardées. Le client choisit sans nouveau rendu d'image.

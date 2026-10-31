@@ -258,3 +258,27 @@ Les règles durables sont ensuite reportées dans `references/`.
   ce qui bloque, même les jours sans travail) nourri par `JOURNAL-DE-BORD.md` ; on n'attend plus la participation du public pour avancer.
 - **Piège** : une prise de voix off a renvoyé l'audio d'une autre personne (une pub) → refaite ; contrôler chaque prise par transcription. Sujet de
   sécurité interne : jamais dans la vidéo. Rendu final en HD, jamais en 4K (règle du 29/10, déjà dans formats-reseaux).
+
+## 2026-10-31 · Récolte : Binance piratée (nouveau), extension Claude Code piégée dans Cursor (nouveau), vlog Octobre Rose EEM v3, Challenge 90 jours (jour 4)
+- **« Binance piratée » (31/10, longue 16:9 de 8 min 46 + short 9:16 de 1 min 07)** : demande dictée « pas besoin de motion design avancé, juste expliquer ».
+  Faits vérifiés sur le web le jour même ; le brief sépare ce qui est CONFIRMÉ par Binance de ce qui est RAPPORTÉ (analystes, médias) et la vidéo le dit
+  ainsi ; heures UTC converties en heure du public (UTC+1) ; promesse d'une suite au post-mortem officiel. Rendus, pas encore vus par Roosevelt.
+- **Moteur unique `index.html?v=long|short`** (`timeline-long.js` / `timeline-short.js`), briques d'explication en HTML (compteur, schéma d'architecture,
+  chaînes, gel des fonds, check-list, alerte arnaque, tampon), sous-titres karaoké + `.srt`, chapitres de la description tirés des débuts de parties.
+- **Voix** : clone ×1.15, 19 prises pour la longue + 2 pour le short, transcrites par mlx-whisper (`tools/transcrire.py` → `audio/mots.json`) ;
+  `tools/assembler.py` colle les prises avec des pauses (0,7 s entre prises, 2,6 s avant un chapitre, respirations ajoutées après certains mots dans le
+  short pour laisser lire l'écran) et corrige les sous-titres par une table globale + une table « prise, mot, n-ième occurrence ».
+- **Mixage `tools/mix.mjs`** : le moteur déclare ses bruitages (`window.SFX` = fichier, temps, volume, durée), 5 musiques « cyber » enchaînées en fondu de 3 s
+  (jamais une piste en boucle sur la longue), ducking sous la voix, -14 LUFS, + piste musique seule.
+- **Pièges** : une prise (p07) récitait une pub d'un autre produit → refaite (transcrire chaque prise) ; whisper ajoute « Merci » dans le silence final → retiré.
+  Une vidéo laissée dans le dossier de travail est ignorée par l'extension de publication : la ranger dans le dossier de contenus attendu (réglage privé).
+- **« Extension Claude Code piégée dans Cursor » (31/10)** : même format et mêmes réglages que Binance, fait à partir d'une page d'avis de sécurité + 5 sources.
+  Nouvelle brique `sEditor` : fenêtre d'éditeur recréée (carte d'extension, mise à jour automatique avec barre qui se remplit, version qui change, carte qui
+  vire au rouge + tampon « PIÉGÉE ») ; `tools/plan.js` regroupe les briques propres au sujet. Rendu en cours, pas de retour.
+- **Vlog Octobre Rose (client école, 30/10, v3 9:16 de 2 min 35)** : rejeté en v2 « trop sombre » → voile retiré, étalonnage automatique par plan (luminance
+  moyenne mesurée, gamma ramené vers 0,5, débruitage léger, saturation +12 %) : luminosité moyenne 132 contre 101. Ouverture sur un plan fort fourni par les
+  élèves, narration storytelling d'une voix de femme (3 voix essayées, une choisie), son direct des discours gardé et sous-titré, musique toujours en fond,
+  DEUX versions même image (avec et sans voix off ; dans la version sans, la narration reste écrite en bandeaux). Mots douteux de la transcription à faire
+  vérifier par le client. En attente de l'avis de Roosevelt.
+- **Challenge 90 jours, jour 4 (3 min 16)** : premier passage automatique réussi de la tâche du soir (16:9 + miniature + 9:16 HD + post + article) ;
+  toutes les prises conformes ; noms de langues locales encore mal transcrits (à faire écouter) ; rendu ≈ 15 min par format.

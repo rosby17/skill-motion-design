@@ -25,7 +25,9 @@
   `mlx_whisper.transcribe(f, language="fr", word_timestamps=True, path_or_hf_repo="mlx-community/whisper-large-v3-turbo")`
   (ailleurs : faster-whisper ou whisper.cpp avec horodatage des mots).
 - Compléter avec les silences : `ffmpeg -i voix.mp3 -af silencedetect=noise=-38dB:d=0.15 -f null -`.
-- Whisper « invente » parfois du texte après la fin : vérifier le volume réel de la fin avant de couper.
+- Whisper « invente » parfois du texte après la fin (souvent « Merci. ») : vérifier le volume réel de la fin avant de couper.
+- Corrections de sous-titres en deux tables : une globale (mot transcrit → mot juste) et une par prise (« prise, mot, n-ième occurrence ») pour
+  les mots justes ailleurs dans la vidéo ; la voix ne change pas, seul le texte affiché est corrigé.
 - La transcription ne prouve pas la prononciation (un nom de marque peut être transcrit comme un mot courant) : écouter.
 
 ## voice-segments.json

@@ -38,3 +38,8 @@
 - **Version sans musique** : si la musique est rejetée, livrer voix + bruitages seuls ; les bruitages de décor (souffle de ligne téléphonique, musique d'un voisin
   à travers le mur, coupure de courant) suffisent à faire vivre la scène. Couper net le souffle d'ambiance sur le mot de la révélation.
 - Garder une banque locale de bruitages : les services en ligne de bruitages/musique échouent ou restent bloqués « en cours ».
+- **Bruitages déclarés par le moteur** (`window.SFX` = fichier, temps, volume, durée) et lus par le mixeur : le son suit l'image quand on retouche le minutage,
+  aucune liste tenue à la main.
+- **Rushes de téléphone trop sombres** (événement filmé par le client, rejeté « trop sombre ») : étalonnage automatique par plan : mesurer la luminance
+  moyenne (`signalstats` YAVG sur quelques images), gamma = log(moyenne)/log(0,5) borné entre 0,85 et 1,55, + `hqdn3d` léger, contraste 1,04,
+  saturation 1,12, `unsharp` doux ; jamais de voile coloré par-dessus. Contrôler la luminosité moyenne avant/après.

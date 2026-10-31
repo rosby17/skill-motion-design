@@ -54,6 +54,9 @@ la mission → l'appel à l'action. Ne nommer ni clients ni projets sans accord 
 Prose continue, 5 temps (accroche + promesse, contexte, contenu en parties numérotées, cas concret, conclusion + appel à s'abonner).
 Vérifier chaque chiffre sur des sources sérieuses avant de le dire ; cas illustratifs présentés comme fictifs (« imagine… ») ;
 jamais de diagnostic ni de promesse miracle sur la santé. Voir `videos-longues.md` pour le montage.
+- **Actualité chaude (piratage, faille)** : dans le brief, séparer ce qui est CONFIRMÉ par la source officielle de ce qui est RAPPORTÉ (analystes, médias),
+  le dire ainsi à l'oral et dans la description, convertir les heures en heure du public, promettre une suite au rapport officiel : les chiffres bougent
+  d'heure en heure, c'est ce qui garde la vidéo crédible. Finir par le geste utile au public (vérifier, nettoyer, se méfier des faux remboursements).
 
 ## Retours sur le script
 Noter les retours mot pour mot, puis réécrire. Exemples de retours qui améliorent un script : élargir la cible, montrer l'orchestration
