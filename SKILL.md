@@ -29,7 +29,8 @@ peut-être : pars de son moteur). Après chaque projet, applique `APPRENTISSAGE.
    Vidéo longue YouTube : moteur Python + ffmpeg (`references/videos-longues.md`).
 7. **Design** (`references/design-niveau-waouh.md`) : caméra toujours en mouvement, texte cinétique à deux voix, interfaces vivantes,
    profondeur, transitions qui racontent, preuves, fin posée. **Images IA** (`references/images-ia.md`) : prompts ChatGPT, le moteur
-   tourne avec des visuels de secours en attendant.
+   tourne avec des visuels de secours en attendant. **Personne filmée face caméra** : 7 effets prêts (Glass Widget, Documentary,
+   Orbit, Colorway Split, Spotlight, Checklist, Timeline) dans `references/effets-face-camera.md`.
 8. **Contrôle** : `node tools/stills.mjs <format> t1 t2…` puis planche ; regarder CHAQUE scène avant le rendu complet (textes coupés,
    chevauchements, éléments hors cadre, image cohérente avec ce que dit la voix à ce moment). Relire `references/pieges.md`.
 9. **Formats** (`references/formats-reseaux.md`) : PAR DÉFAUT seulement le **9:16 vertical** ; 16:9, 1:1, 4:5 sur demande
