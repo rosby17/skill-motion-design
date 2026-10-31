@@ -17,7 +17,10 @@ peut-être : pars de son moteur). Après chaque projet, applique `APPRENTISSAGE.
 1. **Brief** (`references/clients-brief-et-retours.md`) : noter mot pour mot la demande et les retours (`01-brief-et-retours/`).
    Récupérer charte, logo ORIGINAL, vraies photos, numéros, site. Lister ce qui manque et le demander. Ce qui est validé (voix,
    musique, ordre des scènes) ne bouge plus sans demande.
-2. **Référence** (si une vidéo modèle est fournie) : l'analyser image par image AVANT d'écrire (`references/analyser-une-reference.md`).
+2. **Inspiration et référence** (TOUJOURS, même sans vidéo modèle) : choisir une vidéo d'inspiration sur raivcoo.com filtrée par
+   type (Launch video, Saas, Commercial, 2d animation…), la décortiquer, noter ce qu'on lui emprunte, ce qu'on refuse et au moins
+   2 idées à nous qui la dépassent (`references/inspiration-raivcoo.md`). Si le client fournit une vidéo modèle, l'analyser aussi
+   image par image AVANT d'écrire (`references/analyser-une-reference.md`).
 3. **Script** (`references/narration-et-script.md`) : une idée par phrase, tout ce qui compte dit ET montré, ne vendre que ce qui
    existe. Écrire pour l'oreille : nombres en lettres, sigles épelés, marque et lieux écrits comme ils se prononcent.
 4. **Voix** (`references/voix-et-calage.md`) : iziVoice, une prise (ou une par phrase pour un texte long). Si la voix n'est pas imposée :
@@ -42,6 +45,8 @@ peut-être : pars de son moteur). Après chaque projet, applique `APPRENTISSAGE.
 
 ## Règles qui ne bougent pas
 - **Un seul format par défaut : le vertical 9:16** (le plus partagé). Chaque format en plus coûte du temps de rendu et de contrôle.
+- **Pas de vidéo « faite par l'IA » qui ressemble à toutes les autres** : une référence raivcoo.com par projet, et un écart
+  noté par écrit (ce qu'aucune référence n'a fait) avant d'écrire le moteur.
 - **L'effet « waouh, il a fait plus qu'il n'en faut »** : jamais un diaporama, la caméra bouge toujours, les interfaces sont vivantes,
   les textes sont cinétiques, une retouche ne fait jamais baisser le niveau.
 - **Toujours vérifier soi-même** (planches d'images, transcription de la voix, LUFS) avant de dire que c'est fini ; signaler honnêtement
