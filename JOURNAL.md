@@ -312,3 +312,10 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Sous-titres karaoké mot à mot en bas de cadre (pubs regardées sans le son), mots clés en couleur ; zone basse du 9:16 laissée libre (boutons des réseaux).
 - Inspiration : la vidéo de raivcoo.com ne se charge pas quand le navigateur intégré est masqué (pas d'analyse image par image possible sans l'utilisateur).
 - Rendu rapide (≈ 15 images/s) : 9:16 en 30 i/s ≈ 3 min, 16:9 en 60 i/s ≈ 6 min. En attente de l'avis de Roosevelt.
+- **Suite (02/11) : v1 REFUSÉE** (« rien ne va : narration, musique ; on ne m'a pas vendu l'application, ça ne m'a pas donné envie de rêver »).
+  Leçons : une vidéo de présentation de SaaS montre la VRAIE application (captures Playwright des vraies pages, positions mesurées dans le DOM pour
+  les surlignages, appareils en 3D), elle fait rêver (vraies vidéos de vie du public visé, notification par-dessus) et vend chaque fonction par son
+  bénéfice ; la musique corporate est à proscrire pour le trading (trap / électro sombre, drop calé sur la marque) ; faire valider le script AVANT
+  la voix (AskUserQuestion). Une idée « preuve seule » (backtests rejoués) a aussi paru « pas intéressante ». v2 livrée, en attente de l'avis.
+- Technique v2 : vidéos Pexels 4K découpées en images 24 i/s (`assets/clips/<id>/v|h/`), `renderAt` attend le décodage des images posées
+  (liste PENDING) ; ffmpeg dans une boucle `while read` doit avoir `-nostdin` (il mange l'entrée : un identifiant a perdu son premier chiffre).
