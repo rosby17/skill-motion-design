@@ -299,3 +299,5 @@ Les règles durables sont ensuite reportées dans `references/`.
 - **Formation « présentation de plateforme »** : `rendre.sh` libère toujours le verrou de montage (`trap … EXIT`) ; GUIDE.md rangé. Les `mix.mjs` des deux
   actus cyber ont seulement été retouchés juste après la dernière récolte (rien de neuf).
 - Aucune mémoire Motion modifiée depuis hier. Modèle inchangé.
+- **Retours du 31/10 sur les actus cyber (notés par une autre session dans les réglages privés, reportés ici)** : musique « bonne mais trop forte »
+  (6 dB sous la voix) → 20 dB sous la voix et bruitages baissés de 40 % ; « moins de motion design, plus de vrai » : captures et images réelles des sources.
