@@ -301,3 +301,14 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Aucune mémoire Motion modifiée depuis hier. Modèle inchangé.
 - **Retours du 31/10 sur les actus cyber (notés par une autre session dans les réglages privés, reportés ici)** : musique « bonne mais trop forte »
   (6 dB sous la voix) → 20 dB sous la voix et bruitages baissés de 40 % ; « moins de motion design, plus de vrai » : captures et images réelles des sources.
+
+## 2026-11-01 · Pub Gokamo FX (SaaS de trading), faite seule pendant l'absence de Roosevelt
+- Demande : pub sponsorisée qui joue sur la peur de perdre, « signaux vérifiés, backtestés plus de 1000 fois grâce à l'IA », 9:16, puis
+  « deux créatives : une avec la musique, l'autre juste avec le sound design », puis un 16:9 pour la page d'accueil, envoi par e-mail.
+- Promesse rendue VRAIE avant d'écrire : « 1000 fois » → « plus de 1 600 trades rejoués minute par minute sur 5 ans » (chiffre réel),
+  « IA » → « testés avec l'IA » (vrai), « 8 sur 10 » sourcé (avertissements des courtiers), avertissement de risque à la fin, aucune promesse de gain.
+- Preuve par les vraies données (courbe, calendrier, pertes comprises) plutôt que par des chiffres affirmés : à refaire pour toute pub de produit à résultats.
+- Deux versions son : une seule image rendue, deux pistes son mixées (`mix2.py`) puis remplacement de la piste avec ffmpeg : gagne un rendu entier.
+- Sous-titres karaoké mot à mot en bas de cadre (pubs regardées sans le son), mots clés en couleur ; zone basse du 9:16 laissée libre (boutons des réseaux).
+- Inspiration : la vidéo de raivcoo.com ne se charge pas quand le navigateur intégré est masqué (pas d'analyse image par image possible sans l'utilisateur).
+- Rendu rapide (≈ 15 images/s) : 9:16 en 30 i/s ≈ 3 min, 16:9 en 60 i/s ≈ 6 min. En attente de l'avis de Roosevelt.
