@@ -55,3 +55,5 @@
   (une cue par réplique + une par mot) ; vérifier les frontières : la transcription colle parfois le 1er mot d'une réplique à la précédente.
 - **Silences ajoutés** (pause avant une révélation, démo muette) : les déclarer en `inserts` (instant, durée) dans voice-segments.json plutôt que de couper la prise.
 - **Contrôler CHAQUE prise par transcription** : un service de voix a déjà renvoyé l'audio d'une autre personne.
+- **Partie à durée plafonnée** (rappel d'une série ≤ 30 s) : compter les mots AVANT de générer (environ 2,5 mots par seconde à la vitesse choisie) ;
+  une partie trop longue oblige à refaire plusieurs prises et coûte des crédits pour rien.

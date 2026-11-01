@@ -72,3 +72,5 @@ plutôt que « l'outil fait tout », ajouter l'identité de la marque, retirer l
   la révélation arrive à la fin (« on est des IA »), puis la démo et l'appel. Ça marche parce que le spectateur a cru à des humains. Signaler la conversation fictive.
 - **Série de suivi de projet** : raconter aussi le raté et pourquoi, et ce qui bloque, même les jours sans avancée (ça rend la série crédible) ;
   jamais un incident de sécurité interne à l'écran.
+- **Montrer un progrès** : faire entendre la MÊME phrase dans l'ancienne puis la nouvelle version, avec une note mesurée par un juge indépendant
+  (22 % puis 53 %) : le spectateur entend l'écart lui-même ; les sons restent bruts, sans retouche, et la vidéo le dit.

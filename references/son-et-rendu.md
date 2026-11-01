@@ -43,3 +43,5 @@
 - **Rushes de téléphone trop sombres** (événement filmé par le client, rejeté « trop sombre ») : étalonnage automatique par plan : mesurer la luminance
   moyenne (`signalstats` YAVG sur quelques images), gamma = log(moyenne)/log(0,5) borné entre 0,85 et 1,55, + `hqdn3d` léger, contraste 1,04,
   saturation 1,12, `unsharp` doux ; jamais de voile coloré par-dessus. Contrôler la luminosité moyenne avant/après.
+- **Vidéo d'écoute** (faire entendre des sons bruts, phrase par phrase) : pas besoin du moteur animé. Une carte fixe par phrase rendue par Playwright,
+  puis ffmpeg `-loop 1 -tune stillimage` avec 0,6 s avant le son et 1,2 s après (`adelay` + `apad`), segments collés par `concat -c copy`. Rapide et sans risque de décalage.

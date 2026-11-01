@@ -282,3 +282,20 @@ Les règles durables sont ensuite reportées dans `references/`.
   vérifier par le client. En attente de l'avis de Roosevelt.
 - **Challenge 90 jours, jour 4 (3 min 16)** : premier passage automatique réussi de la tâche du soir (16:9 + miniature + 9:16 HD + post + article) ;
   toutes les prises conformes ; noms de langues locales encore mal transcrits (à faire écouter) ; rendu ≈ 15 min par format.
+
+## 2026-11-01 · Récolte : Challenge 90 jours (jour 5 + spéciale S02), écoute de la voix baoulé (nouveau), brief tutoriels d'application (nouveau), rangement de la formation « présentation de plateforme »
+- **Challenge 90 jours, jour 5 (3 min 12)** : la fabrication passe à la routine KappGen de la marque (passages imposés à 6 h et 18 h) : après midi on fait
+  l'épisode du lendemain, avant midi seulement le rattrapage du jour ; fichier `.routine-en-cours` (moins de 4 h) pour éviter deux passages en même temps.
+  Le passage de 18 h n'a rien livré, celui de 23 h 21 oui ; vidéo rangée dans les contenus de la marque et programmée le matin.
+- **Pièges du jour 5** : rappel du challenge encore trop long au premier jet (32,3 s pour 30 s maximum), trois prises refaites (crédits perdus) : compter
+  les mots avant de générer ; verrou de montage abandonné depuis 11 h par une autre session (supprimé) ; rendu 9:16 très lent (≈ 55 min).
+- **Vidéo d'écoute baoulé (31/10, 2 min 27)** : 20 phrases dites par le modèle, texte à l'écran, sons sans retouche ; faite avec des cartes fixes (Playwright)
+  et ffmpeg (0,6 s avant, 1,2 s après chaque son). **Rejetée par Roosevelt** comme vidéo du challenge (« hors du challenge ») et remplacée par la spéciale S02.
+  Roosevelt a aussi relevé que la voix était en ligne depuis la veille sans avoir été écoutée en entier.
+- **Spéciale S02 « Tout ce que Racine a dit » (2 min 22, 16:9 + 9:16)** : même moteur que S01 ; la même phrase en version 1.0 puis 1.2 avec la note du juge
+  indépendant (22,4 % → 53,5 %), puis éwé et baoulé, bilan téléphone contre studio (« la qualité des enregistrements compte plus que tout »).
+- **Tutoriels d'application (nouveau client, RDC)** : 35 vidéos en 3 lots payés d'avance, le client filme son écran Android, vidéo 1 = pilote. Le client
+  proposait un paiement au pourcentage lié à une collecte : refusé par Roosevelt, prix fixe. Pas commencé.
+- **Formation « présentation de plateforme »** : `rendre.sh` libère toujours le verrou de montage (`trap … EXIT`) ; GUIDE.md rangé. Les `mix.mjs` des deux
+  actus cyber ont seulement été retouchés juste après la dernière récolte (rien de neuf).
+- Aucune mémoire Motion modifiée depuis hier. Modèle inchangé.

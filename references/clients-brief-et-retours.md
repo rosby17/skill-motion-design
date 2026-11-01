@@ -40,3 +40,5 @@
 - **Photo trop petite** (250 px envoyée par WhatsApp) : chercher une version HD dans les documents imprimés du client (couverture de livre PDF, plaquette) avant d'agrandir.
 - **« C'est une vidéo institutionnelle »** = ton posé : musique corporate, bruitages discrets, pas d'effets de pub TikTok.
 - **« Gardez mon spot tel quel »** : ne pas réécrire ni reformuler la vidéo existante du client ; livrer son spot INTACT + une suite collée à la fin (le client tient à ce qu'il a déjà validé).
+- **Série de tutoriels d'application** (dizaines de vidéos, le client filme lui-même son écran) : vidéo 1 = pilote qui fixe le style et qu'il valide,
+  puis production par lots payés avant chaque lot ; une proposition de paiement « au pourcentage » ou liée à une collecte se refuse : un prix fixe par lot.

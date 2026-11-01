@@ -6,7 +6,7 @@ Ce fichier remplace `REGLAGES.exemple.md` dans la version privée du skill. Le l
 - Projets motion : `~/Documents/Motion/` (clients dans `clients/<client-sujet>/`, cours dans `_formations/<projet>/`).
 - File des images ChatGPT : une ligne dans `~/Documents/Motion/IMAGES-A-GENERER.md` ; la tâche ChatGPT (mode Work, toutes les 3 h)
   range les images dans `assets/gen/flow/` ou `neuves/`.
-- Bruitages : `~/Documents/Motion/YOUTUBE/_commun/PACK ULTIME DE MONTAGE/SFX/`.
+- Bruitages : `~/Documents/YOUTUBE/_commun/PACK ULTIME DE MONTAGE/SFX/`.
 - Transcription : `~/Documents/Motion/_outils/whisper-venv/bin/python` (mlx-whisper).
 - Avatar 3D de Roosevelt : `YOUTUBE/BUSINESS-ONLINE/roosevelt-mogo/_projets-actifs/tuto-claude-code-motion/sprites/avatar-*.png`.
 
@@ -65,4 +65,14 @@ iziVoice : orange `#F6561B`, marine `#232B33`, fond `#0A0C0F`, Neue Montreal, an
 
 ## Livraison pour KappGen Publish (chaîne Roosevelt Mogo, 31/10/2026)
 - L'extension ignore tout dossier qui commence par « _ » ou « . » : une vidéo laissée dans `_projets-actifs/<projet>/renders/` n'apparaît JAMAIS dans le panneau.
-- Une fois rendue, DÉPLACER la vidéo dans `roosevelt-mogo/contenus/<AAAA-MM-JJ>_<NNN>_<sujet>/06-rendu/` : `video.mp4` (longue 16:9), `short.mp4` (9:16, facultatif), `publication.md` (## Titre / ## Description / ## Mots-clés / ## Commentaire épinglé, chacun dans un bloc de code), `miniature.png`, `sous-titres.srt`. Pas de copie visible ailleurs. Norme complète : `~/Documents/Motion/YOUTUBE/NORME-PUBLICATION.md`.
+- Une fois rendue, DÉPLACER la vidéo dans `roosevelt-mogo/contenus/<AAAA-MM-JJ>_<NNN>_<sujet>/06-rendu/` : `video.mp4` (longue 16:9), `short.mp4` (9:16, facultatif), `publication.md` (## Titre / ## Description / ## Mots-clés / ## Commentaire épinglé, chacun dans un bloc de code), `miniature.png`, `sous-titres.srt`. Pas de copie visible ailleurs. Norme complète : `~/Documents/YOUTUBE/NORME-PUBLICATION.md`.
+
+## Vidéos d'actualité de la chaîne Roosevelt Mogo : retours du 31/10/2026 (Binance, Claude Code)
+- **Musique trop forte** : « la musique est bonne, mais trop forte, elle empêche de se concentrer sur l'explication ». Mesuré : elle était à
+  6 dB sous la voix. Désormais ≈ 20 dB sous la voix (volume 0,08 en 16:9, 0,10 en 9:16 sur ces pistes cyber, avant -14 LUFS), bruitages
+  baissés de 40 %, ducking plus fort. Toujours mesurer l'écart voix / musique (ebur128) avant de livrer.
+- **Moins de motion design, plus de vrai** : « cherche des illustrations réelles sur Internet, de la vidéo ; pas trop motion design, baisse
+  un peu le niveau ». Pour les sujets d'actualité : captures des vraies sources (article, avis officiel, tweet, page de l'outil),
+  photos et vidéos réelles du sujet (sites officiels, presse, banques libres de droits type Pexels/Pixabay, extraits courts cités),
+  enregistrements d'écran réels (ex. taper la vraie commande dans le Terminal). Le motion design reste pour les schémas qui expliquent,
+  en habillage léger. Noter la source de chaque image ; ne pas reprendre d'images de séries ou films protégées.

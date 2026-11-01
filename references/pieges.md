@@ -30,3 +30,8 @@
   réécouter avant de refaire, et faire écouter au client les mots locaux douteux.
 - Nom de marque mal transcrit par la vérification (orthographe anglaise à la place du nom) : réécouter et faire écouter, ne pas refaire la prise à l'aveugle.
 - Tâche planifiée d'une série quotidienne disparue du planificateur : vérifier la veille qu'elle existe encore, sinon l'épisode du jour manque.
+- **Verrou de montage oublié** : un rendu interrompu laisse le verrou et bloque les passages suivants pendant des heures. Dans chaque script de rendu,
+  `trap 'rm -rf $VERROU' EXIT` au début : le verrou part même en cas d'échec.
+- **Tâche automatique dont l'heure est imposée par un autre outil** (passages à heures fixes) : avant midi = rattrapage de l'épisode du jour seulement
+  (rien si déjà livré), après midi = épisode du lendemain ; un fichier de passage (moins de 4 h) empêche deux passages de travailler en même temps.
+- **Résultat publié sans avoir été écouté en entier** : écouter (ou faire écouter) tout ce qui sort d'un modèle avant de le mettre en ligne ou en vidéo.
