@@ -35,3 +35,7 @@
 - **Tâche automatique dont l'heure est imposée par un autre outil** (passages à heures fixes) : avant midi = rattrapage de l'épisode du jour seulement
   (rien si déjà livré), après midi = épisode du lendemain ; un fichier de passage (moins de 4 h) empêche deux passages de travailler en même temps.
 - **Résultat publié sans avoir été écouté en entier** : écouter (ou faire écouter) tout ce qui sort d'un modèle avant de le mettre en ligne ou en vidéo.
+- **Texte en dégradé avec espacement négatif** : le dégradé est peint dans la boîte du texte, la première lettre peut être coupée. Ajouter une marge intérieure et vérifier en image fixe.
+- **Bruitages générés** : imposer une durée fait échouer la génération ; générer sans durée puis couper au montage.
+- **Plusieurs séries automatiques partagent un verrou de montage** : un rendu peut attendre plus de 90 min et l'épisode sort en retard ; étaler les heures de passage.
+- **Disque presque plein** pendant une série quotidienne : garder les MP4 seulement dans le dossier de livraison, retirer les doublons.

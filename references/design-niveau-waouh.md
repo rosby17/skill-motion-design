@@ -48,3 +48,5 @@ Une police géométrique moderne et lisible pour tous les textes (ex. Neue Montr
 - **Dialogue à l'écran** : un « monde » de couleur par personnage (ex. nuit / crème) qui bascule selon qui parle, un petit accessoire illustré par réplique
   (le détail drôle dit à ce moment), poussée de caméra continue + petit coup à chaque réplique, sous-titres un morceau de phrase à la fois.
 - **Interface du produit recréée en HTML** : entrée en 3D puis zooms sur l'élément cité, le texte du script s'allume au rythme de la voix déjà entendue.
+- **Bordure colorée sur un seul côté des cartes** (liseré gauche ou haut) : jugée « trop IA » par un client, à éviter partout.
+- Ordinaux en vrais exposants (1<sup>re</sup>, 2<sup>e</sup>, 3<sup>e</sup>) collés au chiffre : un « e » flottant fait amateur.

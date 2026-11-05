@@ -74,3 +74,9 @@ plutôt que « l'outil fait tout », ajouter l'identité de la marque, retirer l
   jamais un incident de sécurité interne à l'écran.
 - **Montrer un progrès** : faire entendre la MÊME phrase dans l'ancienne puis la nouvelle version, avec une note mesurée par un juge indépendant
   (22 % puis 53 %) : le spectateur entend l'écart lui-même ; les sons restent bruts, sans retouche, et la vidéo le dit.
+- **Pub d'un SaaS aux prix variables** : aucun prix ni comparaison de prix dans la pub ; les fonctions et un seul appel (l'essai gratuit).
+- **Pub qui liste des fonctions** = « sèche » : une accroche sur un problème, UNE idée, une preuve par l'exemple (ex. « Cette voix, personne ne l'a enregistrée »).
+  Mettre en avant la fonction la plus différenciante, et dire à voix haute si elle n'est pas dans l'essai gratuit (honnêteté).
+- Ne jamais faire dire à une voix d'IA « c'est ma voix » au nom d'une personne réelle, ni utiliser la voix ou le nom de quelqu'un sans son accord : changer le fil narratif.
+- Liste « pour qui » : finir par « et toute personne qui… » pour ne pas exclure le reste du public.
+- Campagne de plusieurs pubs : valider le script avant la voix, et une vidéo avant de monter la suivante.

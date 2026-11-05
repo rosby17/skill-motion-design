@@ -3,6 +3,25 @@
 Une entrée par projet ou par jour de travail : ce qui a été appris, ce que Roosevelt a validé ou rejeté.
 Les règles durables sont ensuite reportées dans `references/`.
 
+## 2026-11-04 · École de la Fiscalité (Kaspy), retours après validation
+- **Bordure colorée sur le côté des cartes** (`borderLeft` d'accent) : Roosevelt la refuse partout, « ça fait trop IA ». Distinguer
+  une carte par l'ombre, l'icône, la couleur du numéro ; jamais de barre latérale.
+- **Chiffres inventés** : « des dizaines de diplômés » n'était pas dans le document du client, il a corrigé en « centaines ».
+  Ne jamais estimer un chiffre de résultats : le demander ou ne pas le dire.
+- **Noms de plateformes** : « E-Impôts » se dit « i-impôts » en Côte d'Ivoire ; la voix lisait « eu ». Écrire la prononciation
+  dans le texte de la voix (« sur "I" impôts »), l'écran garde l'orthographe. Vérifiable sans écouter : F2 de la voyelle
+  (≈ 1 300 Hz pour « eu », > 2 000 Hz pour « i »).
+- **Noms anglais dans une voix française** : « Kaspy Corporation » lu « corpora-sion » ; le client veut l'anglais. Écrire
+  la prononciation dans le texte de la voix (« Corporéïcheune »), l'écran garde l'orthographe.
+- **Texte en dégradé coupé** (`background-clip:text` + `letter-spacing` négatif) : le bord du glyphe sort de la boîte et n'est
+  pas peint. Ajouter `padding` + `margin` négative de même valeur.
+- **Exposant « 3e »** géant : le « e » trop haut et trop loin du chiffre paraît détaché ; l'aligner sur le haut du chiffre, plus petit.
+- **Musique inaudible** : volume 0,3 + compression 10:1 sous une voix continue = musique 20 dB sous la voix, le client « n'entend
+  presque pas de musique ». Viser ≈ 11 dB sous la voix (volume 0,6, compression 3:1) et le MESURER (LUFS musique compressée vs voix).
+- **Voix de la bibliothèque iziVoice** : ralenties à 0,845 par défaut (MiniMax), compter ×1,12 au calage pour un débit naturel.
+- **Retouche de voix sans tout refaire** : regénérer seulement les phrases touchées avec la même voix, les insérer au milieu des
+  silences d'origine en gardant les pauses et le niveau (RMS), puis retranscrire et recaler : les scènes suivent les cues.
+
 ## 2026-10-08 · Enairgie, spot formation PV (v2 → 4 formats) + vitrine Facebook
 - **Retours client** : on garde ce qui est validé (voix, musique, ordre) et on applique les retours mot pour mot ; Roosevelt demande
   en plus d'aller « au-delà des standards » → refonte complète du design, même structure.
@@ -319,3 +338,32 @@ Les règles durables sont ensuite reportées dans `references/`.
   la voix (AskUserQuestion). Une idée « preuve seule » (backtests rejoués) a aussi paru « pas intéressante ». v2 livrée, en attente de l'avis.
 - Technique v2 : vidéos Pexels 4K découpées en images 24 i/s (`assets/clips/<id>/v|h/`), `renderAt` attend le décodage des images posées
   (liste PENDING) ; ffmpeg dans une boucle `while read` doit avoir `-nostdin` (il mange l'entrée : un identifiant a perdu son premier chiffre).
+
+## 2026-11-05 · Récolte : École de la Fiscalité v3 + v4 (retours client), pubs Meta IziVoice Afrique francophone (nouveau), Challenge 90 jours (jours 6 à 9), outils de détourage et de vignettes
+- **École de la Fiscalité (retours du 04/11 sur la v2, vocaux transcrits mot pour mot dans `retours-client-04-11.md`)** : « des centaines de diplômés »,
+  17 modules en frise Départ (généralités) → Arrivée (fiscalité avancée), « i-impôt » et pas « e-impôt », chapitre « L'ANALYSE », nom propre mal prononcé,
+  « pour qui » élargi (« et toute personne qui souhaite maîtriser la fiscalité ») ; Roosevelt : petite bordure colorée sur le côté des cartes « ça fait trop IA », retirée partout.
+- v3 : seuls les 4 passages concernés regénérés avec la même voix et posés dans les silences d'origine ; état d'avant sauvegardé (`sauvegarde-avant-retours-04-11/`, `etat-v3/`).
+  « Le 3 est coupé à gauche » : dégradé du chiffre peint dans une boîte trop étroite (espacement négatif) → marge intérieure ; vrais exposants sur 1re / 2e / 3e.
+- v4 : 6 autres voix essayées sur le même passage, Roosevelt choisit à l'oreille ; la voix choisie est ralentie par défaut (0,845) par le service → recalée à ×1,12.
+  Roosevelt : rester en qualité « Turbo (hd) », jamais « Eco », pas le modèle « Over-Flow ». « Corporation » d'un nom anglais lu à la française : graphie phonétique
+  dans le texte de la voix seulement, l'écran garde l'orthographe. « Presque pas de musique » : elle était 20 dB sous la voix (compression 10:1) → ≈ 11 dB (compression 3:1).
+  Deux musiques neuves × 2 versions avec mix d'écoute ; « Blueprint for Growth » v1 VALIDÉE par Roosevelt. v3 et v4 à envoyer au client.
+- **Pubs Meta IziVoice (04/11, nouveau)** : campagne ≈ 5 $/jour sur 10 jours en Afrique francophone, 9:16 1080×1920 30 i/s, QR ≥ 5 s avec `utm_content` par pub.
+  Scripts v1 refusés : « ne parle pas de prix, les prix sont dynamiques » → fonctions + essai gratuit. v2 refusés : « tu oublies le clonage, c'est le plus intéressant »
+  et « prends une des voix que j'ai clonées » → message central « ta voix à toi » (clonée ou créée), mention à l'écran du pack où la fonction commence.
+- Casting mesuré : 9 voix clonées comparées sur la même phrase (hauteur Hz, intonation en demi-tons, débit car/s, relief dB) + page d'écoute ; voix plate (3,5 dB) écartée.
+- Pubs 1 et 2 v2 jugées « assez sèches » (narrateur trop grave, pas d'accroche sur un problème, liste de fonctions, aucune preuve). Pub 5 « vraie voix » :
+  v1 avec le clone de la voix de Roosevelt REFUSÉE (« n'utilise pas ma voix », « tu ne peux pas dire que c'est ma voix ni mon nom ») → v3 « Cette voix, personne ne l'a
+  enregistrée » (22 s, voix des vidéos KappGen ×1,15 phrase par phrase, aucun nom, micro barré + tampon, studio reproduit qui tape le texte, musique dès la 1re image,
+  drop calé sur la révélation) : VALIDÉE (« Oui, on continue »). Pubs 1 et 2 v3 refaites avec cette voix, musique dès la 1re image ; tout gardé, campagne pas lancée.
+- Pièges : une prise TTS a renvoyé l'audio d'un autre texte ; les bruitages échouent dès qu'on impose une durée ; le clone grave dit « Da » pour « Ta » en début de phrase
+  (mettre le mot en milieu de phrase) ; la voix Pro du client en erreur 503 toute la soirée (non comparée).
+- Technique : `tools/construire.py` assemble `index.html` = coquille + fonctions communes + `main.src.js` (moteur v1 rangé dans `_v1/`, v2 dans `_v2/`).
+- **Challenge 90 jours, jours 6 à 9** : jours 6, 7, 8 livrés par la routine (≈ 3 min 05 chacun, ≈ 4 000 à 4 500 crédits de voix). Jour 6 : 3e prise « audio étranger »
+  (publicité d'un autre produit) repérée par la transcription ; une prise tronquée à 1 000 caractères par le service. Jour 7 : la transcription a sauté 27 s au milieu
+  d'une prise alors que l'audio était bon → retranscrit à part et recollé. Disque à ≈ 1 Go : MP4 gardés seulement dans LIVRAISON. Publication du jour 6 ratée
+  (YouTube Studio ne s'est pas ouvert), reprogrammée, jour 7 décalé d'une heure. Jour 9 : passage de 18 h absent, rattrapage à 6 h, mais rendu bloqué plus de 90 min
+  par le verrou de montage d'autres séries automatiques → vidéo du 05/11 pas livrée à 8 h. Rappel du challenge : 27,8 à 29,9 s du premier coup depuis le jour 7.
+- **Outils** : vignettes de services en HTML + Chrome sans fenêtre (`--headless=new --screenshot`, 1920×1080) ; image « avant / après détourage » (fond blanc relié au bord
+  propagé depuis les coins, damier pour la transparence). Pub Gokamo v2 : déjà notée le 02/11, rien de neuf. Aucune mémoire Motion modifiée. Modèle inchangé (aligneur et détourage déjà dedans).

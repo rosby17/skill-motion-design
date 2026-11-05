@@ -42,3 +42,4 @@ Demander l'accord du client avant de publier la vitrine.
 - Le QR code se montre AU MOMENT de l'action (« scannez ce code » avant « touchez le bouton ») ET en rappel à la fin.
 - **Longue + courte** : la longue (16:9) va sur YouTube ; la courte (9:16, ≤ 45 s, un passage fort coupé en fin de phrase) va sur TikTok, Reels et statuts et
   finit par une carte de 6 s « La vidéo complète sur YouTube » (musique seule dessous) : la courte attire, la longue explique.
+- Pub mesurée : un lien par pub (`utm_content=<nom de la pub>`) dans le QR et le lien, pour savoir laquelle amène les inscriptions.

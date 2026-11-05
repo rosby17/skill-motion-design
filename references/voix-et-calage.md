@@ -57,3 +57,13 @@
 - **Contrôler CHAQUE prise par transcription** : un service de voix a déjà renvoyé l'audio d'une autre personne.
 - **Partie à durée plafonnée** (rappel d'une série ≤ 30 s) : compter les mots AVANT de générer (environ 2,5 mots par seconde à la vitesse choisie) ;
   une partie trop longue oblige à refaire plusieurs prises et coûte des crédits pour rien.
+- **Retour sur quelques phrases** : regénérer seulement ces passages avec la même voix et les poser dans les silences d'origine, après avoir sauvegardé l'état
+  (voice-segments + timeline) dans `etat-vN/` : on garde tout ce qui était validé et on peut revenir en arrière.
+- **Nom étranger dans une voix française** (marque anglaise) : écrire la graphie phonétique dans le texte envoyé à la voix, garder la vraie orthographe à l'écran.
+- **Proposer une autre voix** : 5 à 6 essais sur le MÊME passage dans `audio/essais-autres-voix/`, le client choisit à l'oreille ; vérifier que chacune prononce les noms propres.
+- Certaines voix sont ralenties par défaut par le service de voix : mesurer le débit et recaler le tempo à l'assemblage (ex. ×1,12), sinon la vidéo s'allonge.
+- **Casting** : mesurer chaque voix candidate sur la même phrase (hauteur, intonation en demi-tons, débit, relief en dB) et présenter un tableau + une page d'écoute ;
+  écarter les voix plates (relief sous 5 dB). Une voix très grave peut rendre une pub « sèche ».
+- Un mot court en début de phrase peut être mal attaqué par un clone (« Ta » → « Da ») : le placer en milieu de phrase.
+- Garder chaque segment envoyé à la voix sous 1 000 caractères : au-delà, la prise peut être coupée (fin de phrase perdue).
+- Transcription qui saute un passage alors que l'audio est bon : retranscrire le morceau seul et recoller les mots, ne pas refaire la prise (crédits).

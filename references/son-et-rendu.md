@@ -1,3 +1,7 @@
 
 - **Vidéo d'explication (actualité, tuto)** : musique ≈ 20 dB sous la voix, bruitages discrets, ducking fort ; à 6 dB sous la voix elle a été
   rejetée (« elle empêche de se concentrer sur l'explication »). Le repère de 13-14 dB vaut pour les spots, pas pour une explication longue.
+
+- **Spot ou vidéo institutionnelle** : ≈ 11 dB sous la voix, compression douce (3:1). À 20 dB sous la voix avec compression 10:1, le client dit « presque pas de musique ».
+- **Pub réseau** : musique dès la première image (sinon la pub paraît sèche), montée ou drop calé sur la révélation.
+- Choix de musique : 2 morceaux × 2 versions, chacun mixé avec la vraie voix dans `audio/essais-musique/` ; le client choisit sur le mix, pas sur la piste seule.
