@@ -367,3 +367,21 @@ Les règles durables sont ensuite reportées dans `references/`.
   par le verrou de montage d'autres séries automatiques → vidéo du 05/11 pas livrée à 8 h. Rappel du challenge : 27,8 à 29,9 s du premier coup depuis le jour 7.
 - **Outils** : vignettes de services en HTML + Chrome sans fenêtre (`--headless=new --screenshot`, 1920×1080) ; image « avant / après détourage » (fond blanc relié au bord
   propagé depuis les coins, damier pour la transparence). Pub Gokamo v2 : déjà notée le 02/11, rien de neuf. Aucune mémoire Motion modifiée. Modèle inchangé (aligneur et détourage déjà dedans).
+
+## 2026-11-06 · Récolte : cours Udemy « Business automatisé avec Claude » (nouveau, 30 leçons), découpe du cours « Motion Design IA », Challenge 90 jours (jour 10)
+- **Cours vidéo sans visage (05/11, nouveau)** : 30 leçons (41 min, 1 min 15 à 2 min chacune) écrites, voixées et montées dans la journée, captures d'écran réelles + voix off IA,
+  comme les cours concurrents. Roosevelt a choisi une voix française du catalogue (pas son clone) ; il relit les scripts. Envoyé à Udemy pour évaluation le soir même.
+- Règles Udemy apprises : voix IA acceptée si elle est claire et l'image vivante ; un cours fait à 100 % par l'IA est refusé (ce sont les vrais projets du formateur qui le portent) ;
+  Udemy a redemandé le 06/11 la mention IA en PREMIÈRE ligne de la description (formule officielle du Centre d'aide) ; aucune promotion (outil maison renommé « outil maison »,
+  aucun lien, aucune plateforme) ; image de cours sans texte ; une leçon a dû être recompressée sous 10 Mo pour l'aperçu.
+- Moteur de leçon générique (`outils/`) : `lecon.json` décrit les scènes par type (`title`, `shot` capture avec cadres `marks` et panoramiques `pans` déclenchés
+  par un mot de la voix `cue`, `list`, `term`, `code`, `compare`, `grid`) ; `creer.py` écrit script.md + lecon.json depuis un dict Python par section (`s2_lecons.py`…) ;
+  `assembler.py` découpe UNE prise de voix entière (`audio/full.mp3`) sur les silences les plus proches de la position estimée au prorata des caractères, puis loudnorm −16 LUFS ;
+  `rendu.cjs` (Playwright → ffmpeg, 30 i/s) avec `STILLS=5,30,50` pour des aperçus ; `prendre.sh NN URL` = voix téléchargée + assemblage + planche 3×2 d'aperçus.
+- Tout est vrai (routines, journaux, tableau de bord, épisode de chaîne réel) mais sans aucune valeur de secret ni nom de client ; un site client montré sans son nom.
+  Une phrase fausse (« repris au passage suivant ») corrigée après vérification : on ne raconte pas un fait sans le revérifier dans les fichiers.
+- Pièges : voix ≈ 1 600 à 1 900 crédits par leçon ; lancer les tâches de voix en parallèle a dépassé le délai (une à la fois) ; disque sous 1 Go pendant la série (caches vidés).
+- **Cours « Motion Design IA »** : Roosevelt a refusé de tourner 27 leçons neuves → on découpe deux vidéos déjà tournées (tuto 43 min + vue d'ensemble 11 min) en 16 leçons ;
+  la section 1 a dû être recoupée à la main sur de vrais creux de voix, car la musique de fond masque les silences (`silencedetect` ne les voit pas) ; fin promotionnelle coupée.
+- **Challenge 90 jours, jour 10** : livré par la routine (2 min 52, 3 774 crédits, prises conformes) ; jour sans avancée → vidéo « ce qui bloque » + un sujet de réserve.
+  Verrou de montage tenu par deux autres chaînes pendant 66 min, rendu fait ensuite sans retard de publication. Aucune mémoire Motion modifiée. Modèle inchangé.

@@ -32,3 +32,5 @@ au projet suivant, partez du plus proche.
 | Vlog d'événement à partir de rushes téléphone | 2 min 35, 9:16 | `index.html` + `tools/build.py` | Étalonnage automatique par plan, narration storytelling + son direct sous-titré, versions avec et sans voix off |
 | Vidéo d'écoute des résultats d'une voix d'IA | 2-3 min, 16:9 | `cartes.mjs` (Playwright) + `monter.sh` (ffmpeg) | Une carte fixe par phrase + son brut, silences avant/après, segments collés sans réencodage : rapide quand il n'y a rien à animer |
 | Pubs Meta d'un SaaS de voix | 9:16, 20-36 s, série de 4 | `index.html` + `tools/construire.py` | Casting de voix mesuré, aucun prix, preuve par l'exemple (« cette voix, personne ne l'a enregistrée »), musique dès la 1re image, un lien suivi par pub |
+| Cours vidéo sans visage (30 leçons) | 1-2 min par leçon, 16:9 | `lecon.json` + moteur de scènes + Playwright | Scènes par type déclenchées par un mot de la voix, captures réelles, une prise de voix découpée sur les silences, règles des plateformes de cours |
+| Cours tiré de vidéos déjà tournées | 16 leçons | découpe ffmpeg | Coupes sur les creux de voix, fin promo retirée |

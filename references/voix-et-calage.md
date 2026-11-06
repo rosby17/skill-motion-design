@@ -67,3 +67,5 @@
 - Un mot court en début de phrase peut être mal attaqué par un clone (« Ta » → « Da ») : le placer en milieu de phrase.
 - Garder chaque segment envoyé à la voix sous 1 000 caractères : au-delà, la prise peut être coupée (fin de phrase perdue).
 - Transcription qui saute un passage alors que l'audio est bon : retranscrire le morceau seul et recoller les mots, ne pas refaire la prise (crédits).
+- **Une seule prise pour une leçon entière** puis découpe automatique : position estimée au prorata des caractères de chaque segment, puis frontière posée sur le silence le plus long à moins de 4 s : un seul appel de voix au lieu d'un par segment (moins cher, ton plus régulier).
+- **Musique sous la voix = silences invisibles** : `silencedetect` ne trouve plus les pauses ; couper sur une version sans musique ou vérifier les creux à l'oreille.

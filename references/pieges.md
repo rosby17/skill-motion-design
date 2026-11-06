@@ -39,3 +39,5 @@
 - **Bruitages générés** : imposer une durée fait échouer la génération ; générer sans durée puis couper au montage.
 - **Plusieurs séries automatiques partagent un verrou de montage** : un rendu peut attendre plus de 90 min et l'épisode sort en retard ; étaler les heures de passage.
 - **Disque presque plein** pendant une série quotidienne : garder les MP4 seulement dans le dossier de livraison, retirer les doublons.
+- **Tâches de voix lancées en parallèle** : le service dépasse le délai ; les lancer et les vérifier une par une.
+- **Plateforme de cours** : mention « contenu fait avec l'IA » exigée en PREMIÈRE ligne de la description, vidéo d'aperçu limitée en poids (recompresser sous 10 Mo) : sinon le cours revient en évaluation.
