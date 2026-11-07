@@ -385,3 +385,22 @@ Les règles durables sont ensuite reportées dans `references/`.
   la section 1 a dû être recoupée à la main sur de vrais creux de voix, car la musique de fond masque les silences (`silencedetect` ne les voit pas) ; fin promotionnelle coupée.
 - **Challenge 90 jours, jour 10** : livré par la routine (2 min 52, 3 774 crédits, prises conformes) ; jour sans avancée → vidéo « ce qui bloque » + un sujet de réserve.
   Verrou de montage tenu par deux autres chaînes pendant 66 min, rendu fait ensuite sans retard de publication. Aucune mémoire Motion modifiée. Modèle inchangé.
+
+## 2026-11-07 · Récolte : cours Udemy n° 3 « SaaS avec Claude Code » (nouveau, en préparation), suivi du cours « Business automatisé », Challenge 90 jours (jour 11)
+- **Cours SaaS (06-07/11, nouveau)** : plan de 32 leçons + 5 leçons ajoutées (paiements africains, 12 langues). Fil rouge Facturo (SaaS de démo construit pour le cours) REJETÉ
+  par Roosevelt le 06/11 au soir : on filme la vraie plateforme d'un client, construite sur le serveur. Accord du client obtenu, mais ANONYMAT : nom de démo à l'écran,
+  jamais le nom, le logo, le domaine ni le pays du client ; barre d'adresse cachée. Les 32 scripts déjà écrits avec Facturo sont à réécrire.
+- Roosevelt : « tout de zéro » : le kit maison qui a servi à bâtir la plateforme n'est jamais cité ni donné ; chaque brique est enseignée comme construite de zéro
+  (code de référence = le SaaS de démo). La charte graphique est retirée du cours (autre chantier). Leçon « crédits » gardée comme brique générale même si coupée chez le client.
+- Technique : `outils/anonymiser.cjs` (remplace nom, logo en SVG texte, villes par d'autres villes africaines, sans retirer aucun élément de la page sinon le site plante)
+  + `capturer.cjs` (Playwright 1440×900 ×2, refuse les cookies, compte les traces restantes : « propre » ou « ATTENTION ») ; pour les pages connectées,
+  `masquer-navigateur.js` collé dans le navigateur avant chaque photo (données du compte remplacées par une apprenante fictive).
+- Pièges : un texte qui apparaît après un clic (correction d'exercice) n'est pas masqué → relancer le masquage juste avant chaque photo ; un écran d'accueil visible
+  seulement à la première entrée ne se refait pas sur un compte qui l'a déjà vu ; Roosevelt veut seulement des données réelles (leçon des cours en direct en attente
+  d'un vrai groupe) ; pages avec des données d'apprenants interdites sans masquage complet. Captures refaites le 07/11 après une mise en ligne qui avait changé les pages.
+- Chiffres des prestataires de paiement vérifiés sur leurs sites le 06/11 dans un fichier daté, « à revérifier juste avant l'enregistrement » ; quand l'utilisateur
+  connaît le vrai taux (il utilise le service), sa parole prime sur le site.
+- **Cours « Business automatisé »** : publié (Actif) le 06/11, aperçu gratuit des leçons 1 à 7. Udemy (équipe confiance et sécurité) a demandé une déclaration sous serment
+  de propriété à cause de la voix de synthèse : remplie et envoyée le 06/11 (contenu créé par le formateur, voix d'un tiers dont on peut prouver la licence).
+- **Challenge 90 jours, jour 11** : livré par la routine (2 min 53), sujet de réserve « une voix propre vaut dix voix bruitées » ; publication auto du jour 10 ratée
+  (court « étape Visibilité introuvable », Facebook bloqué à 0 %), YouTube rattrapé. Aucune mémoire Motion modifiée. Modèle inchangé (captures masquées = outil propre au cours).

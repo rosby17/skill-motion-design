@@ -8,4 +8,8 @@
 - **Leçons de 1 à 7 min**, une idée chacune ; voix normalisée à −16 LUFS, musique très basse ou absente : on écoute un cours, on ne le regarde pas comme une pub.
 - **Le cours doit porter l'expérience du formateur** (ses vrais projets, ses erreurs) : un cours fait entièrement par l'IA est refusé, et il est relu script par script avant la voix.
 - **Rien à vendre dans les vidéos** (aucun lien, aucune plateforme, outil maison anonymisé) et aucune valeur de secret ni nom de client à l'écran : règle des plateformes de cours.
+- **Montrer le projet d'un client dans un cours** : seulement avec son accord, sous un nom de démo ; nom, logo, domaine, villes et données des comptes remplacés dans la page juste avant chaque photo (script injecté, sans supprimer d'élément), barre d'adresse cachée : l'anonymat promis au client ne doit pas dépendre d'un oubli.
+- **Refaire le masquage avant CHAQUE photo** et compter les traces restantes dans la page : un texte qui apparaît après un clic n'est pas encore masqué.
+- **Chiffres de prix ou de frais cités dans une leçon** : fichier de vérification daté avec la source de chaque chiffre, relu juste avant l'enregistrement, car les grilles changent.
+- **Voix de synthèse sur une plateforme de cours** : garder la preuve de la licence commerciale de la voix ; la plateforme peut exiger une déclaration sous serment de propriété.
 - **Recycler une vidéo déjà tournée** plutôt que tout refaire : la découper en leçons sur les creux de voix, en coupant la fin promotionnelle.
