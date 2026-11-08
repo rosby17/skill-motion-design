@@ -5,3 +5,4 @@
 - **Spot ou vidéo institutionnelle** : ≈ 11 dB sous la voix, compression douce (3:1). À 20 dB sous la voix avec compression 10:1, le client dit « presque pas de musique ».
 - **Pub réseau** : musique dès la première image (sinon la pub paraît sèche), montée ou drop calé sur la révélation.
 - Choix de musique : 2 morceaux × 2 versions, chacun mixé avec la vraie voix dans `audio/essais-musique/` ; le client choisit sur le mix, pas sur la piste seule.
+- **Fin de musique propre** : garder le corps du morceau jusqu'au logo puis enchaîner la vraie fin du morceau en fondu croisé d'1 s, démarrée ≈ 0,5 s avant le logo : jamais un fondu coupé au milieu d'une phrase musicale.

@@ -78,3 +78,4 @@ iziVoice : orange `#F6561B`, marine `#232B33`, fond `#0A0C0F`, Neue Montreal, an
   en habillage léger. Noter la source de chaque image ; ne pas reprendre d'images de séries ou films protégées.
 - **Voix iziVoice (04/11)** : qualité « Turbo (hd) » toujours, jamais « Eco », pas le modèle « Over-Flow ». Pubs IziVoice : voix des vidéos KappGen (Scadrator) ×1,15 phrase par phrase ;
   ne jamais utiliser le clone « Roosevelt Mogo » ni son nom dans une pub.
+- **Voix des cours (07/11)** : voix du catalogue (Stéphane David) et Kigali refusées pour les cours (« robotisées ») ; voix retenue = Scadrator ×1,12, toujours contrôlée par transcription (elle peut réciter son enregistrement d'origine).

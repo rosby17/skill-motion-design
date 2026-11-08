@@ -41,3 +41,6 @@
 - **Disque presque plein** pendant une série quotidienne : garder les MP4 seulement dans le dossier de livraison, retirer les doublons.
 - **Tâches de voix lancées en parallèle** : le service dépasse le délai ; les lancer et les vérifier une par une.
 - **Plateforme de cours** : mention « contenu fait avec l'IA » exigée en PREMIÈRE ligne de la description, vidéo d'aperçu limitée en poids (recompresser sous 10 Mo) : sinon le cours revient en évaluation.
+- **Voix choisie sans l'avis du public** : sur un cours entier, deux voix refusées après coup (« trop robot, trop lente ») ont coûté ≈ 70 000 crédits ; faire écouter UNE leçon pilote à quelques personnes du public avant de voixer le reste.
+- **Chiffre dit par la voix différent du script** (« cent dollars » pour « cent dix ») : la transcription l'attrape si on compare les nombres, réécouter chaque chiffre avant l'envoi.
+- **Plateforme de cours** : le sous-titre ne doit pas parler d'argent ni de moyens de paiement (alerte « références à l'argent ») ; anonymat contrôlé par OCR de toutes les images + transcriptions avant l'envoi.

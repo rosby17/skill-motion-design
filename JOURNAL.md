@@ -404,3 +404,27 @@ Les règles durables sont ensuite reportées dans `references/`.
   de propriété à cause de la voix de synthèse : remplie et envoyée le 06/11 (contenu créé par le formateur, voix d'un tiers dont on peut prouver la licence).
 - **Challenge 90 jours, jour 11** : livré par la routine (2 min 53), sujet de réserve « une voix propre vaut dix voix bruitées » ; publication auto du jour 10 ratée
   (court « étape Visibilité introuvable », Facebook bloqué à 0 %), YouTube rattrapé. Aucune mémoire Motion modifiée. Modèle inchangé (captures masquées = outil propre au cours).
+
+## 2026-11-08 · Récolte : cours Udemy n° 3 « SaaS avec Claude Code » (envoyé), vidéo d'essai d'un cours d'anglais (nouveau), Challenge 90 jours (jour 12)
+- **Cours SaaS (07/11)** : scripts validés par Roosevelt, 38 leçons montées, envoyées à Udemy pour évaluation et publiées sur son site le soir même.
+  Voix : Stéphane David (catalogue) jugée « trop robot, trop lente » par un proche, puis Kigali refusée (« les gens ne les aiment pas ») → clone des vidéos KappGen
+  (Scadrator, ×1,12) VALIDÉ. ≈ 70 000 crédits perdus en voix refusées : faire écouter une leçon pilote au public AVANT de voixer tout le cours.
+- Couleur : Roosevelt refuse de reprendre l'orange du cours précédent → vert propre au cours. Demande : tout outil nommé par la voix a son logo à l'écran,
+  aucune lettre ni symbole en guise d'icône (`outils/montage/icones/` : marques simple-icons colorées, Lucide dans la couleur du cours, licences jointes ; types `icon`, `logos`).
+- Intro de vente v1 (captures + voix) REJETÉE : « pas waouh, pas de musique, pas d'animations ni de transitions ». Refaite en motion design avec le moteur de la pub KappGen
+  (Remotion) : `tools/plan.py` (53 plans calés sur les mots), `tools/icones.mjs` (tuiles de logos), `tools/mixer.sh` (musique ≈ 10-11 dB sous la voix, compression 3:1, −14 LUFS).
+  Retours v5 appliqués : plus de défilés de mots, chaque plan 0,3 s avant son mot, pluie de 14 logos d'outils GÉNÉRALISTES qui convergent sur Claude (aucun logo de la pile :
+  ne pas dévoiler la recette), serveurs « Ubuntu, Linux » au lieu du nom de l'outil, bulles plus grandes. Musiques tech et afro-électro refusées ; cinématique « Signal Unveiled A » CHOISIE.
+- Corrections de voix : « cent dollars » au lieu de « cent dix » repéré à la réécoute, phrase refaite ; mot ajouté (« offshore ») : phrase régénérée dans la même voix et recollée
+  à la même durée, piste son de l'intro refaite seule (image inchangée). `caler.py` + `caler2-aligne-tout.py` recalent les segments sur les mots Whisper et refusent une voix
+  non conforme (le clone a récité son enregistrement d'origine).
+- Contrôle d'anonymat avant envoi : 1 880 images lues par OCR + transcriptions, zéro trace du client. Pages capturées agrandies ×2 en 4 morceaux recollés (`outils/recoller.sh`).
+  Udemy refuse « Mobile Money / paiements » dans le sous-titre (alerte « références à l'argent »). Envoi des vidéos par un petit serveur local (pas de limite de 10 Mo).
+- **Cours d'anglais en vidéo (07/11, nouveau, plateforme de langues d'un client)** : leçon 1 A1 de 2 min 30 en 16:9, script validé par Roosevelt, rendue, avis attendu.
+  Concept : prof en français + 2 voix natives anglaises (les mêmes que sur le site), phrase anglaise en karaoké avec prononciation et traduction, bulle de dialogue fil rouge,
+  moments « À vous » (anneau de 4 s pendant lequel l'apprenant parle, puis la réponse native), mini quiz final. Technique : `lignes.json` (id, voix, texte, pause),
+  UNE prise par réplique, `tools/assembler.py` (rognage des silences, −16 LUFS, tempo par voix : la française du service sort ralentie → ×1,06), `tools/verifier-voix.py`
+  (Whisper par réplique dans sa langue, score de ressemblance > 0,8), `tools/mix.mjs` (corps de la musique + fin naturelle du morceau en fondu enchaîné 1 s, calée sur le logo).
+- **Challenge 90 jours, jour 12** : livré par la routine (2 min 51, 4 865 crédits) ; encore une prise « audio étranger » (629 crédits) ; « sept étapes » s'entendait
+  « cette étape » → phrase réécrite « il nous reste sept étapes en retard ». Rappel du challenge à 29,95 s (limite). Verrou tenu 20 min par une autre série.
+- Aucune mémoire Motion modifiée. Modèle inchangé (outils propres à chaque projet, briques déjà présentes : aligneur, mixage).

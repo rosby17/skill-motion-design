@@ -35,3 +35,4 @@ au projet suivant, partez du plus proche.
 | Cours vidéo sans visage (30 leçons) | 1-2 min par leçon, 16:9 | `lecon.json` + moteur de scènes + Playwright | Scènes par type déclenchées par un mot de la voix, captures réelles, une prise de voix découpée sur les silences, règles des plateformes de cours |
 | Cours sans visage sur un vrai projet client anonymisé | 37 leçons, 16:9 | Playwright + script de masquage | Nom de démo, logo et lieux remplacés dans la page avant chaque capture, compte des traces restantes, chiffres sourcés et datés |
 | Cours tiré de vidéos déjà tournées | 16 leçons | découpe ffmpeg | Découpe sur les creux de voix, fin promo retirée |
+| Leçon de langue en vidéo | 2 min 30, 16:9 | moteur HTML + une prise par réplique | Prof + voix natives, karaoké avec prononciation et traduction, moments « À vous » avec anneau de 4 s, quiz final |

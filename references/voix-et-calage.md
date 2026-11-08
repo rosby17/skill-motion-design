@@ -69,3 +69,6 @@
 - Transcription qui saute un passage alors que l'audio est bon : retranscrire le morceau seul et recoller les mots, ne pas refaire la prise (crédits).
 - **Une seule prise pour une leçon entière** puis découpe automatique : position estimée au prorata des caractères de chaque segment, puis frontière posée sur le silence le plus long à moins de 4 s : un seul appel de voix au lieu d'un par segment (moins cher, ton plus régulier).
 - **Musique sous la voix = silences invisibles** : `silencedetect` ne trouve plus les pauses ; couper sur une version sans musique ou vérifier les creux à l'oreille.
+- **Leçon à plusieurs voix (prof + voix natives d'une langue étrangère)** : une prise PAR RÉPLIQUE décrite dans `lignes.json` (id, voix, texte, pause), rognée, −16 LUFS, tempo par voix, puis transcrite dans SA langue avec un score de ressemblance (> 0,8) : on ne refait que la réplique fausse.
+- **Mot qui s'entend comme un autre** (« sept étapes » → « cette étape ») : réécrire la phrase pour la voix (« il nous reste sept étapes ») plutôt que relancer la même prise, le clone refera la même liaison.
+- **Ajouter ou changer un mot dans une voix finale** : régénérer la phrase seule dans la même voix, la recoller à la MÊME durée et refaire seulement la piste son : l'image et le calage restent valides.

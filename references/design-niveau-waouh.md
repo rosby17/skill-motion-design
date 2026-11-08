@@ -16,6 +16,9 @@ Le but : que le client et les autres motion designers se disent « qui a fait ç
 - **Chiffres qui comptent** (prix, %, kWh), cadrans et anneaux qui se remplissent, grille « bento » de cartes, chronomètre-preuve.
 - **Synchronisation au mot** : chaque groupe de chiffres d'un numéro s'allume quand la voix le dit ; le mot « client » éclaire la tuile Client.
 - **Montrer la preuve** : interface réelle, logo officiel de chaque outil cité au moment où la voix en parle, courbe avant / après.
+- **Icônes** : jamais une lettre ou un symbole à la place d'une icône ; logo de marque en couleurs officielles (simple-icons) et icônes génériques (Lucide) dans la couleur de la charte, licences jointes.
+- **Intro de vente d'un cours** : jamais des captures plates (« pas waouh ») ; motion design calé sur la voix, chaque plan 0,3 s AVANT son mot, pas de défilés de mots, musique dès la 1re image.
+- **Ne pas dévoiler la recette dans une pub** : montrer des outils généralistes (pluie de logos qui converge sur l'outil vedette), pas la pile technique enseignée dans le cours.
 - **Signature permanente** quand la vidéo est publiée au nom d'une personne : photo ronde + NOM (jamais un @, souvent différent d'un
   réseau à l'autre) dans une pilule discrète, du début à la fin ; l'anneau de la photo respire avec la voix. Le public retient le nom.
 - **Fin posée** : logo qui se dessine (tracé puis remplissage) ou arrive en tournant + signature + slogan tenu 3 s + contacts.

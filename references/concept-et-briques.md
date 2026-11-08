@@ -34,6 +34,7 @@ Interfaces et objets vivants, propres au métier du client, plutôt que des icô
 - **Démo réelle** : scène « LA DÉMO · SANS COUPE » : même plan flou et sombre en fond, cadre 4:5 net bordé de la couleur d'accent qui
   s'ouvre en volet, pastille qui clignote, compteur « REPLAY 00:SS:II », étiquette « ANGLE 1 · PROFIL » à chaque changement de prise.
 - **Fin** : logo qui se dessine (tracé puis remplissage), médaillon avec anneau qui tourne, bandeau contacts, slogan tenu.
+- **Cours de langue qui fait parler** : phrase étrangère en karaoké + prononciation approchée + traduction ; moments « À vous » (question, anneau de 4 s qui se vide pendant que l'apprenant répond à voix haute, puis la réponse native) ; fil rouge (bulle qui se remplit des phrases apprises) ; mini quiz final. Mêmes voix que sur la plateforme.
 
 ## Avant d'inventer
 Regarder le catalogue des projets (`projets/CATALOGUE.md`) : la brique existe peut-être déjà dans un moteur. La copier, l'adapter à la
