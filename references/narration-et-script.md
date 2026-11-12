@@ -80,3 +80,6 @@ plutôt que « l'outil fait tout », ajouter l'identité de la marque, retirer l
 - Ne jamais faire dire à une voix d'IA « c'est ma voix » au nom d'une personne réelle, ni utiliser la voix ou le nom de quelqu'un sans son accord : changer le fil narratif.
 - Liste « pour qui » : finir par « et toute personne qui… » pour ne pas exclure le reste du public.
 - Campagne de plusieurs pubs : valider le script avant la voix, et une vidéo avant de monter la suivante.
+- **Mémo vocal brut → script court** : transcrire, couper les reprises, corriger les noms mal entendus, remettre dans l'ordre choc / constat / anecdote vécue / exemple /
+  question en commentaire, et lister à part les points à valider : la parole spontanée n'accroche pas dans l'ordre où elle vient.
+- **Série quotidienne qui a raté des jours** : le dire franchement dès l'accroche de la vidéo suivante, sans enjoliver ni inventer de rattrapage : la série vit de sa franchise.

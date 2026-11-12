@@ -428,3 +428,27 @@ Les règles durables sont ensuite reportées dans `references/`.
 - **Challenge 90 jours, jour 12** : livré par la routine (2 min 51, 4 865 crédits) ; encore une prise « audio étranger » (629 crédits) ; « sept étapes » s'entendait
   « cette étape » → phrase réécrite « il nous reste sept étapes en retard ». Rappel du challenge à 29,95 s (limite). Verrou tenu 20 min par une autre série.
 - Aucune mémoire Motion modifiée. Modèle inchangé (outils propres à chaque projet, briques déjà présentes : aligneur, mixage).
+
+## 2026-11-12 · Récolte : réflexion « souveraineté numérique » 9:16 (nouveau, voix de Roosevelt), veille des pubs concurrentes + pub 6 (IziVoice), Challenge 90 jours (jours 13 à 16), consignes v2 du cours SaaS
+- **Souveraineté numérique (09/11, nouveau, marque perso)** : deux mémos vocaux WhatsApp de Roosevelt (2 min chacun) transcrits par Whisper, nettoyés, puis remis dans un ordre qui accroche :
+  choc (« si Google fermait Gmail demain »), constat, anecdote vécue au salon, exemple (le SaaS de voix), question en commentaire ; ≈ 250 mots, 1 min 30. Points douteux listés à valider (mot mal entendu, promesse non vérifiée).
+- Technique : après réordonnancement, Roosevelt a réenregistré le texte (2 prises) et `tools/build_voice.py` monte la voix finale sur SA vraie voix : liste de passages
+  (prise, début du 1er mot, début du dernier mot, pause, repère), bornes recalées sur le creux d'énergie le plus proche, sortie `voice.wav` 48 kHz + `timeline.js`
+  (repères, mots, enveloppe). Les fautes de Whisper sont corrigées seulement dans les sous-titres (table `FIX`), le son reste celui de Roosevelt.
+  Projet arrêté le 09/11 après la voix : aucun moteur ni rendu encore.
+- **Veille des pubs concurrentes (11/11)** : bibliothèque publicitaire Meta, pubs actives triées par affichages + chiffres « Transparence UE » (couverture, date de début).
+  Une pub qui tourne depuis 5 à 9 mois est une gagnante. Formats en tête pour un outil de voix : créateur face caméra publié depuis SA page + écran, tuto en étapes
+  sur la vraie appli (curseur, flèches), porte-parole sur fond uni à coupes rapides, petit film fait avec l'outil + carte de fin claire. Sous-titres 2-3 mots blancs.
+- Consigne de Roosevelt : « on copie seulement ce qui marche » → copies plan par plan (même phrase, même place, même durée) avec notre visage, nos vraies captures
+  et notre texte ; jamais leurs vidéos, jamais de faux chiffres (on met un vrai chiffre à nous ou on retire la phrase). Méthode de lancement : 3 à 5 accroches par vidéo,
+  on coupe les perdantes après 4-5 jours. Copie 1 en cours avec un avatar parlant (avatar créé, voix et montage à venir).
+- Toutes les pubs du client réunies dans un dossier unique avec leurs résultats Meta (dépense, visites, inscriptions, coût par inscription) pour choisir les créatifs :
+  la pub « musique gospel » sort à 0,74 $ l'inscription, « mobile money » à 4,26 $ (mise en pause).
+- **Pub 6 « Ta voix off, sans micro » (11/11, script à valider)** : virage du client, plus de musique IA dans les pubs, tout sur la voix off et le clonage.
+  Interface = VRAIES captures du studio, plus d'interface redessinée (changement par rapport à la pub 5). Variante Afrique avec « Paiement Mobile Money » écrit, pas dit.
+- **Challenge 90 jours** : jour 13 préparé le 08/11 (script, prises, images de contrôle) mais jamais rendu ; jours 13, 14 et 15 manqués (panne de notre côté).
+  Le jour 16 (12/11, 2 min 47) l'annonce franchement dès l'accroche (« trois jours sans vidéo, voici pourquoi ») et fait un rapport sans rien enjoliver.
+- **Cours SaaS** : Udemy a refusé la v1 ; consignes v2 de Roosevelt (08/11, en pause faute de crédits) : leçons beaucoup plus longues, chaque terme technique expliqué
+  avec un exemple du projet (GitHub, webhook, serveur, API, crédits d'API, agrégateur de paiement), VRAI code et terminal à l'écran, moins de motion design,
+  le kit maison peut désormais être cité et donné. La leçon de remise au client oubliait l'essentiel (code, base, clés à son nom).
+- Aucune mémoire Motion modifiée. Modèle inchangé (outils propres à chaque projet).

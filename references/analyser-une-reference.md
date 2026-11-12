@@ -30,3 +30,7 @@ et la grammaire visuelle, puis on réécrit tout avec le contenu du client. Ne j
 Barre de recherche lumineuse où le texte se tape (puis recul) · chrono géant · icône 3D entourée de bulles de dialogue · mots qui
 défilent sur des barres d'onde · carrousel d'icônes d'outils qui se rassemblent · logo + texte empilé mot par mot · mot barré en rouge
 à la main · fond `sombre` / `clair` par scène · zoom traversant.
+
+## Pubs concurrentes (réseaux)
+- Chercher dans la bibliothèque publicitaire du réseau les pubs actives du leader, triées par affichages, et relever la date de début : une pub qui tourne depuis des mois est une gagnante (les perdantes sont coupées en quelques jours).
+- Copier la CONSTRUCTION (minutage, phrase à la même place, rythme, sous-titres), jamais leur vidéo ; nos vraies captures, notre visage, notre texte, et aucun faux chiffre (vrai chiffre à nous ou phrase retirée).

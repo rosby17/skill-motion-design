@@ -36,3 +36,5 @@ au projet suivant, partez du plus proche.
 | Cours sans visage sur un vrai projet client anonymisé | 37 leçons, 16:9 | Playwright + script de masquage | Nom de démo, logo et lieux remplacés dans la page avant chaque capture, compte des traces restantes, chiffres sourcés et datés |
 | Cours tiré de vidéos déjà tournées | 16 leçons | découpe ffmpeg | Découpe sur les creux de voix, fin promo retirée |
 | Leçon de langue en vidéo | 2 min 30, 16:9 | moteur HTML + une prise par réplique | Prof + voix natives, karaoké avec prononciation et traduction, moments « À vous » avec anneau de 4 s, quiz final |
+| Réflexion face au public sur la vraie voix | 1 min 30, 9:16 | montage de prises par passages | Mémos vocaux remis en ordre d'accroche, voix réenregistrée et montée au creux d'énergie, sous-titres corrigés sans toucher au son |
+| Veille des pubs concurrentes | notes | bibliothèque publicitaire | Gagnantes = en ligne depuis des mois ; copie de la construction plan par plan, vraies captures, aucun faux chiffre |

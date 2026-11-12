@@ -72,3 +72,5 @@
 - **Leçon à plusieurs voix (prof + voix natives d'une langue étrangère)** : une prise PAR RÉPLIQUE décrite dans `lignes.json` (id, voix, texte, pause), rognée, −16 LUFS, tempo par voix, puis transcrite dans SA langue avec un score de ressemblance (> 0,8) : on ne refait que la réplique fausse.
 - **Mot qui s'entend comme un autre** (« sept étapes » → « cette étape ») : réécrire la phrase pour la voix (« il nous reste sept étapes ») plutôt que relancer la même prise, le clone refera la même liaison.
 - **Ajouter ou changer un mot dans une voix finale** : régénérer la phrase seule dans la même voix, la recoller à la MÊME durée et refaire seulement la piste son : l'image et le calage restent valides.
+- **Texte réordonné sur la VRAIE voix d'une personne** : la faire réenregistrer d'une traite, puis monter les passages (prise, début du 1er mot, début du dernier mot,
+  pause) avec des bornes recalées sur le creux d'énergie le plus proche ; corriger les fautes de transcription seulement dans les sous-titres : on garde sa voix sans recoller deux mémos dans le désordre.

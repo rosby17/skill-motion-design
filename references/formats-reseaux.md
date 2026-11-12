@@ -43,3 +43,6 @@ Demander l'accord du client avant de publier la vitrine.
 - **Longue + courte** : la longue (16:9) va sur YouTube ; la courte (9:16, ≤ 45 s, un passage fort coupé en fin de phrase) va sur TikTok, Reels et statuts et
   finit par une carte de 6 s « La vidéo complète sur YouTube » (musique seule dessous) : la courte attire, la longue explique.
 - Pub mesurée : un lien par pub (`utm_content=<nom de la pub>`) dans le QR et le lien, pour savoir laquelle amène les inscriptions.
+- Pub d'un outil en ligne : les formats qui tiennent des mois chez les leaders sont le créateur face caméra + écran, le tuto en étapes sur la vraie appli, et le petit film fait avec l'outil + carte de fin ;
+  sous-titres 2-3 mots blancs ; 3 à 5 accroches par vidéo, on coupe les perdantes après 4-5 jours.
+- Interface d'un logiciel dans une pub : VRAIES captures, plus d'interface redessinée : elles prouvent que c'est simple et que c'est vrai.

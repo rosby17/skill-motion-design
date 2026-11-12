@@ -14,3 +14,5 @@
 - **Voix de synthèse sur une plateforme de cours** : garder la preuve de la licence commerciale de la voix ; la plateforme peut exiger une déclaration sous serment de propriété.
 - **Recycler une vidéo déjà tournée** plutôt que tout refaire : la découper en leçons sur les creux de voix, en coupant la fin promotionnelle.
 - **Couleur propre à chaque cours** : ne pas reprendre la charte d'un autre cours (refusé) ; la changer dans le moteur avant les rendus, sinon tout est à refaire.
+- **Cours technique** : des leçons d'une minute qui citent les mots sans les expliquer font décrocher le débutant ; préférer des leçons longues, chaque terme expliqué avec un exemple du projet,
+  le vrai code et le terminal à l'écran plutôt que du motion design.
