@@ -38,3 +38,5 @@ au projet suivant, partez du plus proche.
 | Leçon de langue en vidéo | 2 min 30, 16:9 | moteur HTML + une prise par réplique | Prof + voix natives, karaoké avec prononciation et traduction, moments « À vous » avec anneau de 4 s, quiz final |
 | Réflexion face au public sur la vraie voix | 1 min 30, 9:16 | montage de prises par passages | Mémos vocaux remis en ordre d'accroche, voix réenregistrée et montée au creux d'énergie, sous-titres corrigés sans toucher au son |
 | Veille des pubs concurrentes | notes | bibliothèque publicitaire | Gagnantes = en ligne depuis des mois ; copie de la construction plan par plan, vraies captures, aucun faux chiffre |
+| Pub « tuto en étapes » copiée d'une pub gagnante, sans avatar | 56 s, 9:16 | `index.html` + `tools/` | Vraies captures du produit, badges d'étapes, sous-titres 2-3 mots tirés de Whisper avec corrections de marque |
+| Présentation d'un SaaS mise à jour après un changement d'offre | 1 min 20, 9:16 ×2 + 16:9 | `index.html` + `scenes.js` | Aucun prix dans la pub, captures rejouées avec données fictives, chapitres clairs + typo géante + logo extrudé en 3D, seules les prises modifiées refaites |

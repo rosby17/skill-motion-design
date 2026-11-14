@@ -53,3 +53,5 @@ Une police géométrique moderne et lisible pour tous les textes (ex. Neue Montr
 - **Interface du produit recréée en HTML** : entrée en 3D puis zooms sur l'élément cité, le texte du script s'allume au rythme de la voix déjà entendue.
 - **Bordure colorée sur un seul côté des cartes** (liseré gauche ou haut) : jugée « trop IA » par un client, à éviter partout.
 - Ordinaux en vrais exposants (1<sup>re</sup>, 2<sup>e</sup>, 3<sup>e</sup>) collés au chiffre : un « e » flottant fait amateur.
+- **Chapitres clairs qui alternent avec le noir** (gris perle, typo noire très grasse et géante) dans une pub sombre : relance l'œil à chaque chapitre ; inspiration à chercher sur recent.design (rubrique du secteur), en gardant la charte du client.
+- **Symbole du logo extrudé en 3D comme fil rouge** : empiler ≈ 20 calques masqués par le symbole, décalés en Z et de plus en plus sombres, face avant en dégradé ; il sert de transition entre chapitres sans aucun outil 3D.

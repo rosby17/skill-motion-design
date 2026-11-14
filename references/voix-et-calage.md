@@ -74,3 +74,5 @@
 - **Ajouter ou changer un mot dans une voix finale** : régénérer la phrase seule dans la même voix, la recoller à la MÊME durée et refaire seulement la piste son : l'image et le calage restent valides.
 - **Texte réordonné sur la VRAIE voix d'une personne** : la faire réenregistrer d'une traite, puis monter les passages (prise, début du 1er mot, début du dernier mot,
   pause) avec des bornes recalées sur le creux d'énergie le plus proche ; corriger les fautes de transcription seulement dans les sous-titres : on garde sa voix sans recoller deux mémos dans le désordre.
+- **Mise à jour d'une vidéo après un changement d'offre** : ne refaire que les prises qui changent, dans la même voix clonée et au même tempo, ranger les anciennes à part ; les repères des autres phrases restent valables.
+- **Sous-titres depuis Whisper** : table de corrections des noms de marque (« Easy Voice », « chat GPT ») appliquée seulement au texte affiché, blocs de 2-3 mots coupés après la ponctuation.

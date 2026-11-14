@@ -44,3 +44,5 @@
 - **Voix choisie sans l'avis du public** : sur un cours entier, deux voix refusées après coup (« trop robot, trop lente ») ont coûté ≈ 70 000 crédits ; faire écouter UNE leçon pilote à quelques personnes du public avant de voixer le reste.
 - **Chiffre dit par la voix différent du script** (« cent dollars » pour « cent dix ») : la transcription l'attrape si on compare les nombres, réécouter chaque chiffre avant l'envoi.
 - **Plateforme de cours** : le sous-titre ne doit pas parler d'argent ni de moyens de paiement (alerte « références à l'argent ») ; anonymat contrôlé par OCR de toutes les images + transcriptions avant l'envoi.
+- **Rendu coupé par une machine surchargée ou redémarrée** : les MP4 sont tronqués mais existent, et l'étape suivante (dossier de publication) peut les croire prêts ; toujours relancer le contrôle (durée, QR, LUFS) juste avant de marquer « prêt ».
+- **Captures d'un site en ligne avec des données réelles** (comptes, numéros, prix) : rejouer la page en local avec une API simulée et des données fictives, puis le signaler au client.

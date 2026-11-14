@@ -3,6 +3,16 @@
 Une entrée par projet ou par jour de travail : ce qui a été appris, ce que Roosevelt a validé ou rejeté.
 Les règles durables sont ensuite reportées dans `references/`.
 
+## 2026-11-12 · Gokamo FX, présentation v3 (mise à jour d'une vidéo non validée)
+- **Aucun prix dans une pub** (Roosevelt) : « les prix peuvent changer à tout moment ». Ni dans la voix, ni à l'écran, ni dans les captures
+  (page des offres retirée, montants effacés dans l'interface ; le script de captures signale tout « $ » restant).
+- **Source d'inspiration demandée** : recent.design/websites (filtre par catégorie ; chaque fiche décrit le style). Référence prise :
+  Increase (Finance) : chapitres gris perle, typo noire très grasse, marque géométrique 3D. Appliqué en alternant clair / sombre.
+- **Logo en volume sans 3D** : 22 couches du symbole en `mask-image` (SVG en data URI, car file:// bloque les masques externes),
+  décalées en `translateZ`, de la face en dégradé citron au dos olive ; il tourne en `rotateY` : le volume se lit tout de suite.
+- **Retouche d'une application qui a changé** : refaire seulement les phrases touchées (2 prises sur 4), garder accroche, musique et
+  ordre ; rejouer une carte réservée aux connectés en simulant son API dans Playwright (`page.route`) avec des données fictives.
+
 ## 2026-11-04 · École de la Fiscalité (Kaspy), retours après validation
 - **Bordure colorée sur le côté des cartes** (`borderLeft` d'accent) : Roosevelt la refuse partout, « ça fait trop IA ». Distinguer
   une carte par l'ombre, l'icône, la couleur du numéro ; jamais de barre latérale.
@@ -452,3 +462,16 @@ Les règles durables sont ensuite reportées dans `references/`.
   avec un exemple du projet (GitHub, webhook, serveur, API, crédits d'API, agrégateur de paiement), VRAI code et terminal à l'écran, moins de motion design,
   le kit maison peut désormais être cité et donné. La leçon de remise au client oubliait l'essentiel (code, base, clés à son nom).
 - Aucune mémoire Motion modifiée. Modèle inchangé (outils propres à chaque projet).
+
+## 2026-11-14 · Récolte : présentation v3 du SaaS de trading (Gokamo FX), pub copie 1 « tuto sans avatar » (IziVoice), Challenge 90 jours (jours 16 et 17)
+- **Gokamo FX v3 (12/11, à faire valider)** : l'offre a changé (robot vendu seulement dans l'hébergement Cloud) → seules 2 prises sur 4 refaites (p2, p4) dans la même voix clonée, le reste de la voix gardé ; anciennes prises rangées dans `audio/prises-v2/`.
+- Règle de Roosevelt : AUCUN prix dans une pub (ni à l'écran ni dans la voix), « les prix peuvent changer à tout moment ». Page des offres retirée des captures, montant effacé dans la capture par un script injecté (`SANS_PRIX` dans `tools/capture3.mjs`).
+- Captures : la carte « Mes MetaTrader 5 » du vrai site est rejouée en local avec une API simulée et des comptes FICTIFS (signalés au client) ; le code de la carte est extrait du fichier source par repères de texte (le fichier bouge).
+- Design inspiré de recent.design (rubrique Finance, site d'Increase) : chapitres clairs gris perle qui alternent avec le noir, typo noire très grasse et géante, symbole du logo extrudé en 3D (`hexa3d()` : 22 calques masqués décalés en Z) comme fil rouge. On garde la charte, on refuse le défilement de site tel quel et les grandes zones vides.
+- Rendus : 9:16 musique, 9:16 sound design seul, 16:9 ; musique ≈ 13,5 dB sous la voix, −14 LUFS.
+- **Pub copie 1 (12/11)** : Roosevelt abandonne l'avatar HeyGen (connexion pénible, crédits) → version « tuto en étapes » : voix off du créateur (54,6 s) + 6 vraies captures du studio en format téléphone, badges Étape 1/2/3, touches animées, sous-titres 2-3 mots avec le mot en cours en orange.
+- Technique : `construire.py` fait les sous-titres depuis le minutage Whisper avec une table de corrections (« Easy Voice » → IziVoice, « chat GPT » → ChatGPT, « clonère » → Cloner), blocs de 2-3 mots coupés après la ponctuation ; `mixer.py` en un seul filtre ffmpeg (voix −16, musique ≈ 20 dB dessous, taps et whooshs posés à la seconde, −14 LUFS).
+- Texte d'annonce « Écris CLONE en commentaire » : il faut quelqu'un pour répondre aux commentaires avec le lien, sinon ne pas l'utiliser.
+- **Challenge 90 jours** : jour 16 préparé à 6 h mais rendu coupé vers 8 h 19 (machine surchargée puis redémarrée) → MP4 tronqués, et le dossier KappGen marqué « prêt » SANS vidéo ; repéré le soir, re-rendu, contrôlé (`verifier.mjs`, QR lu, −14,0 LUFS), programmé au prochain quart d'heure pour sortir avant le jour 17.
+- Jour 17 (2 min 51) livré par la routine ; verrou de montage tenu plus de 3 h par une autre série → supprimé comme abandonné ; machine à charge 300-400 : transcriptions ≈ 25 min, rendu ≈ 80 min par format.
+- Aucune mémoire Motion modifiée. Modèle inchangé (`hexa3d` dépend du masque du logo du client : brique notée dans les références, pas dans le modèle).

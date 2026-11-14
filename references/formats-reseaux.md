@@ -46,3 +46,4 @@ Demander l'accord du client avant de publier la vitrine.
 - Pub d'un outil en ligne : les formats qui tiennent des mois chez les leaders sont le créateur face caméra + écran, le tuto en étapes sur la vraie appli, et le petit film fait avec l'outil + carte de fin ;
   sous-titres 2-3 mots blancs ; 3 à 5 accroches par vidéo, on coupe les perdantes après 4-5 jours.
 - Interface d'un logiciel dans une pub : VRAIES captures, plus d'interface redessinée : elles prouvent que c'est simple et que c'est vrai.
+- **Pub « tuto en étapes » sans avatar** : voix off + vraies captures du produit en format téléphone, badges Étape 1/2/3, touches animées, sous-titres 2-3 mots (mot en cours en couleur) ; aussi efficace qu'un avatar et sans crédits ni compte à gérer. Un appel « écris X en commentaire » exige quelqu'un pour répondre.

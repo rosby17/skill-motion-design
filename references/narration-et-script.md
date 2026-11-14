@@ -83,3 +83,4 @@ plutôt que « l'outil fait tout », ajouter l'identité de la marque, retirer l
 - **Mémo vocal brut → script court** : transcrire, couper les reprises, corriger les noms mal entendus, remettre dans l'ordre choc / constat / anecdote vécue / exemple /
   question en commentaire, et lister à part les points à valider : la parole spontanée n'accroche pas dans l'ordre où elle vient.
 - **Série quotidienne qui a raté des jours** : le dire franchement dès l'accroche de la vidéo suivante, sans enjoliver ni inventer de rattrapage : la série vit de sa franchise.
+- **Aucun prix dans une pub** (ni à l'écran, ni dans la voix, ni dans les captures du site) : les prix changent à tout moment et la pub tourne des mois ; effacer les montants des captures par script avant la prise de vue.
