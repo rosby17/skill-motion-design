@@ -17,3 +17,5 @@
 - **Coût réel** : noter dans `cout.json` de chaque vidéo les crédits voix, musique, vidéo générée et le temps passé : c'est la base des prochains devis.
 - **Vlog d'événement** (rushes du client + narration) : deux versions, même image, son remplacé : AVEC voix off et SANS voix off ; dans la version sans,
   la narration reste écrite à l'écran et les prises de parole en son direct sont gardées. Le client choisit sans nouveau rendu d'image.
+- **Pub motion SANS voix off** (demandée en plus de la version parlée) : même image, un mixage de plus : musique pleine, sans la baisser sous la voix,
+  et bruitages d'interface remontés d'environ 4 dB ; chaque idée doit déjà être écrite à l'écran, sinon la version muette ne raconte rien.

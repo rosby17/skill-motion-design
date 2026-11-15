@@ -475,3 +475,13 @@ Les règles durables sont ensuite reportées dans `references/`.
 - **Challenge 90 jours** : jour 16 préparé à 6 h mais rendu coupé vers 8 h 19 (machine surchargée puis redémarrée) → MP4 tronqués, et le dossier KappGen marqué « prêt » SANS vidéo ; repéré le soir, re-rendu, contrôlé (`verifier.mjs`, QR lu, −14,0 LUFS), programmé au prochain quart d'heure pour sortir avant le jour 17.
 - Jour 17 (2 min 51) livré par la routine ; verrou de montage tenu plus de 3 h par une autre série → supprimé comme abandonné ; machine à charge 300-400 : transcriptions ≈ 25 min, rendu ≈ 80 min par format.
 - Aucune mémoire Motion modifiée. Modèle inchangé (`hexa3d` dépend du masque du logo du client : brique notée dans les références, pas dans le modèle).
+
+## 2026-11-15 · Récolte : présentation v4 du SaaS de trading (Gokamo FX), Challenge 90 jours (jour 18 manquant, jour 19)
+- **Gokamo FX v4 (14/11)** : Roosevelt valide l'animation et le style de montage (« j'aime l'animation, j'aime le style de montage ») mais rejette la voix (« la voix n'est pas bonne »). On ne touche à aucune scène.
+- Technique : 5 voix essayées sur le même passage (`audio/essais-voix/1-…mp3` à `5-…mp3`), puis les 4 prises refaites dans la voix retenue ; `assembler.py voix.json` recale toute la timeline, les scènes suivent seules.
+- Le retour dicté sortait déformé (« Arrête de devenir trade… ») : compris et noté comme slogan de fin « Arrête de deviner. Trade avec une méthode éprouvée, backtestée sur 5 ans, et deviens enfin un trader rentable. », prise p4 refaite.
+- Nouvelle demande : une version SANS voix off où le motion design explique seul l'application. Même image ; `mix3.py` fabrique un 3e son : musique pleine (plus baissée sous la voix) + bruitages d'interface remontés de 4 dB, −14 LUFS.
+- Rendus v4 : 9:16 voix + musique, 9:16 voix + sound design, 9:16 sans voix, 16:9 voix + musique, 16:9 sans voix (≈ 32-37 Mo chacun). À faire valider.
+- **Challenge 90 jours** : le passage du 13/11 à 18 h n'a laissé AUCUNE trace (ni dossier, ni ETAT, ni journal) → jour 18 manquant ; le jour 19 l'annonce franchement (« un problème technique de notre côté »).
+- Jour 19 (2 min 45) livré par la routine : rendu fini à 1 h 23 après 7 h d'attente du verrou tenu par une autre série ; prises h1, h2, c1 raccourcies pour tenir la scène « course » sous 30 s (29,5 s) ; 3 914 crédits de voix.
+- Aucune mémoire Motion modifiée. Modèle inchangé (outils propres à chaque projet ; la version sans voix ne demande qu'un mixage de plus).

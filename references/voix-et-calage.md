@@ -19,6 +19,8 @@
   dossier ouvert pour le client, tableau « voix / style ». Inclure au moins une voix au public local (accent du pays du client).
 - Le client ne veut pas d'aller-retour : faire les essais, les transcrire, choisir la plus juste, garder les autres à disposition.
 - **Toujours transcrire une prise avant de l'utiliser** : certains clones récitent un AUTRE texte que celui demandé.
+- Client qui aime l'animation mais pas la voix : ne toucher à aucune scène ; essais sur le même passage, puis TOUTES les prises refaites dans la voix
+  choisie (garder le même découpage en prises) et la timeline recalée : un mélange de deux voix s'entend.
 
 ## Temps des mots
 - Transcrire en local (les outils de voix transcrivent mal leurs propres fichiers) : mlx-whisper sur Mac Apple Silicon,
