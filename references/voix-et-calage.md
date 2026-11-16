@@ -78,3 +78,4 @@
   pause) avec des bornes recalées sur le creux d'énergie le plus proche ; corriger les fautes de transcription seulement dans les sous-titres : on garde sa voix sans recoller deux mémos dans le désordre.
 - **Mise à jour d'une vidéo après un changement d'offre** : ne refaire que les prises qui changent, dans la même voix clonée et au même tempo, ranger les anciennes à part ; les repères des autres phrases restent valables.
 - **Sous-titres depuis Whisper** : table de corrections des noms de marque (« Easy Voice », « chat GPT ») appliquée seulement au texte affiché, blocs de 2-3 mots coupés après la ponctuation.
+- **Scène à durée plafonnée (rappel, générique) qui déborde** : réécrire la phrase plus courte et refaire la prise, garder l'ancienne à part ; accélérer la voix ou rogner l'animation casse le calage et le naturel.

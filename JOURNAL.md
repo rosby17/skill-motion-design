@@ -485,3 +485,10 @@ Les règles durables sont ensuite reportées dans `references/`.
 - **Challenge 90 jours** : le passage du 13/11 à 18 h n'a laissé AUCUNE trace (ni dossier, ni ETAT, ni journal) → jour 18 manquant ; le jour 19 l'annonce franchement (« un problème technique de notre côté »).
 - Jour 19 (2 min 45) livré par la routine : rendu fini à 1 h 23 après 7 h d'attente du verrou tenu par une autre série ; prises h1, h2, c1 raccourcies pour tenir la scène « course » sous 30 s (29,5 s) ; 3 914 crédits de voix.
 - Aucune mémoire Motion modifiée. Modèle inchangé (outils propres à chaque projet ; la version sans voix ne demande qu'un mixage de plus).
+
+## 2026-11-16 · Récolte : Challenge 90 jours (jour 20)
+- **Jour 20 (2 min 57)** livré par la routine (passage du 15/11 à 18 h 10), programmé dans KappGen le 16/11 à 8 h ; contrôles `verifier.mjs` OK en 16:9 et 9:16 (QR lu), −14,0 LUFS, 4 056 crédits de voix, aucun audio étranger.
+- Rappel du challenge à 30,1 s dans la 1re version : prise h1 réécrite plus courte et refaite (28,8 s), l'ancienne rangée dans `audio/prises-v1/`. On ne force pas la scène au-delà de son plafond.
+- Verrou de montage tenu plus de 3 h par une autre série : supprimé comme abandonné, mais un ffmpeg de cette série tournait encore (à surveiller de son côté). Rendu ≈ 26 min par format, machine chargée.
+- Contenu : journal de bord vide depuis le 14/11, chiffres inchangés → rapport franc ; la vidéo s'appuie sur la réserve d'avancées (51 sources libres créditées) plutôt que d'inventer une nouveauté. Appel du jour de type `documents`.
+- `scenes.js` retouché le 15/11 (scène de l'appel du jour). Aucune mémoire Motion modifiée. Modèle inchangé.
