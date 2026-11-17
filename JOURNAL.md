@@ -3,6 +3,14 @@
 Une entrée par projet ou par jour de travail : ce qui a été appris, ce que Roosevelt a validé ou rejeté.
 Les règles durables sont ensuite reportées dans `references/`.
 
+## 2026-11-16 · IziVoice Henge, short 9:16 de 30 s
+- **Roosevelt refuse le script bavard** : pour un outil visuel, juste un hook avant/après, le nom, une démo, quelques mots forts, musique énergique. Voix de la bibliothèque, pas son clone.
+- **Rideau avant/après** : deux suites d'images (ffmpeg 30 i/s) dessinées sur une toile, la seconde découpée par un polygone qui suit une ligne lumineuse avec poignée. Ne marche bien qu'avec des paires au même décor (mode Échange) ; pour le transfert de mouvement, écran coupé en deux.
+- **Drop calé sur le titre** : énergie de la musique mesurée par 50 ms, départ du morceau décalé pour que le drop tombe sur le nom du produit.
+- **Captures mobiles nettes dans le navigateur intégré** : la fenêtre se réduit parfois et rend des captures en 1x ; vue 750×1624 + `zoom: 2` sur la page = mise en page mobile en 2x.
+- **Mot inventé à prononcer** (« Henge ») : la transcription ne tranche pas ; écrire « Hènne-gué » et garder la prise la plus proche.
+- **QR vérifié** sur le MP4 (jsQR, même réduit à 360 px de large).
+
 ## 2026-11-12 · Gokamo FX, présentation v3 (mise à jour d'une vidéo non validée)
 - **Aucun prix dans une pub** (Roosevelt) : « les prix peuvent changer à tout moment ». Ni dans la voix, ni à l'écran, ni dans les captures
   (page des offres retirée, montants effacés dans l'interface ; le script de captures signale tout « $ » restant).
@@ -492,3 +500,17 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Verrou de montage tenu plus de 3 h par une autre série : supprimé comme abandonné, mais un ffmpeg de cette série tournait encore (à surveiller de son côté). Rendu ≈ 26 min par format, machine chargée.
 - Contenu : journal de bord vide depuis le 14/11, chiffres inchangés → rapport franc ; la vidéo s'appuie sur la réserve d'avancées (51 sources libres créditées) plutôt que d'inventer une nouveauté. Appel du jour de type `documents`.
 - `scenes.js` retouché le 15/11 (scène de l'appel du jour). Aucune mémoire Motion modifiée. Modèle inchangé.
+
+## 16/11/2026 Short IziVoice Henge v2 (retours client)
+- Avant/après sur deux vidéos : mesurer la hauteur réelle des personnages (tête-pieds) sur une image de contrôle et régler échelle + point d'ancrage des pieds pour chaque moitié ; le client remarque tout de suite un personnage plus gros que l'autre ou un ballon coupé.
+- Le curseur du rideau se dessine dans la même toile que la vidéo, sinon il se décale dès qu'on zoome.
+- Une vidéo dans une capture de téléphone : la dessiner dans un canvas aux proportions natives (jamais object-fit fill).
+- Démo d'app : le client veut voir le formulaire se remplir (fichiers, texte tapé, bouton qui s'active), clic simulé sans lancer.
+
+## 2026-11-17 · Récolte : short IziVoice Henge (v1 et v2), Challenge 90 jours (jour 21)
+- **Henge v2 (16/11, avis de Roosevelt attendu)** : voix changée pour une voix clonée de la bibliothèque, une prise par phrase (s1 à s5, refaites s2b, s4b, s5b, s5c jusqu'au bon calage) ; `assembler.py` refait `timeline.js` (31,5 s, `musicOffset` 21,88 s pour le drop) ; rendus v2 « voix + musique » et « musique seule » (≈ 20 Mo chacun), v1 gardée à côté (`index-v1.html`).
+- Whisper entend « Easy Voice NG » pour « IziVoice Henge » : sous-titres à corriger par table, prononciation à juger à l'oreille.
+- Règles reportées (rideau sur toile, mesure des personnages, téléphone en canvas, captures 2x, drop, script court, QR sur MP4, mot inventé) : les entrées du 16/11 ci-dessus venaient de la session du projet, elles sont maintenant dans `references/`.
+- **Challenge 90 jours, jour 21 (bilan de la semaine 3, 2 min 46)** : préparé au passage du 16/11 à 18 h (prises de 18 h 53 à 19 h 31), puis le Mac a redémarré vers 3 h 24 ; repris le 17/11 au matin : prise c3 réécrite plus courte (« La prochaine langue, c'est vous qui la choisirez. », ancienne rangée en `.old`), rendu 16:9 à 7 h 28, 9:16 à 7 h 48, POST.md et miniature prêts. ETAT du challenge pas encore mis à jour au moment de la récolte (à vérifier : contrôles et rangement KappGen).
+- Contenu : bilan franc, ce qui marche (écriture à 3 lettres sur 4, voix 1.2 compréhensible, éwé et baoulé) et ce qui ne marche pas, sans jury ni note.
+- Aucune mémoire Motion modifiée. Modèle inchangé (outils propres au projet Henge, déjà notés dans les références).

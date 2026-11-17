@@ -19,3 +19,4 @@
   la narration reste écrite à l'écran et les prises de parole en son direct sont gardées. Le client choisit sans nouveau rendu d'image.
 - **Pub motion SANS voix off** (demandée en plus de la version parlée) : même image, un mixage de plus : musique pleine, sans la baisser sous la voix,
   et bruitages d'interface remontés d'environ 4 dB ; chaque idée doit déjà être écrite à l'écran, sinon la version muette ne raconte rien.
+- **QR contrôlé sur le MP4 final** (jsQR sur une image extraite, aussi réduite à 360 px de large pour simuler un petit écran) avant tout envoi.

@@ -6,3 +6,4 @@
 - **Pub réseau** : musique dès la première image (sinon la pub paraît sèche), montée ou drop calé sur la révélation.
 - Choix de musique : 2 morceaux × 2 versions, chacun mixé avec la vraie voix dans `audio/essais-musique/` ; le client choisit sur le mix, pas sur la piste seule.
 - **Fin de musique propre** : garder le corps du morceau jusqu'au logo puis enchaîner la vraie fin du morceau en fondu croisé d'1 s, démarrée ≈ 0,5 s avant le logo : jamais un fondu coupé au milieu d'une phrase musicale.
+- **Caler le drop sur le nom du produit** : mesurer l'énergie de la musique par tranches de 50 ms, repérer le drop, puis décaler le départ du morceau (`musicOffset`) pour qu'il tombe sur le titre ; plus fiable que de déplacer le montage.

@@ -48,3 +48,5 @@
 - **Rendu coupé par une machine surchargée ou redémarrée** : les MP4 sont tronqués mais existent, et l'étape suivante (dossier de publication) peut les croire prêts ; toujours relancer le contrôle (durée, QR, LUFS) juste avant de marquer « prêt ».
 - **Captures d'un site en ligne avec des données réelles** (comptes, numéros, prix) : rejouer la page en local avec une API simulée et des données fictives, puis le signaler au client.
 - **Passage automatique qui ne laisse aucune trace** (ni dossier, ni ligne d'état) : on ne sait pas s'il a planté ou s'il n'a pas démarré, et l'épisode manque. Écrire une ligne d'état dès la première minute du passage ; si un épisode manque, le dire franchement dans le suivant.
+- **Mot inventé ou nom de produit à prononcer** : la transcription ne tranche pas (elle le découpe en sigle ou en mot courant) ; l'écrire comme il se dit pour la voix, écouter chaque prise et garder la plus proche ; corriger l'affichage à part.
+- **Passage de nuit tué par un redémarrage** : le passage suivant doit reprendre là où il s'est arrêté (prises déjà faites gardées) et finir avant l'heure de publication, puis refaire tous les contrôles.

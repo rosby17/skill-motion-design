@@ -47,3 +47,5 @@ Demander l'accord du client avant de publier la vitrine.
   sous-titres 2-3 mots blancs ; 3 à 5 accroches par vidéo, on coupe les perdantes après 4-5 jours.
 - Interface d'un logiciel dans une pub : VRAIES captures, plus d'interface redessinée : elles prouvent que c'est simple et que c'est vrai.
 - **Pub « tuto en étapes » sans avatar** : voix off + vraies captures du produit en format téléphone, badges Étape 1/2/3, touches animées, sous-titres 2-3 mots (mot en cours en couleur) ; aussi efficace qu'un avatar et sans crédits ni compte à gérer. Un appel « écris X en commentaire » exige quelqu'un pour répondre.
+- **Vidéo dans un écran de téléphone** : la dessiner dans un canvas à ses proportions natives (jamais `object-fit: fill`), sinon elle paraît étirée.
+- **Captures mobiles nettes depuis le navigateur intégré** : il rend parfois en 1x ; fenêtre 750×1624 + `zoom: 2` sur la page = mise en page mobile en 2x.
