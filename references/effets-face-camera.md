@@ -50,3 +50,13 @@ vidéo, de création de contenu. L'interface reste inventée : pas de copie d'un
 - Les éléments ne cachent jamais le visage ni la bouche ; garder la zone des yeux libre.
 - Contenu réel dans les cartes (vraies captures, vrais chiffres) ou signalé comme exemple.
 - Contrôler les planches (`stills.mjs`) sur le contour du détourage, surtout les cheveux et les mains qui bougent.
+
+## Présentation d'un client filmé au téléphone (ses propres prises)
+Cas Illiace Ziguime (consultant SEO, 17-18/11/2026) : 9 prises carrées 1440x1440 → présentation 16:9 de 2 min 31, v2 validée.
+- Monter depuis une liste de coupe dans l'ordre du script (`prise, début, fin`) : silences de plus de 0,45 s (`silencedetect=n=-40dB:d=0.45`) réduits à environ 0,22 s, marge de 0,11 s autour des mots, micro-fondus de 12 ms. Pourquoi : les prises d'un non-professionnel ont des hésitations, le rythme serré se fait sans couper de syllabe.
+- Zoom alterné à chaque coupe (1,0 / 1,13 / 1,05 / 1,18 + poussée lente de 2,5 %) : cache les sauts d'image quand deux morceaux viennent de la même prise.
+- Le client dit un mauvais chiffre (« 39 euros » au lieu de 49€) : couper la phrase et afficher le bon prix en grand sur un temps muet de sa prise (segment gardé brut). Pourquoi : pas besoin de lui faire refaire la prise ; signaler l'erreur et toute incohérence avec sa page de vente.
+- Alterner la mise en page « vidéo à gauche + panneau animé à droite » avec des plans plein écran de vraies captures (profil public, page de vente, avis, résultats d'un client) où la personne passe en bulle avec les sous-titres en bas. Pourquoi : la v1 tout en panneau a été retravaillée, la v2 avec 7 plans plein écran a été validée.
+- Quand il énumère une liste de sa page (« ce que nous faisons pendant l'heure »), surligner chaque ligne au moment où il la dit, sur la vraie capture.
+- Transcription Whisper avec `initial_prompt` qui contient ses noms propres et termes métier (Upwork, ComeUp, Job Success, GEO, AEO) : moins de corrections à faire dans les sous-titres.
+- Plans de captures animés par des clés `[temps, fx, fy, zoom]` (point de l'image placé au centre de l'écran) : un seul format de données pour tous les plans.
