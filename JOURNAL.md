@@ -3,6 +3,21 @@
 Une entrée par projet ou par jour de travail : ce qui a été appris, ce que Roosevelt a validé ou rejeté.
 Les règles durables sont ensuite reportées dans `references/`.
 
+## 2026-11-18 · Vidéo de présentation d'un consultant SEO filmé face caméra (16:9, 2 min 31, v2 validée)
+- **Face caméra seul = rejeté** (Roosevelt) : « ne reste pas statique sur sa photo ». Couper vers des plans PLEIN ÉCRAN de vraies captures
+  (profil public Upwork, page de service ComeUp, captures fournies par le client, site d'un client cité, avis) avec la personne en
+  bulle ronde en bas à droite et les sous-titres en bas : « ça vaut mieux que les paroles ». Captures prises avec Playwright + Chrome
+  installé (`channel: 'chrome'`, retina 2x), sections repérées par leur texte (TreeWalker), puis Ken Burns par points clés [t, fx, fy, zoom].
+- **Logos officiels** des marques citées (Google, ChatGPT, Perplexity, Grok) : SVG Wikimedia Commons sur pastilles blanches, jamais une pastille de couleur.
+- **Pas de bandeau nom/fonction** sur la vidéo : jugé « pas bien fait ».
+- **Musique** sous une voix face caméra : 18 dB sous la voix encore « trop fort » ; 25 dB validé.
+- **Prix dit faux à l'oral** : couper juste après « ne coûte que », couvrir le temps muet par le prix en plein écran (sinon la personne paraît figée).
+  Recadrer les captures pour qu'aucun autre prix (FCFA, $/h) ne contredise celui de la vidéo.
+- **Prises avec longues pauses** : coupe automatique sur les silences (silencedetect -40 dB, 0,45 s, marge 0,11 s, plans < 0,4 s jetés)
+  + zoom alterné à chaque coupe pour masquer les jump cuts ; Whisper place parfois un mot dans le silence : le décaler.
+- **Piège** : un `z-index` posé sur les plans dans un conteneur sans contexte d'empilement les fait passer devant la bulle et les sous-titres
+  → donner un `z-index` au conteneur. Enchaîner les plans sans fondu de sortie quand le suivant commence au même instant (sinon on revoit le fond).
+
 ## 2026-11-16 · IziVoice Henge, short 9:16 de 30 s
 - **Roosevelt refuse le script bavard** : pour un outil visuel, juste un hook avant/après, le nom, une démo, quelques mots forts, musique énergique. Voix de la bibliothèque, pas son clone.
 - **Rideau avant/après** : deux suites d'images (ffmpeg 30 i/s) dessinées sur une toile, la seconde découpée par un polygone qui suit une ligne lumineuse avec poignée. Ne marche bien qu'avec des paires au même décor (mode Échange) ; pour le transfert de mouvement, écran coupé en deux.
