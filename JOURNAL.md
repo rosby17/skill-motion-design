@@ -539,3 +539,12 @@ Les règles durables sont ensuite reportées dans `references/`.
 - KappGen : jours 20 et 21 en échec de publication le 17/11 (« YouTube Studio ne s'est pas ouvert ») et reportés ; le jour 22 est programmé après le jour 21 pour garder l'ordre.
 - Contenu : étape du jour 22 (préparer l'arrivée du ghomálá' dans IziVoice) pas faite, dit franchement, rendez-vous du jour 30 menacé.
 - `_formations/udemy-saas-claude` : seule une image de cours retouchée, rien à retenir. Aucune mémoire Motion modifiée. Modèle inchangé (outils propres aux prises d'un client, notés dans `references/effets-face-camera.md`).
+
+## 2026-11-19 · Récolte : miniature de la présentation SEO (Illiace Ziguime), Challenge 90 jours (jour 23)
+- **Illiace, miniature v2 (18/11)** : les 2 variantes de la v1 (sombre / jaune, `miniature/v1/miniature-A.jpg` et `-B.jpg`) gardées à part ; la v2 part du fond jaune avec le visage du client détouré (`src/photo-a-contour.png`, `photo-b-contour.png`) sur le tiers droit, regard sur la ligne du tiers haut, marges de 56 px partout.
+- Contenu de la v2 : « INVISIBLE SUR [logo Google] ? » avec croix rouge, « Et dans les IA ? » + logos ChatGPT, Perplexity, Grok barrés, bouton lecture, pastille Top Rated en haut à droite, bloc noir « Audit SEO de 1 h en visio » avec logos Zoom et Meet. Choix entre les 2 photos encore à faire par Roosevelt.
+- Technique : une seule page `miniature.html?p=a|b` (la variante change la photo et la position du bouton lecture), `tools/miniature.mjs` fait les 2 JPEG 1280x720 avec Playwright après `document.fonts.ready`.
+- **Challenge 90 jours, jour 23 (2 min 35)** : passage du 18/11 au soir bloqué par le verrou de montage après les prises (20 h 44 à 20 h 50) ; le rattrapage du 19/11 à 6 h 05 a fait seulement les rendus (16:9 en 25 min, 9:16 en 21 min), contrôles OK, −14,0 LUFS, QR lu, programmé dans KappGen le 19/11 à 10 h après le jour 22.
+- Contenu : étape du jour 23 (essais du ghomálá' dans le studio) reportée franchement, excuse pour le retard des vidéos de la semaine, rappel que Racine parle baoulé sans qu'aucun locuteur l'ait écoutée, appel du jour aux familles (faire parler un aîné). `scenes.js` retouché le 18/11.
+- KappGen : le jour 20 n'a toujours pas de trace de publication après son report (à regarder côté KappGen, pas côté skill).
+- Aucune mémoire Motion modifiée. Modèle inchangé (miniature propre au client, règle reportée dans `references/effets-face-camera.md`).
