@@ -20,3 +20,4 @@
 - **Pub motion SANS voix off** (demandée en plus de la version parlée) : même image, un mixage de plus : musique pleine, sans la baisser sous la voix,
   et bruitages d'interface remontés d'environ 4 dB ; chaque idée doit déjà être écrite à l'écran, sinon la version muette ne raconte rien.
 - **QR contrôlé sur le MP4 final** (jsQR sur une image extraite, aussi réduite à 360 px de large pour simuler un petit écran) avant tout envoi.
+- **Rendus image seule à part** : les ranger dans `renders/_image-seule/`, poser ensuite chaque mixage par script, et contrôler chaque fichier livré (ffprobe + volumedetect) : aucun MP4 muet ne doit se retrouver à portée de main au moment d'envoyer.
