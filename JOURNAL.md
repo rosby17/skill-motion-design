@@ -561,3 +561,11 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Technique : `segments.json` (morceaux, vitesse, recadrage, images fixes) → `extract.py` (ffmpeg `setpts=PTS/N`, images 30 i/s) → `frames.json` lu image par image ; `mix.sh` = musique seule, corps du morceau pris à 40 s puis vraie fin enchaînée avant le carton final, −14 LUFS. Planche de contrôle livrée avec le MP4.
 - **Challenge 90 jours, jour 24** : script, données et prises faits le 19/11 entre 18 h 27 et 18 h 32, puis plus rien (aucune ligne ETAT, aucun rendu) ; le passage a sans doute été coupé, à reprendre par la routine.
 - Aucune mémoire Motion modifiée. Modèle inchangé (outils propres à ces projets ; la logique d'extraction accélérée tient dans un script court, notée dans les références).
+
+## 2026-11-21 · Récolte : Challenge 90 jours (jours 24 et 25)
+- **Jour 24 (2 min 33)** : le passage du 19/11 au soir avait été coupé par un redémarrage après 6 prises sur 10 ; le passage du 20/11 à 15 h 20 a gardé ces prises, fait les 4 manquantes, puis rendus 16:9 et 9:16, `verifier.mjs` OK, rangé dans KappGen. Sorti l'après-midi au lieu du matin.
+- **Jour 25 (2 min 39)** : même passage ; rendu retardé de 1 h 30 par le verrou de montage (autre série), machine à charge ≈ 350. `verifier.mjs` OK, programmé dans KappGen le 21/11 à 8 h.
+- Pièges : 2 prises (h2 du jour 24, c3 du jour 25) ont renvoyé une publicité d'un autre produit au lieu du texte (3e et 4e cas depuis le 29/10), repérées par la transcription, gardées dans `prises-incident/` et refaites ; une prise a1 de plus de 1 024 caractères coupée, refaite plus courte (règle des 1 000 caractères déjà notée).
+- Contenu : étapes des jours 24 (ghomálá' sur textes longs) et 25 (bouton « Écouter le ghomálá' ») pas faites, dites franchement ; le jour 25 renvoie vers Racine Voix 1.2 et montre ses vrais résultats (14 phrases sur 20 s'arrêtent, 59 % des lettres contre 93,5 %).
+- KappGen Publish ne publie plus rien depuis le 17/11 (jours 20 à 24 « programme ») : côté KappGen, pas côté skill.
+- Aucune mémoire Motion modifiée. Règle ajoutée dans `references/pieges.md` (garder les prises fautives comme preuves). Modèle inchangé.
