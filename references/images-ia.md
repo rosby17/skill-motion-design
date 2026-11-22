@@ -20,3 +20,11 @@
 - **Scènes vidéo réalistes (Google Flow)** : image fixe d'abord (validée), puis clip court (Veo Fast ≈ 20 crédits) ; même personnage réutilisé d'une scène à
   l'autre. Les écrans de l'application sont faits en HTML et posés PAR-DESSUS en ffmpeg (fondu + léger glissé) : jamais de texte d'interface dans la vidéo
   générée (illisible, faux). Ralentir un clip trop vif (×0,8) et garder son ambiance très bas sous la voix. Une démo de 25 s offerte aide à vendre le devis.
+- **Échange de personnage dans une vidéo (type Henge)** : photo de référence = visage seul recadré (épaules au plus), et la tenue de la vidéo
+  décrite dans le prompt (« garder son t-shirt noir, sa chaîne, sa montre ; changer seulement le visage et les cheveux »). Pourquoi : l'outil
+  recopie la tenue de la photo, et le client voit tout de suite un t-shirt qui change de couleur entre deux plans.
+- Deux personnes remplacées en une seule génération : photo principale = la 1re personne, photo en plus = la 2e, et le prompt dit qui devient
+  qui. Un plan où les personnages sont petits dans le cadre ou coupé par un autre plan donne un échange presque nul : choisir des plans serrés.
+- **Vidéo source plus longue que la limite du moteur (15 s)** : générer la partie 1, puis prendre une image du RÉSULTAT comme photo de
+  référence de la partie 2. Pourquoi : deux moitiés générées chacune depuis la photo n'ont aucun lien (tenue, lumière) et la coupe se voit.
+  Ne pas se fier au devis : il a déjà accepté 21 s alors que la génération refusait au-delà de 15 s.

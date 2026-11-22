@@ -569,3 +569,13 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Contenu : étapes des jours 24 (ghomálá' sur textes longs) et 25 (bouton « Écouter le ghomálá' ») pas faites, dites franchement ; le jour 25 renvoie vers Racine Voix 1.2 et montre ses vrais résultats (14 phrases sur 20 s'arrêtent, 59 % des lettres contre 93,5 %).
 - KappGen Publish ne publie plus rien depuis le 17/11 (jours 20 à 24 « programme ») : côté KappGen, pas côté skill.
 - Aucune mémoire Motion modifiée. Règle ajoutée dans `references/pieges.md` (garder les prises fautives comme preuves). Modèle inchangé.
+
+## 2026-11-22 · Récolte : échange de personnage sur 2 vidéos (IziVoice Henge), Challenge 90 jours (jour 26)
+- **Henge, couple remplacé (21/11)** : vidéo couple à table (25,7 s, gardé 0 à 21 s) et vidéo canapé (14,8 s), le couple remplacé par le fondateur et l'influenceuse IA, en une génération chacune (photo 1 = l'homme, photo 2 = la femme), 480p, 81 440 crédits en tout.
+- Piège : le devis acceptait 21 s mais le moteur refuse au-delà de 15 s (rien débité) ; la vidéo 1 a été coupée en 2 moitiés de 10,5 s puis recollée.
+- Résultat : bons visages sur la vidéo 1, mais t-shirt noir devenu blanc dans la 2e moitié (la photo de référence montrait un t-shirt blanc, les 2 moitiés n'ont aucun lien) ; vidéo canapé ratée (femme d'origine gardée, personnages petits, plan de réaction d'un autre homme). Roosevelt laisse les deux telles quelles, pas de nouvel essai.
+- Règles tirées : visage seul recadré comme référence, tenue décrite dans le prompt, partie 2 générée depuis une image du résultat de la partie 1 (reportées dans `references/images-ia.md`). Le correctif côté application (réglage « Tenue », limite 15 s) est suivi dans la fiche IziVoice, pas ici.
+- **Challenge 90 jours, jour 26 (2 min 20)** : fait par le passage du 21/11 (18 h 10 à 21 h 20), `verifier.mjs` OK en 16:9 et 9:16 (QR lu), −14,1 LUFS, 11 prises conformes à leur transcription (aucun audio étranger). Scène course à 30,3 s dans la 1re version : h1 raccourcie et refaite (29,3 s). Programmé dans KappGen le 22/11 à 8 h.
+- Contenu : étape du jour 26 (essais du ghomálá' par dix volontaires) pas faite, dit franchement ; appel du jour de type `soutien` (« trouvez-nous dix voix »). `scenes.js` retouché.
+- KappGen Publish toujours bloqué (jours 20 à 25 encore « programme ») : côté KappGen, pas côté skill.
+- Aucune mémoire Motion modifiée. Modèle inchangé (pas de brique de montage nouvelle).
