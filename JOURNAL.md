@@ -579,3 +579,11 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Contenu : étape du jour 26 (essais du ghomálá' par dix volontaires) pas faite, dit franchement ; appel du jour de type `soutien` (« trouvez-nous dix voix »). `scenes.js` retouché.
 - KappGen Publish toujours bloqué (jours 20 à 25 encore « programme ») : côté KappGen, pas côté skill.
 - Aucune mémoire Motion modifiée. Modèle inchangé (pas de brique de montage nouvelle).
+
+## 2026-11-23 · Récolte : Challenge 90 jours (jour 27)
+- **Jour 27 (prévu 2 min 37)** : passage du 22/11 au soir (18 h 07 à 20 h 05) : données, script, 10 prises conformes à leur transcription, mixage à −14,0 LUFS, planches 16:9 et 9:16 regardées, `verifier.mjs` OK sans MP4 (157,3 s), miniature, POST.md et article du blog (439 mots, sans vignette) faits.
+- Échec au rendu : verrou de montage tenu plus de 90 min par 2 séries de guerre l'une après l'autre, machine à charge ≈ 200. L'état garde la commande de rendu exacte pour le rattrapage (2 rendus, contrôle, vignette du blog, rangement KappGen).
+- Calage : c1 et c3 raccourcis et refaits pour garder la scène course sous 30 s (29,4 s), 3e jour de suite où cette scène frôle la limite.
+- Contenu : étape 27 (dernières corrections du ghomálá') pas faite, dit franchement (sans essais ni avis, rien à corriger) ; franchise sur le jour 30 (la voix ne sera pas prête) ; appel du jour de type `documents` (« vos enregistrements qui dorment »), tiré de la réserve d'avancées. `scenes.js` retouché.
+- KappGen a replanifié seul les jours 20 à 26 (du 23/11 au 29/11) ; toujours aucune publication depuis le 17/11 : côté KappGen, à arbitrer par Roosevelt.
+- Aucune mémoire Motion modifiée. Règle ajoutée dans `references/pieges.md` (tout préparer avant le rendu et laisser la commande exacte quand le verrou manque). Modèle inchangé.

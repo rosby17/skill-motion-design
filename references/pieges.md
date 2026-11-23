@@ -39,6 +39,7 @@
 - **Texte en dégradé avec espacement négatif** : le dégradé est peint dans la boîte du texte, la première lettre peut être coupée. Ajouter une marge intérieure et vérifier en image fixe.
 - **Bruitages générés** : imposer une durée fait échouer la génération ; générer sans durée puis couper au montage.
 - **Plusieurs séries automatiques partagent un verrou de montage** : un rendu peut attendre plus de 90 min et l'épisode sort en retard ; étaler les heures de passage.
+  Quand le verrou ne vient pas : finir tout ce qui ne demande pas de rendu (voix, mixage, planches regardées, contrôle sans MP4, miniature, textes de publication), puis écrire dans l'état la commande de rendu exacte qui reste : le rattrapage n'a plus qu'à rendre et contrôler, sans rien régénérer (pas de crédits de voix dépensés deux fois).
 - **Disque presque plein** pendant une série quotidienne : garder les MP4 seulement dans le dossier de livraison, retirer les doublons.
 - **Tâches de voix lancées en parallèle** : le service dépasse le délai ; les lancer et les vérifier une par une.
 - **Plateforme de cours** : mention « contenu fait avec l'IA » exigée en PREMIÈRE ligne de la description, vidéo d'aperçu limitée en poids (recompresser sous 10 Mo) : sinon le cours revient en évaluation.
