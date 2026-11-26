@@ -40,6 +40,8 @@
 - Plusieurs voix possibles pour un même moteur : un fichier `voice-segments-<voix>.json` par voix ; changer de voix = relancer
   timeline + mix, les scènes suivent toutes seules.
 - Exemple complet : `modele/voice-segments-exemple.json`.
+- **Ajouter une voix à une vidéo d'abord faite à temps fixes** : sauvegarder l'état dans `etat-v1/`, puis faire lire aux scènes les repères `s1…sN`
+  (départ ≈ 0,35 s avant la phrase) avec repli sur les temps fixes quand `timeline.js` n'en a pas : un seul moteur rend la version musique seule et la version voix.
 - **Changer de voix sans tout recaler** : `cues.txt` (id|texte|texte tel que Whisper l'écrit, ex. chiffres) + `python3 tools/aligner.py voix.wav mots.json [tempo] [lead]` → `voice-segments.json` ; les mots non reconnus sont interpolés. Vérifier le score « N/M mots reconnus ».
 - **Plusieurs prises assemblées** : noter le début de chaque prise dans `decalages-<voix>.json` pour en refaire une seule.
 - **Phrase ratée (mot avalé, nom mal dit, sigle à l'anglaise)** : revoicer la phrase seule, la recoller dans la voix assemblée en gardant l'ancienne (`voix-…-avant-xxx.wav`), contrôler par transcription (en anglais pour un sigle anglais). Les clones MiniMax avalent parfois le dernier mot d'une phrase : vérifier chaque mot-clé (pays, nom, chiffre).

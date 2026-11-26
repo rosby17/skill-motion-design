@@ -10,6 +10,10 @@ La voix commande tout le montage : un bon script fait 70 % de la vidéo. On l'é
   inventé (élèves, ventes, revenus), aucune promesse de gains : les régies publicitaires refusent, et le client perd confiance.
 - **Le brief fait foi** : un flyer, une page de vente ou un message du client est le brief complet. Lister TOUT ce qu'il contient
   (offre, prix, liste, promesses, contacts, adresse, horaires, slogan) et vérifier que chaque élément est dit OU montré.
+- **Vidéo modèle douteuse fournie par le client** (pub de placement à revenus quotidiens, parrainage à étages, grand nom usurpé) : reprendre
+  sa grille visuelle et son rythme, jamais ses ressorts (gains, tableau de revenus, parrainage) : on montre ce que fait le produit, sinon la pub est refusée et engage le client.
+- **Produit financier** : l'avertissement de risque est dit à la fin de la voix en plus d'être écrit, et l'agrément du client pour recevoir l'argent du public
+  est vérifié avant toute diffusion en publicité (sinon la régie coupe le compte et la vidéo sert de preuve contre lui).
 - **Signaler ce qui est inventé** pour la démonstration (chiffres d'exemple dans une interface, conversation fictive, maquette).
 - **Écrire pour l'oreille** : nombres en lettres, sigles épelés (« P V syst », « C F A »), marque écrite comme elle se prononce,
   noms de lieux tels que les gens du pays les disent (un quartier dont le N initial ne se prononce pas s'écrit sans N pour la voix,
