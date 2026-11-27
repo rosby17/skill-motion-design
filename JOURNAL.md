@@ -596,3 +596,13 @@ Les règles durables sont ensuite reportées dans `references/`.
 - 16:9 essayé (texte à gauche, visuels à droite) puis écarté : Roosevelt veut le 9:16 seul. Mixages voix et musique seule à −13,7 LUFS.
 - Signalé au client : graphique en bougies, numéro tapé et mot de passe inventés ; captures où figure le nom du titulaire écartées. Point ouvert : l'agrément pour recevoir l'argent du public n'est pas confirmé, à demander avant toute diffusion en publicité. Validation de Roosevelt attendue.
 - Aucune mémoire Motion modifiée. Pas de fiche SUIVI pour ce client (fiche client seulement). Modèle inchangé (`timeline-voice.mjs` est déjà celui du modèle).
+
+## 2026-11-27 · Récolte : conseils TikTok Gokamo FX (nouvelle série, pilote 001)
+- **Nouvelle série** : conseils de trading en 9:16, ~45 s, 2 par jour, envoyés en brouillon sur le compte TikTok de la marque par une routine du serveur. Pilote 001 (« stratégie virale TikTok testée sur 5 ans d'or », 43,7 s) validé par Roosevelt le 27/11.
+- Fabrique en une commande : `conseil.json` (4 sections : le piège, le test, la règle, à retenir) + une prise iziVoice par section → `outils/fabriquer.py` → `video.mp4` + `apercu.jpg`. Le calage vient de la durée des prises (voix taillée aux deux bouts, `atempo` 1,08, 0,3 s de pause), sans Whisper.
+- Chaque section porte `texte` (ce que dit la voix, nombres en lettres) et `ecran` (même phrase, chiffres, pour les sous-titres) ; sous-titres par morceaux de ~5 mots, durée au prorata des caractères.
+- Design : charte de la marque (noir, cartes sombres, citron, rouge des pertes, Inter), barre de 4 étapes qui se remplit, carte qui monte, barres de résultat par année qui poussent une à une, liste qui apparaît au rythme de la voix, carton de fin avec phrase de risque.
+- Musique : piste choisie dans `assets/musique/` selon le numéro du conseil (rotation), prise à 20 s, ducking `sidechaincompress` sous la voix, le tout à −14 LUFS.
+- Honnêteté : chaque conseil cite le fichier exact d'où viennent ses chiffres (backtests, formation gratuite) ; pertes montrées telles quelles (−30 %, perdante chaque année) ; aucune promesse de gain, avertissement à l'écran et dans la légende ; la partie payante de la formation n'est jamais utilisée comme sujet. Banque de sujets à cocher (`SUJETS.md`).
+- Rendu protégé par `flock` : le moteur lit un seul fichier de données (`moteur/conseil.js`), deux rendus en même temps s'écraseraient.
+- Aucune mémoire Motion modifiée. Règles reportées dans `voix-et-calage`, `son-et-rendu`, `formats-reseaux`, `pieges`, `narration-et-script`. Modèle inchangé (gabarit propre à la série, déjà complet).

@@ -81,3 +81,5 @@
 - **Mise à jour d'une vidéo après un changement d'offre** : ne refaire que les prises qui changent, dans la même voix clonée et au même tempo, ranger les anciennes à part ; les repères des autres phrases restent valables.
 - **Sous-titres depuis Whisper** : table de corrections des noms de marque (« Easy Voice », « chat GPT ») appliquée seulement au texte affiché, blocs de 2-3 mots coupés après la ponctuation.
 - **Scène à durée plafonnée (rappel, générique) qui déborde** : réécrire la phrase plus courte et refaire la prise, garder l'ancienne à part ; accélérer la voix ou rogner l'animation casse le calage et le naturel.
+- **Série de vidéos courtes faites en chaîne** : une prise par section, taillée aux deux bouts (`silenceremove` + `areverse`), `atempo` ≈ 1,08, posées bout à bout avec 0,3 s de pause : la durée des prises donne le calage, pas besoin de Whisper ni de repères à la main.
+- **Deux textes par phrase** dans les données : `texte` pour la voix (nombres en lettres, sinon la voix les lit mal) et `ecran` pour les sous-titres (chiffres, plus lisibles) ; sous-titres par morceaux de ~5 mots, durée au prorata des caractères.
