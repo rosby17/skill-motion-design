@@ -606,3 +606,11 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Honnêteté : chaque conseil cite le fichier exact d'où viennent ses chiffres (backtests, formation gratuite) ; pertes montrées telles quelles (−30 %, perdante chaque année) ; aucune promesse de gain, avertissement à l'écran et dans la légende ; la partie payante de la formation n'est jamais utilisée comme sujet. Banque de sujets à cocher (`SUJETS.md`).
 - Rendu protégé par `flock` : le moteur lit un seul fichier de données (`moteur/conseil.js`), deux rendus en même temps s'écraseraient.
 - Aucune mémoire Motion modifiée. Règles reportées dans `voix-et-calage`, `son-et-rendu`, `formats-reseaux`, `pieges`, `narration-et-script`. Modèle inchangé (gabarit propre à la série, déjà complet).
+
+## 2026-11-28 · Récolte : conseils TikTok Gokamo FX (épisode 002 préparé)
+- **Conseil 002 « Le risque par trade : 1 % ou moins »** : `conseil.json`, 4 prises iziVoice, légende et images de contrôle faites le 28/11 au matin ; rendu pas encore fait (pas de `video.mp4`), prévu en brouillon TikTok le 28/11 à 17 h.
+- Chiffres tirés d'un seul fichier cité (chapitre « Le risque par trade » de la formation gratuite) : ce qu'il reste de 1 000 $ après 10 pertes de suite à 10 %, 5 % et 1 % (348,68 $, 598,74 $, 904,38 $), et la remontée qu'exige une grosse perte.
+- La barre d'étapes s'adapte au sujet : la 3e étape devient « La remontée » au lieu de « La règle ». Le visuel `liste` sert à comparer 3 cas chiffrés.
+- Technique : `mettre-en-file.sh` par épisode (rendu avec `--stills`, contrôle de la durée entre 30 et 60 s, copie en `.part` puis renommage, `publication.json` écrit en dernier dans `a-publier/`), c'est cette commande qui part dans la file de rendus.
+- `SUJETS.md` coché au fil des épisodes (banque tirée de la formation gratuite et des backtests réels, pertes comprises).
+- Aucune mémoire Motion modifiée. Règle ajoutée dans `references/livraison.md` (dépôt dans une file de publication). Modèle inchangé.

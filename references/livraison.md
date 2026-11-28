@@ -21,3 +21,4 @@
   et bruitages d'interface remontés d'environ 4 dB ; chaque idée doit déjà être écrite à l'écran, sinon la version muette ne raconte rien.
 - **QR contrôlé sur le MP4 final** (jsQR sur une image extraite, aussi réduite à 360 px de large pour simuler un petit écran) avant tout envoi.
 - **Rendus image seule à part** : les ranger dans `renders/_image-seule/`, poser ensuite chaque mixage par script, et contrôler chaque fichier livré (ffprobe + volumedetect) : aucun MP4 muet ne doit se retrouver à portée de main au moment d'envoyer.
+- **Dépôt dans une file de publication automatique** (un script par épisode, `mettre-en-file.sh`, déposé tel quel dans la file de rendus) : rendre, refuser si la durée sort de la fenêtre prévue (30 à 60 s pour TikTok), copier la vidéo en `.part` puis la renommer, et écrire `publication.json` en tout dernier : le publieur ne voit l'épisode que quand tout est complet, jamais une vidéo à moitié copiée ni trop longue.
