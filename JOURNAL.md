@@ -614,3 +614,12 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Technique : `mettre-en-file.sh` par épisode (rendu avec `--stills`, contrôle de la durée entre 30 et 60 s, copie en `.part` puis renommage, `publication.json` écrit en dernier dans `a-publier/`), c'est cette commande qui part dans la file de rendus.
 - `SUJETS.md` coché au fil des épisodes (banque tirée de la formation gratuite et des backtests réels, pertes comprises).
 - Aucune mémoire Motion modifiée. Règle ajoutée dans `references/livraison.md` (dépôt dans une file de publication). Modèle inchangé.
+
+## 2026-11-30 · Récolte : conseils TikTok Gokamo FX (épisodes 004 à 006 en place)
+- **Épisode 004 « Les séries de pertes sont normales »** : rendu le 29/11 à 11 h 52 (`video.mp4`, `apercu.jpg`, `conseil-calcule.json`). Chiffres d'un seul chapitre de la formation gratuite : 34 % de réussite, donc 5 pertes d'affilée arrivent environ 1 fois sur 8, et 10 pertes environ 1 fois sur 64.
+- **Épisode 005 « Le levier ne change pas le risque »** : rendu le 29/11 à 18 h 03, légende et `mettre-en-file.sh` prêts. Le script prévoit une publication le 30/11 à 9 h ; le dépôt dans la file n'est pas vérifié dans les fichiers.
+- **Épisode 006 « Le stop loss ne s'éloigne jamais »** : `video.mp4` présent, mais ni légende ni script de dépôt à la date de la récolte. Dans `SUJETS.md`, ce sujet reste non coché alors que l'épisode existe.
+- Validation de Roosevelt pour 004 à 006 : aucune trace dans les fichiers (ni retour écrit, ni case cochée).
+- Technique : rien de nouveau, la chaîne `conseil.json` → `fabriquer.py` → `mettre-en-file.sh` a tourné sans changement.
+- Mémoires Motion : le dossier de mémoires n'existe pas sur ce serveur, rien à relire.
+- Règles reportées dans `references/pieges.md` (chiffre dérivé d'un taux) et `references/narration-et-script.md` (exemple en dollars pour une règle de gestion). Modèle inchangé (aucune brique nouvelle).
