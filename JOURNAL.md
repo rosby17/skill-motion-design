@@ -623,3 +623,13 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Technique : rien de nouveau, la chaîne `conseil.json` → `fabriquer.py` → `mettre-en-file.sh` a tourné sans changement.
 - Mémoires Motion : le dossier de mémoires n'existe pas sur ce serveur, rien à relire.
 - Règles reportées dans `references/pieges.md` (chiffre dérivé d'un taux) et `references/narration-et-script.md` (exemple en dollars pour une règle de gestion). Modèle inchangé (aucune brique nouvelle).
+
+## 2026-12-01 · Récolte : conseils TikTok Gokamo FX (épisodes 006 à 008 rendus)
+- **Épisode 006 « Le stop loss se place avant d'entrer »** : `video.mp4`, aperçu et calcul présents, coché dans `SUJETS.md`. Validation de Roosevelt non tracée dans les fichiers.
+- **Épisode 007 « Les annonces à trois étoiles »** : dossier modifié le 30/11 à 15 h 50 (vidéo présente). Exemple d'un stop qui glisse : risque prévu 16 $, perte réelle 38 $ quand l'or saute de 4 003 à 4 019 $. La carte montre le prévu et le réel l'un à côté de l'autre.
+- **Épisode 008 « Les sessions du marché »** : dossier modifié le 1er/12 à 7 h 41, vidéo de 44 s. Horaires convertis en heure du public, avec la mention de l'écart d'une heure en été.
+- Technique : le fabricant réécrit `moteur/conseil.js` sous la forme `window.C = {…}`, avec `start` et `dur` par carte, `duree` et `fin.dur` calculés depuis la voix. Le moteur se lit sans serveur. Le verrou `flock` déjà noté dans `pieges.md` reste nécessaire.
+- Pièges : aucun nouveau incident dans les fichiers. Le suivi de validation des épisodes 004 à 008 reste à tenir (cases cochées sans retour écrit).
+- Mémoires Motion : toujours absentes sur ce serveur.
+- Règles reportées dans `references/narration-et-script.md` (prévu contre réel sur une même carte, horaires avec l'écart de saison). Pas de doublon avec `formats-reseaux.md` (le format « conseil en 4 temps » y est déjà). Modèle inchangé : la carte de conseil est propre à cette série, rien de nouveau à extraire.
+- `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 008).
