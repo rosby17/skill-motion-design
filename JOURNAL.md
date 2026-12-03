@@ -633,3 +633,12 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Mémoires Motion : toujours absentes sur ce serveur.
 - Règles reportées dans `references/narration-et-script.md` (prévu contre réel sur une même carte, horaires avec l'écart de saison). Pas de doublon avec `formats-reseaux.md` (le format « conseil en 4 temps » y est déjà). Modèle inchangé : la carte de conseil est propre à cette série, rien de nouveau à extraire.
 - `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 008).
+
+## 2026-12-03 · Récolte : conseils TikTok Gokamo FX (009 rendu)
+- **Épisode 009 « Les arnaques à éviter »** : `video.mp4`, aperçu, calcul et légende présents, case cochée dans `SUJETS.md`. Pas de validation de Roosevelt tracée dans les fichiers (comme pour 004 à 008).
+- Angle : un signe d'arnaque (« 30 % par mois garantis ») démontré par un calcul à l'écran : 1 000 $ à 30 % par mois font environ 23 300 $ en un an, plus de 500 000 $ en deux ans. Le chiffre absurde fait le travail, sans que la voix affirme quoi que ce soit de plus.
+- Trois signes d'alerte en liste (mot de passe, envoi d'argent, frais de retrait), puis une carte qui finit par l'avertissement, comme les épisodes précédents.
+- Contrôle du calcul : 1,3 puissance 12 = 23,3 et 1,3 puissance 24 = 542,8, donc les chiffres affichés tiennent.
+- Technique : rien de nouveau dans le moteur ni dans `fabriquer.py`. `conseil-calcule.json` porte bien `start` et `dur` pour chaque carte.
+- Mémoires Motion : toujours absentes sur ce serveur.
+- Règle reportée dans `references/narration-et-script.md` (promesse irréaliste démontrée par un calcul). Modèle inchangé (la carte de calcul reste propre à cette série). Catalogue interne mis à jour (001 à 009). Catalogue public : ligne déjà à jour, rien à ajouter.
