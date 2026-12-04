@@ -642,3 +642,11 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Technique : rien de nouveau dans le moteur ni dans `fabriquer.py`. `conseil-calcule.json` porte bien `start` et `dur` pour chaque carte.
 - Mémoires Motion : toujours absentes sur ce serveur.
 - Règle reportée dans `references/narration-et-script.md` (promesse irréaliste démontrée par un calcul). Modèle inchangé (la carte de calcul reste propre à cette série). Catalogue interne mis à jour (001 à 009). Catalogue public : ligne déjà à jour, rien à ajouter.
+
+## 2026-12-04 · Récolte : conseils TikTok Gokamo FX (010 et 011 rendus, série complète à 11)
+- **Épisode 010 « Le journal de trading »** : `video.mp4` rendu le 3/12 à 15 h 48, aperçu et calcul présents, case cochée dans `SUJETS.md`. Chiffres tirés du chapitre « Le journal de trading » de la formation gratuite (8 infos à noter, 30 min de relecture par semaine, une seule amélioration par semaine).
+- **Épisode 011 « Le plan de trading écrit »** : conseil.json retouché le 4/12 à 7 h 30, rendu refait à 7 h 41 (`video.mp4`, aperçu, calcul). Case cochée. Liste de 3 rubriques sur la carte n° 2 ; pas de chiffre, donc pas de graphique (règle reportée dans `references/narration-et-script.md`).
+- Validation de Roosevelt pour 010 et 011 : aucune trace dans les fichiers, comme pour 004 à 009.
+- Technique : rien de nouveau dans `moteur/conseil.js` ni dans `fabriquer.py` ; le moteur réécrit bien `window.C` avec `start` et `dur` pour chaque carte.
+- Mémoires Motion : le dossier n'existe pas sur ce serveur, rien à relire.
+- Modèle inchangé (la carte de conseil reste propre à cette série). Catalogue interne mis à jour (001 à 011). Catalogue public : ligne générique déjà suffisante, rien à ajouter.
