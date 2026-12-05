@@ -650,3 +650,14 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Technique : rien de nouveau dans `moteur/conseil.js` ni dans `fabriquer.py` ; le moteur réécrit bien `window.C` avec `start` et `dur` pour chaque carte.
 - Mémoires Motion : le dossier n'existe pas sur ce serveur, rien à relire.
 - Modèle inchangé (la carte de conseil reste propre à cette série). Catalogue interne mis à jour (001 à 011). Catalogue public : ligne générique déjà suffisante, rien à ajouter.
+
+## 2026-12-05 · Récolte : conseils TikTok Gokamo FX (012 et 013 rendus, série à 13)
+- **Épisode 012 « Juger une stratégie »** : `video.mp4` rendu le 4/12 à 15 h 59, 47,8 s, aperçu et calcul présents. Trois cartes de fond (taux de 70 % qui perd, trois cas en liste, formule) puis la carte « à retenir ». Case cochée dans `SUJETS.md`.
+- **Épisode 013 « Les challenges prop firm »** : `video.mp4` de 40,5 s rendu ce matin à 7 h 35. Exemple sur 10 000 $ : 5 % par jour (500 $), 10 % au total (compte sous 9 000 $). Chiffres contrôlés, ils tiennent. La mention dit que les règles changent d'une société à l'autre.
+- Validation de Roosevelt : aucune trace dans les fichiers, comme pour 004 à 011.
+- Pièges : dans 012, deux cas sur trois n'affichent pas le gain moyen. Le -0,09 R (70 %) suppose un gain de 0,3 R, le +0,20 R (60 %) suppose 1 R gagné contre 1 R perdu. Le spectateur ne peut donc pas refaire le calcul à l'écran. Seul le cas à 34 % donne son gain (3 R).
+- Technique : rien de nouveau dans `moteur/conseil.js` ni dans `fabriquer.py`. `conseil-calcule.json` porte `start` et `dur` par carte pour les deux épisodes.
+- Mémoires Motion : absentes sur ce serveur, rien à relire.
+- Règles reportées dans `references/narration-et-script.md` (taux de réussite jugé avec l'espérance ; règlement d'un challenge) et `references/pieges.md` (gain non chiffré dans un calcul affiché). Pas de doublon avec les lignes existantes sur les chiffres dérivés et les promesses irréalistes.
+- Modèle inchangé : la carte de conseil reste propre à cette série.
+- `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 013). Catalogue public : ligne générique déjà suffisante.
