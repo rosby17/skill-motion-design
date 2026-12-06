@@ -661,3 +661,12 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Règles reportées dans `references/narration-et-script.md` (taux de réussite jugé avec l'espérance ; règlement d'un challenge) et `references/pieges.md` (gain non chiffré dans un calcul affiché). Pas de doublon avec les lignes existantes sur les chiffres dérivés et les promesses irréalistes.
 - Modèle inchangé : la carte de conseil reste propre à cette série.
 - `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 013). Catalogue public : ligne générique déjà suffisante.
+
+## 2026-12-06 · Récolte : conseils TikTok Gokamo FX (014 et 015 rendus, série à 15)
+- **Épisode 014 « Vivre du trading ? »** : `video.mp4` rendu le 5/12 à 15 h 38. Pour parler de revenu, le texte part de 1 000 $ à 1 % de risque par trade : 1 R = 10 $, 38 R par an dans le backtest, soit environ 380 $ par an, 32 $ par mois. Les deux années perdantes (2021 et 2022) sont montrées à l'écran, avec la mention « le passé n'est pas une promesse ».
+- **Épisode 015 « Vendre : gagner quand le prix baisse »** : `video.mp4` refait le 6/12 à 7 h 35, après une retouche du `conseil.json` à 7 h 30. Un seul exemple sur 0,01 lot d'or vendu à 4 000 $ : +30 $ si le prix tombe à 3 970 $, -10 $ s'il monte à 4 010 $. Les deux issues sont chiffrées, pas seulement le gain.
+- Validation de Roosevelt : aucune trace dans les fichiers, comme pour 004 à 013.
+- Technique : rien de neuf dans `moteur/conseil.js` ni dans `fabriquer.py`. Une carte « liste » à trois lignes suffit pour la position courte. `conseil-calcule.json` porte `start` et `dur` par carte.
+- Mémoires Motion : absentes sur ce serveur, rien à relire.
+- Règles reportées dans `references/narration-et-script.md` (revenu exprimé en montant mensuel sur un capital donné, années perdantes montrées ; concept à sens inverse avec ses deux issues chiffrées).
+- Modèle inchangé : la carte de conseil reste propre à cette série. `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 015).
