@@ -670,3 +670,13 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Mémoires Motion : absentes sur ce serveur, rien à relire.
 - Règles reportées dans `references/narration-et-script.md` (revenu exprimé en montant mensuel sur un capital donné, années perdantes montrées ; concept à sens inverse avec ses deux issues chiffrées).
 - Modèle inchangé : la carte de conseil reste propre à cette série. `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 015).
+
+## 2026-12-07 · Récolte : conseils TikTok Gokamo FX (016 et 017, série à 17)
+- **Épisode 016 « La revanche après une perte »** : carte de psychologie sans aucun chiffre. Trois réflexes en liste (trade hors des règles, lot plus gros, pris dans la colère), puis la règle : fermer la plateforme, un plan écrit à l'avance, pas de signal, pas de trade.
+- **Épisode 017 « ICT 2022, testée sur 4 marchés »** : backtest sur l'or, le Nasdaq, l'US30, la livre et l'euro. À l'écran : « plus de 1 600 variantes par marché » (le rapport compte 1 728 par marché, arrondi vers le bas), 88 % des variantes perdent sur l'or, Nasdaq et US30 : 0 variante gagnante chaque année de 2022 à 2026, livre et euro : 5 chacune. Recoupé avec `TRADING/RAPPORT-SMC-MMXM.md` (1 728 variantes, 0 et 0, 5 et 5) ; le 88 % sur l'or n'a pas été recoupé.
+- Validation de Roosevelt : aucune trace dans les fichiers (comme pour 004 à 015).
+- Technique : rien de neuf dans le moteur. Le visuel en barres (`barres` dans `conseil-calcule.json`) sert à comparer des marchés ; la liste suffit pour 016.
+- Pièges : un chiffre arrondi à l'écran doit rester vrai (« plus de », arrondi vers le bas) ; une méthode nommée d'un tiers se décrit par ce qu'on a testé, pas par un verdict sur son auteur.
+- Mémoires Motion : absentes sur ce serveur, rien à relire.
+- Règles reportées dans `references/narration-et-script.md` (méthode d'un tiers testée et publiée avec ses échecs ; réflexe émotionnel montré par le geste à faire) et `references/pieges.md` (chiffre arrondi à l'écran).
+- Modèle inchangé. `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 017).
