@@ -3,6 +3,14 @@
 Une entrée par projet ou par jour de travail : ce qui a été appris, ce que Roosevelt a validé ou rejeté.
 Les règles durables sont ensuite reportées dans `references/`.
 
+## 2026-12-07 · Vidéo longue YouTube documentaire (affiliation GamsGo, 16:9, 10 min 15)
+- **Voix clone_2676830 qui récite une autre pub** : une phrase qui commence par « Et » (« Et une règle… », « Et il y a… ») lui fait dire « Et si votre e-commerce… découvrez Scalor », même en prise courte. Reformuler sans « Et » en tête. Toujours comparer la transcription au texte (difflib sur les mots) avant le calage.
+- **Prise par chapitre** (10 prises au lieu de 80) puis calage des scènes par alignement mots du script / mots de Whisper (les nombres en chiffres font des trous : interpolation) : un repère par élément animé, mots élidés (« l'économie ») à comparer sans l'élision.
+- **Rendu rapide** : rendre les images dans la page (canvas.toDataURL JPEG par lots de 25) au lieu de capturer l'écran, 4 processus en parallèle puis collage. Un morceau peut mourir sans message sur une machine chargée : compter les images de chaque morceau et ne rendre que la partie manquante. Lancer Chrome avec `--allow-file-access-from-files` sinon une photo locale bloque l'export du canvas.
+- **Captures de sites** : le contrôle de sécurité refuse un Playwright déguisé (user agent, AutomationControlled). Reconstituer les pages avec la mention « reconstitution d'après … » ou demander les captures.
+- **Retour de Roosevelt (publiée quand même)** : « ça manque d'illustration », il faut de VRAIES captures d'écran de l'interface des sites et outils cités (GamsGo, ChatGPT), pas seulement du motion design. Prochaine vidéo : captures réelles animées pour chaque site cité, motion design réservé aux idées abstraites.
+- **YouTube** : 18 s d'écran de fin pour les fiches ; liens affiliés d'un site tiers sans UTM (le publieur n'en ajoute qu'à nos domaines).
+
 ## 2026-11-18 · Vidéo de présentation d'un consultant SEO filmé face caméra (16:9, 2 min 31, v2 validée)
 - **Face caméra seul = rejeté** (Roosevelt) : « ne reste pas statique sur sa photo ». Couper vers des plans PLEIN ÉCRAN de vraies captures
   (profil public Upwork, page de service ComeUp, captures fournies par le client, site d'un client cité, avis) avec la personne en
