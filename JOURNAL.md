@@ -680,3 +680,25 @@ Les règles durables sont ensuite reportées dans `references/`.
 - Mémoires Motion : absentes sur ce serveur, rien à relire.
 - Règles reportées dans `references/narration-et-script.md` (méthode d'un tiers testée et publiée avec ses échecs ; réflexe émotionnel montré par le geste à faire) et `references/pieges.md` (chiffre arrondi à l'écran).
 - Modèle inchangé. `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 017).
+
+## 2026-12-08 · Récolte : conseils TikTok Gokamo FX (SUJETS.md retouché, série toujours à 17)
+- **Épisodes 001 à 017** : aucun nouvel épisode depuis le 07/12. Le seul changement est dans `SUJETS.md` (07/12 à 7 h 51) : la ligne « La même stratégie sur le DAX » est marquée SAUTÉE, car son fichier source (`resultats_kasper05_dax`) n'existe plus dans `TRADING/`. Le 017 n'a pas changé depuis son entrée du 07/12.
+- Validation de Roosevelt : aucune trace dans les fichiers.
+- Technique : rien de neuf dans le moteur ni dans `fabriquer.py`. `conseil-calcule.json` du 017 reste celui de la récolte précédente.
+- Pièges : une source citée dans la banque de sujets peut disparaître du dossier. Vérifier que le fichier existe avant d'écrire le conseil, sinon le chiffre publié n'a plus de preuve. Une entrée sautée reste dans la liste, barrée avec sa raison, pour ne pas la refaire par erreur.
+- Règles reportées dans `references/pieges.md` (source absente).
+- Modèle inchangé. `projets/CATALOGUE.md` : ligne `tiktok-conseils` nettoyée (texte dupliqué sur 014 et 015 retiré), 001 à 017 inchangé.
+
+## 2026-12-10 · Récolte : Gokamo FX conseils TikTok, conseil 018 (piège de l'optimisation)
+- **Nouveau conseil 018** : rendu le 10/12 à 7 h 38, 9:16, 45,6 s, tiré de la ligne « Le piège de l'optimisation » de la banque SUJETS.md.
+  Pas encore validé : aucune trace de retour de Roosevelt dans les fichiers.
+- **Le fond** : la meilleure de 144 variantes, choisie sur 2021-2023, gagne puis perd sur 2024-2026. Le conseil montre ce piège et la règle
+  (choisir sur une période, vérifier sur une autre). Chiffres repris du fichier de backtest, sans arrondi.
+- **Écran : période et variante écrites en entier** : l'étiquette « 2021-23 » est devenue « 2021-2023 », et le titre dit « la meilleure
+  variante de 2021 à 2023 ». Une étiquette courte laisse le spectateur deviner quelle variante et quelle période sont montrées.
+- **Calage** : `conseil-calcule.json` ajoute `start` et `dur` à chaque section, calculés à partir des prises `voix/s1` à `s4`, plus la durée
+  totale. Le moteur lit ces repères (`window.C` dans `moteur/conseil.js`, réécrit à 7 h 39) au lieu de temps fixes. `conseil.json` reste sans temps.
+- **À vérifier avant publication** : la banque cite « kasper05, MEILLEUR n°1 » pour ce sujet, le conseil cite `resultats_kasper_2026-11-04.txt`.
+  C'est probablement le même fichier, mais ce n'est pas vérifié ici.
+- Pièges reportés dans `references/pieges.md` (période abrégée à l'écran) et `references/voix-et-calage.md` (repères calculés dans un fichier à part).
+- Modèle inchangé. `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 018).
