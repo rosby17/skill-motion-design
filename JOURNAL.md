@@ -702,3 +702,44 @@ Les règles durables sont ensuite reportées dans `references/`.
   C'est probablement le même fichier, mais ce n'est pas vérifié ici.
 - Pièges reportés dans `references/pieges.md` (période abrégée à l'écran) et `references/voix-et-calage.md` (repères calculés dans un fichier à part).
 - Modèle inchangé. `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 018).
+
+## 2026-12-11 · Récolte : conseils TikTok Gokamo FX (019 rendu, 020 en cours)
+- **Épisode 019 « Les frais comptent »** : `video.mp4` rendu le 10/12 à 15 h 50. Le même test sur l'or donne +1,5 R avec spread 0,30 $ et glissement 0,10 $, puis -18,2 R avec 0,50 $ et 0,20 $ (246 et 233 trades, `resultats_kasper_2026-11-04.txt`, chiffres recoupés). Les deux résultats sont montrés côte à côte en barres. Le 019 n'avait pas encore d'entrée dans ce journal.
+- **Épisode 020 « Une preuve sans les pertes »** : pas encore rendu. Voix s1 à s4 faites, `conseil.js` calé le 11/12 à 7 h 33 (durée 35,96 s), `tmp/image.mp4` en cours. Source `TRADING/RAPPORT-KAIZENFX.md` recoupée : 640 variantes, 4 marchés, aucune positive chaque année, historique limité aux trades gagnants. 020 n'est pas encore dans `SUJETS.md`.
+- Validation de Roosevelt : aucune trace dans les fichiers, comme pour 004 à 018.
+- Piège : `SUJETS.md` dit du 019 « pas doublés » pour les frais. C'est faux pour le glissement (0,10 $ à 0,20 $, soit le double) ; le spread passe de 0,30 $ à 0,50 $ (+67 %). Le texte à l'écran dit seulement « un peu plus hauts », sans ratio, donc rien de faux n'est publié. La banque doit être corrigée.
+- Technique : rien de neuf dans le moteur. `moteur/index.html` modifié le 10/12 à 15 h 42, pas de dépôt git dans le dossier client pour le diff. Les repères `start` et `dur` de 018 servent aussi à 019 et 020.
+- Pas de fiche `SUIVI/` pour `tiktok-conseils` (seule `gokamo-pay.md` existe) : rien à mettre à jour côté fiche.
+- Mémoires Motion : absentes sur ce serveur, rien à relire.
+- Règles reportées dans `references/pieges.md` (proportion écrite sans calcul) et `references/narration-et-script.md` (résultat qui dépend d'un réglage).
+- Modèle inchangé. `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 019, 020 en cours).
+
+## 2026-12-12 · Récolte : conseils TikTok Gokamo FX (020 et 021 rendus, banque épuisée)
+- **Épisode 020 « Une preuve sans les pertes »** : `video.mp4` rendu le 11/12 à 8 h 21 (l'entrée du 11/12 le donnait encore en cours).
+  La preuve d'un tiers ne montre que les trades gagnants : 640 variantes sur 4 marchés, aucune gagnante chaque année. Le conseil demande
+  l'historique complet et propose de refaire le test sur un marché jamais vu. Source `RAPPORT-KAIZENFX.md` non rouverte ici.
+- **Épisode 021 « SMC vue en vidéo »** : `video.mp4` rendu le 11/12 à 15 h 46, 9:16, 42 s. Une règle SMC codée et testée sur EUR/USD et GBP/USD,
+  5 ans, spread compté : 0 version gagnante sur 32 par paire, exemple M5 à -422 R et -295 R. Premier conseil avec des barres à valeurs
+  négatives (`visuel` `barres`). Source `RAPPORT-SMC-VIDEO.md` non rouverte ici.
+- Validation de Roosevelt : aucune trace dans les fichiers, ni dans la fiche `youtube-chaines.md` pour 020 ou 021.
+- Banque : les deux listes sont épuisées. 020 et 021 ont été ajoutés à partir des rapports `RAPPORT-*.md` (sujets ajoutés le 11/12).
+  La ligne DAX reste barrée depuis le 07/12.
+- Technique : rien de neuf dans le moteur. `moteur/conseil.js` ne porte qu'un conseil à la fois (`window.C` a été réécrit pour 021) :
+  pour refaire 020, recalculer ses repères avant de lancer le rendu.
+- Mémoires Motion : absentes sur ce serveur. Pas de fiche `SUIVI/` propre à `tiktok-conseils`, rien à mettre à jour côté fiche.
+- Règles reportées dans `references/narration-et-script.md` (preuve qui ne montre que les gagnants).
+- Modèle inchangé. `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 021 rendus).
+
+## 2026-12-14 · Récolte : conseils TikTok Gokamo FX (022 et 023 rendus, banque épuisée)
+- **Épisode 022 « Les 70 % de réussite annoncés par une formation YouTube »** : `video.mp4` rendu le 13/12 à 7 h 42, 9:16 (1080×1920), 44,0 s.
+  Une formation annonce 70 % de trades gagnants ; le test sur 5 ans d'or, frais compris, donne 37 % sur 246 trades. Chiffres repris de `SUJETS.md`, source (rapport de test de la formation) non rouverte ici.
+  Validation de Roosevelt : aucune trace dans les fichiers.
+- **Épisode 023 « Miser plus ne fait pas gagner plus »** : `video.mp4` présent, daté du 13/12 à 15 h 55, 9:16 (1080×1920), 47,2 s (durée prévue 47,18 s dans `moteur/conseil.js`).
+  2 000 années tirées au sort sur les 1 671 trades réels d'un robot, départ 100$ : 0 %, 78 % et 100 % des comptes perdent la moitié à 1,25 %, 5 % et 8 % par trade. Source `RAPPORT-MODE-AGRESSIF.md` non rouverte ici.
+  Le rendu n'a pas été visionné pour cette entrée, seule la présence du fichier et sa durée ont été contrôlées.
+- **Pas de trace dans le journal pour 022** : la récolte du 13/12 l'avait déjà ajouté à `CATALOGUE.md` sans l'inscrire ici. Entrée ajoutée aujourd'hui.
+- **Piège** : 023 dit « chez Gokamo FX, le risque par trade reste petit » en plus du test. Rien dans le conseil ne prouve ce réglage de la pratique réelle, à vérifier avant publication. Règle reportée dans `references/pieges.md`.
+- **Règle reportée** : le nombre de tirages et le capital de départ s'écrivent à l'écran avant un pourcentage de simulation (`references/narration-et-script.md`).
+- **Technique** : `moteur/index.html` inchangé depuis le 10/12. `moteur/conseil.js` réécrit le 13/12 à 15 h 44 : données du 023 avec repères `start` et `dur` par section, `fin.dur` 3,6 s. Rien de neuf dans le moteur.
+- **Banque** : `SUJETS.md` marque 022 et 023 comme « liste épuisée ». Il faut une nouvelle source avant le prochain conseil.
+- Modèle inchangé. `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 023 rendus).
