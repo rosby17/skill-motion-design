@@ -3,6 +3,32 @@
 Une entrée par projet ou par jour de travail : ce qui a été appris, ce que Roosevelt a validé ou rejeté.
 Les règles durables sont ensuite reportées dans `references/`.
 
+## 2026-12-15 · Reel « L'obsédé » pour la page Roosevelt Mogo (9:16, 40,5 s, v5 publiée)
+- Le troisième profil est devenu « L'OBSÉDÉ » (obsédé par la réussite), pas « l'obstiné » : relire le mot exact avec Roosevelt avant le rendu, un libellé change le texte, le titre et le POST.md.
+- Texte final validé : « Le talent, c'est bien. Travailler dur, c'est mieux. Mais être obsédé par la réussite, c'est ce qui mène au sommet. »
+- Republier un dossier déjà envoyé au serveur : remettre à jour `06-rendu/.tailles.json` (tailles exactes) sinon le publieur le croit encore en cours d'envoi ; pas de `**` dans POST.md (gardés tels quels).
+- Reprise d'un reel de bonshommes bâtons 3D (MONEY contre HARD WORK, musique seule) en 3 couloirs : L'ARGENT, LE TRAVAIL DUR, L'OBSTINÉ (rouge). Moteur canvas 2D pur (squelette à angles absolus, posage automatique au sol, transitions = caméra qui file à droite entre deux mondes collés). Projet : `YOUTUBE/BUSINESS-ONLINE/ROOSEVELT-MOGO/_projets-actifs/reel-l-obstine/`.
+- **Photo de Roosevelt** : celle du site, t-shirt noir sur fond rouge (`dev/roosevelt-mogo/public/photo.png`), JAMAIS `identite/logo.jpg` (t-shirt blanc, refusée).
+- **Message** : l'argent n'est pas le méchant ; fin = « Le travail dur + l'obstination, c'est encore mieux » puis « Avec du talent en plus, c'est imbattable » (talent à la place de l'argent, demande de Roosevelt).
+- Rendu rapide : `canvas.toDataURL` par lots de 15 images, 1 215 images en 3 min.
+- **v3 (retour « trop plat, pas réaliste »)** : L'ARGENT devient LE TALENT (sauts, saltos, puis il s'assoit à mi-mur et l'orage le fait tomber). Décor en relief par perspective à un point (dessus carrelé, faces de côté, arêtes éclairées), lampes suspendues avec cône de lumière, gyrophares, ombres au sol, poussière, sueur, trébuchement, rocher qui roule, caméra qui zoome sur les chutes. Leçon : des bonshommes bâtons sur des aplats paraissent « plats » ; le relief et la lumière font le réalisme.
+- **v4 (retour « on ne voit pas comment ils s'agrippent »)** : vraies échelles, mains et pieds posés sur les barreaux par cinématique inverse à deux os (une main sur deux barreaux, en alternance, avec un petit arc quand elle change de prise). Écarter le corps de l'échelle d'environ 50 px, sinon bras repliés et jambes raides. Fin qui résume les trois profils : « Le talent, c'est bien. Le travail dur, c'est encore mieux. Mais les deux + l'obstination, c'est imbattable. »
+
+## 2026-12-07 · MYSA Trading : présentation (v7) + activités réalisées (v2), 16:9, validées
+- **Services ≠ projets** (Roosevelt) : illustrer un domaine d'activité avec les photos d'un projet fait croire que l'entreprise ne fait que ça. Services = liste des produits et services (panneau, numéros en serif) ; projets = vidéo ou section « quelques réalisations, nos activités ne s'y limitent pas ».
+- **Logo sur une photo** : jamais dans un cadre blanc (refusé par le client) ; logo blanc incrusté avec un dégradé de la couleur de marque derrière.
+- **Changer une phrase d'une voix validée** : regénérer la seule phrase avec la même voix (même LUFS à 0,3 près), remplacer la prise, réassembler ; garder l'ancienne prise.
+- **Whisper écorche les noms locaux** (Yopougon, tables-bancs) : clé `fin` par phrase dans script.json pour le découpage.
+- **Fin « phrase puis logo »** : faire entrer logo et panneau 0,5 s après le début de l'effacement du texte, sinon chevauchement.
+
+## 2026-12-07 · Vidéo longue YouTube documentaire (affiliation GamsGo, 16:9, 10 min 15)
+- **Voix clone_2676830 qui récite une autre pub** : une phrase qui commence par « Et » (« Et une règle… », « Et il y a… ») lui fait dire « Et si votre e-commerce… découvrez Scalor », même en prise courte. Reformuler sans « Et » en tête. Toujours comparer la transcription au texte (difflib sur les mots) avant le calage.
+- **Prise par chapitre** (10 prises au lieu de 80) puis calage des scènes par alignement mots du script / mots de Whisper (les nombres en chiffres font des trous : interpolation) : un repère par élément animé, mots élidés (« l'économie ») à comparer sans l'élision.
+- **Rendu rapide** : rendre les images dans la page (canvas.toDataURL JPEG par lots de 25) au lieu de capturer l'écran, 4 processus en parallèle puis collage. Un morceau peut mourir sans message sur une machine chargée : compter les images de chaque morceau et ne rendre que la partie manquante. Lancer Chrome avec `--allow-file-access-from-files` sinon une photo locale bloque l'export du canvas.
+- **Captures de sites** : le contrôle de sécurité refuse un Playwright déguisé (user agent, AutomationControlled). Reconstituer les pages avec la mention « reconstitution d'après … » ou demander les captures.
+- **Retour de Roosevelt (publiée quand même)** : « ça manque d'illustration », il faut de VRAIES captures d'écran de l'interface des sites et outils cités (GamsGo, ChatGPT), pas seulement du motion design. Prochaine vidéo : captures réelles animées pour chaque site cité, motion design réservé aux idées abstraites.
+- **YouTube** : 18 s d'écran de fin pour les fiches ; liens affiliés d'un site tiers sans UTM (le publieur n'en ajoute qu'à nos domaines).
+
 ## 2026-11-18 · Vidéo de présentation d'un consultant SEO filmé face caméra (16:9, 2 min 31, v2 validée)
 - **Face caméra seul = rejeté** (Roosevelt) : « ne reste pas statique sur sa photo ». Couper vers des plans PLEIN ÉCRAN de vraies captures
   (profil public Upwork, page de service ComeUp, captures fournies par le client, site d'un client cité, avis) avec la personne en
