@@ -743,3 +743,5 @@ Les règles durables sont ensuite reportées dans `references/`.
 - **Technique** : `moteur/index.html` inchangé depuis le 10/12. `moteur/conseil.js` réécrit le 13/12 à 15 h 44 : données du 023 avec repères `start` et `dur` par section, `fin.dur` 3,6 s. Rien de neuf dans le moteur.
 - **Banque** : `SUJETS.md` marque 022 et 023 comme « liste épuisée ». Il faut une nouvelle source avant le prochain conseil.
 - Modèle inchangé. `projets/CATALOGUE.md` : ligne `tiktok-conseils` mise à jour (001 à 023 rendus).
+
+2026-12-15 : rien de nouveau
