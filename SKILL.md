@@ -1,6 +1,7 @@
 ---
 name: motion-design
-description: Créer n'importe quelle vidéo de motion design (spot publicitaire client, pub de lancement SaaS, vidéo de présentation, vidéo YouTube longue, déclinaisons réseaux sociaux 9:16 / 16:9 / 4:5 / 1:1, vitrine multi-formats) avec la méthode de Roosevelt Mogo : moteur HTML + Playwright + ffmpeg, voix iziVoice calée au mot près, musique à −14 LUFS, design « au-delà des standards ». Utilise-le dès qu'on parle de spot, pub vidéo, motion design, animation, montage d'une vidéo client, déclinaison de formats ou retours client sur une vidéo.
+description: >-
+  Créer n'importe quelle vidéo de motion design (spot publicitaire client, pub de lancement SaaS, vidéo de présentation, vidéo YouTube longue, déclinaisons réseaux sociaux 9:16 / 16:9 / 4:5 / 1:1, vitrine multi-formats) avec la méthode de Roosevelt Mogo : moteur HTML + Playwright + ffmpeg, voix iziVoice calée au mot près, musique à −14 LUFS, design « au-delà des standards ». Utilise-le dès qu'on parle de spot, pub vidéo, motion design, animation, montage d'une vidéo client, déclinaison de formats ou retours client sur une vidéo.
 ---
 
 # Motion design (méthode Roosevelt Mogo)
